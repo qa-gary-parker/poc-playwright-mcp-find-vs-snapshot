@@ -1,0 +1,27 @@
+### Result
+Found 15 matches for "todo" (showing first 5):
+
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - text: This is just a demo of TodoMVC for testing, not the
+    - link "real TodoMVC app." [ref=e3] [cursor=pointer]:
+      - /url: https://todomvc.com/
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - heading "todos" [level=1] [ref=e7]
+      - textbox "What needs to be done?" [active] [ref=e8]
+    - generic [ref=e15]:
+      - checkbox "❯Mark all as complete" [ref=e16]
+
+----
+
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e15]:
+      - list [ref=e18]:
+        - listitem [ref=e19]:
+          - generic [ref=e20]:
+            - checkbox "Toggle Todo" [ref=e21]
+            - generic [ref=e22]: Buy milk
+            - text: ×
+        - listitem [ref=e33]:

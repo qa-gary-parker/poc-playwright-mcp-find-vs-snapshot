@@ -1,0 +1,11 @@
+### Ran Playwright code
+```js
+await page.goto('https://demo.playwright.dev/todomvc/');
+```
+### Page
+- Page URL: https://demo.playwright.dev/todomvc/#/
+- Page Title: React • TodoMVC
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-36-724Z.yml)
+### Events
+- New console entries: results/raw/files/console-2026-12-27T11-49-36-230Z.log#L1

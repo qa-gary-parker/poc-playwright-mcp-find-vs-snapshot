@@ -1,0 +1,1710 @@
+### Page
+- Page URL: https://demos.telerik.com/kendo-ui/grid/index
+- Page Title: Demo of core features in jQuery Grid widget | Kendo UI for jQuery
+### Snapshot r3
+```yaml
+- generic [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e4]:
+      - figure [ref=e5]:
+        - link "skip navigation" [ref=e6] [cursor=pointer]:
+          - /url: "#skip-to-content"
+        - link "Go to Homepage" [ref=e7] [cursor=pointer]:
+          - /url: https://www.telerik.com/
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - button "Product Navigation" [ref=e13]: Kendo UI for jQuery
+      - generic [ref=e15]:
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - link "Overview" [ref=e18] [cursor=pointer]:
+              - /url: https://www.telerik.com/kendo-jquery-ui
+          - listitem [ref=e19]:
+            - button "Frameworks" [ref=e20]
+          - listitem [ref=e22]:
+            - link "Demos" [ref=e23] [cursor=pointer]:
+              - /url: "/kendo-ui/"
+          - listitem [ref=e24]:
+            - button "Roadmap" [ref=e25]
+          - listitem [ref=e27]:
+            - button "Docs & Support" [ref=e28]
+          - listitem [ref=e30]:
+            - link "Pricing" [ref=e31] [cursor=pointer]:
+              - /url: https://www.telerik.com/purchase/kendo-ui
+        - list [ref=e32]:
+          - listitem [ref=e33]:
+            - link "Search" [ref=e34] [cursor=pointer]:
+              - /url: https://www.telerik.com/search
+          - listitem [ref=e37]:
+            - link "Shopping cart" [ref=e38] [cursor=pointer]:
+              - /url: https://store.progress.com/shopping-cart
+          - listitem [ref=e41]:
+            - link "Your Account" [ref=e42] [cursor=pointer]:
+              - /url: https://www.telerik.com/account
+          - listitem [ref=e45]:
+            - link "Contact Us" [ref=e46] [cursor=pointer]:
+              - /url: https://www.telerik.com/contact?preselect=ui-for-jquery
+          - listitem [ref=e49]:
+            - link "Try now" [ref=e50] [cursor=pointer]:
+              - /url: https://www.telerik.com/try/kendo-ui
+  - generic [ref=e51]:
+    - search "Search demos" [ref=e52]:
+      - searchbox "Search ..." [ref=e58]
+    - button "Enable light theme" [ref=e59]
+  - main [ref=e61]:
+    - generic [ref=e62]:
+      - complementary [ref=e63]:
+        - link "All Components" [ref=e65] [cursor=pointer]:
+          - /url: "#"
+        - tree [ref=e68]:
+          - treeitem "AI Components & Features" [ref=e69] [cursor=pointer]
+          - treeitem " ActionSheet" [ref=e70] [cursor=pointer]:
+            - generic [ref=e71]: 
+            - text: ActionSheet
+          - treeitem " AI Prompt" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]: 
+            - text: AI Prompt
+          - treeitem " AppBar" [ref=e74] [cursor=pointer]:
+            - generic [ref=e75]: 
+            - text: AppBar
+          - treeitem " Arc Gauge" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]: 
+            - text: Arc Gauge
+          - treeitem " Area Charts" [ref=e78] [cursor=pointer]:
+            - generic [ref=e79]: 
+            - text: Area Charts   
+          - treeitem " AutoComplete" [ref=e80] [cursor=pointer]:
+            - generic [ref=e81]: 
+            - text: AutoComplete
+          - treeitem " Avatar" [ref=e82] [cursor=pointer]:
+            - generic [ref=e83]: 
+            - text: Avatar
+          - treeitem " Badge" [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]: 
+            - text: Badge
+          - treeitem " Bar Charts" [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]: 
+            - text: Bar Charts   
+          - treeitem " Barcode" [ref=e88] [cursor=pointer]:
+            - generic [ref=e89]: 
+            - text: Barcode
+          - treeitem " BottomNavigation" [ref=e90] [cursor=pointer]:
+            - generic [ref=e91]: 
+            - text: BottomNavigation
+          - treeitem " Box Plot Charts" [ref=e92] [cursor=pointer]:
+            - generic [ref=e93]: 
+            - text: Box Plot Charts
+          - treeitem " Breadcrumb" [ref=e94] [cursor=pointer]:
+            - generic [ref=e95]: 
+            - text: Breadcrumb
+          - treeitem " Bubble Charts" [ref=e96] [cursor=pointer]:
+            - generic [ref=e97]: 
+            - text: Bubble Charts
+          - treeitem " Bullet Charts" [ref=e98] [cursor=pointer]:
+            - generic [ref=e99]: 
+            - text: Bullet Charts
+          - treeitem " Button" [ref=e100] [cursor=pointer]:
+            - generic [ref=e101]: 
+            - text: Button
+          - treeitem " ButtonGroup" [ref=e102] [cursor=pointer]:
+            - generic [ref=e103]: 
+            - text: ButtonGroup
+          - treeitem " Calendar" [ref=e104] [cursor=pointer]:
+            - generic [ref=e105]: 
+            - text: Calendar
+          - treeitem " Captcha" [ref=e106] [cursor=pointer]:
+            - generic [ref=e107]: 
+            - text: Captcha
+          - treeitem " Cards" [ref=e108] [cursor=pointer]:
+            - generic [ref=e109]: 
+            - text: Cards
+          - treeitem " Chart API" [ref=e110] [cursor=pointer]:
+            - generic [ref=e111]: 
+            - text: Chart API
+          - treeitem " Chart" [ref=e112] [cursor=pointer]:
+            - generic [ref=e113]: 
+            - text: Chart
+          - treeitem " DrillDown Charts" [ref=e114] [cursor=pointer]:
+            - generic [ref=e115]: 
+            - text: DrillDown Charts
+          - treeitem " ChartWizard" [ref=e116] [cursor=pointer]:
+            - generic [ref=e117]: 
+            - text: ChartWizard
+          - treeitem " Chat" [ref=e118] [cursor=pointer]:
+            - generic [ref=e119]: 
+            - text: Chat
+          - treeitem " CheckBox" [ref=e120] [cursor=pointer]:
+            - generic [ref=e121]: 
+            - text: CheckBox
+          - treeitem " CheckBoxGroup" [ref=e122] [cursor=pointer]:
+            - generic [ref=e123]: 
+            - text: CheckBoxGroup
+          - treeitem " Chip" [ref=e124] [cursor=pointer]:
+            - generic [ref=e125]: 
+            - text: Chip
+          - treeitem " ChipList" [ref=e126] [cursor=pointer]:
+            - generic [ref=e127]: 
+            - text: ChipList
+          - treeitem " Circular Gauge" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: 
+            - text: Circular Gauge
+          - treeitem " Circular ProgressBar" [ref=e130] [cursor=pointer]:
+            - generic [ref=e131]: 
+            - text: Circular ProgressBar
+          - treeitem " ColorGradient" [ref=e132] [cursor=pointer]:
+            - generic [ref=e133]: 
+            - text: ColorGradient
+          - treeitem " ColorPalette" [ref=e134] [cursor=pointer]:
+            - generic [ref=e135]: 
+            - text: ColorPalette
+          - treeitem " ColorPicker" [ref=e136] [cursor=pointer]:
+            - generic [ref=e137]: 
+            - text: ColorPicker
+          - treeitem " ComboBox" [ref=e138] [cursor=pointer]:
+            - generic [ref=e139]: 
+            - text: ComboBox
+          - treeitem " DataSource" [ref=e140] [cursor=pointer]:
+            - generic [ref=e141]: 
+            - text: DataSource
+          - treeitem " DateInput" [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]: 
+            - text: DateInput
+          - treeitem " DatePicker" [ref=e144] [cursor=pointer]:
+            - generic [ref=e145]: 
+            - text: DatePicker
+          - treeitem " DateRangePicker" [ref=e146] [cursor=pointer]:
+            - generic [ref=e147]: 
+            - text: DateRangePicker
+          - treeitem " DateTimePicker" [ref=e148] [cursor=pointer]:
+            - generic [ref=e149]: 
+            - text: DateTimePicker
+          - treeitem " Diagram" [ref=e150] [cursor=pointer]:
+            - generic [ref=e151]: 
+            - text: Diagram
+          - treeitem " Dialog" [ref=e152] [cursor=pointer]:
+            - generic [ref=e153]: 
+            - text: Dialog
+          - treeitem " DockManager" [ref=e154] [cursor=pointer]:
+            - generic [ref=e155]: 
+            - text: DockManager
+          - treeitem " Donut Charts" [ref=e156] [cursor=pointer]:
+            - generic [ref=e157]: 
+            - text: Donut Charts
+          - treeitem " Drag and Drop" [ref=e158] [cursor=pointer]:
+            - generic [ref=e159]: 
+            - text: Drag and Drop
+          - treeitem " Drawer" [ref=e160] [cursor=pointer]:
+            - generic [ref=e161]: 
+            - text: Drawer
+          - treeitem " Drawing API" [ref=e162] [cursor=pointer]:
+            - generic [ref=e163]: 
+            - text: Drawing API
+          - treeitem " DropDownButton" [ref=e164] [cursor=pointer]:
+            - generic [ref=e165]: 
+            - text: DropDownButton
+          - treeitem " DropDownList" [ref=e166] [cursor=pointer]:
+            - generic [ref=e167]: 
+            - text: DropDownList
+          - treeitem " DropDownTree" [ref=e168] [cursor=pointer]:
+            - generic [ref=e169]: 
+            - text: DropDownTree
+          - treeitem " Editor" [ref=e170] [cursor=pointer]:
+            - generic [ref=e171]: 
+            - text: Editor   
+          - treeitem " ExpansionPanel" [ref=e172] [cursor=pointer]:
+            - generic [ref=e173]: 
+            - text: ExpansionPanel
+          - treeitem " FileManager" [ref=e174] [cursor=pointer]:
+            - generic [ref=e175]: 
+            - text: FileManager
+          - treeitem " Filter" [ref=e176] [cursor=pointer]:
+            - generic [ref=e177]: 
+            - text: Filter
+          - treeitem " FlatColorPicker" [ref=e178] [cursor=pointer]:
+            - generic [ref=e179]: 
+            - text: FlatColorPicker
+          - treeitem " FloatingActionButton" [ref=e180] [cursor=pointer]:
+            - generic [ref=e181]: 
+            - text: FloatingActionButton
+          - treeitem " FloatingToolBar" [ref=e182] [cursor=pointer]:
+            - generic [ref=e183]: 
+            - text: FloatingToolBar
+          - treeitem " Form" [ref=e184] [cursor=pointer]:
+            - generic [ref=e185]: 
+            - text: Form
+          - treeitem " Funnel Charts" [ref=e186] [cursor=pointer]:
+            - generic [ref=e187]: 
+            - text: Funnel Charts
+          - treeitem " Effects" [ref=e188] [cursor=pointer]:
+            - generic [ref=e189]: 
+            - text: Effects
+          - treeitem " Gantt" [ref=e190] [cursor=pointer]:
+            - generic [ref=e191]: 
+            - text: Gantt   
+          - treeitem " Globalization" [ref=e192] [cursor=pointer]:
+            - generic [ref=e193]: 
+            - text: Globalization
+          - treeitem " Grid" [expanded] [ref=e194] [cursor=pointer]:
+            - generic [ref=e195]: 
+            - text: Grid
+            - group [ref=e196]:
+              - treeitem "Overview" [ref=e197]
+              - treeitem "Basic Usage" [ref=e198]
+              - treeitem "Initialization from Table" [ref=e199]
+              - treeitem "MVVM" [ref=e200]
+              - treeitem " Data Binding" [ref=e201]:
+                - generic [ref=e202]: 
+                - text: Data Binding
+                - group [ref=e203]:
+                  - treeitem "Binding to Local Data" [ref=e204]
+                  - treeitem "Binding to Remote Data" [ref=e205]
+                  - treeitem "Binding to GraphQL Service" [ref=e206]
+                  - treeitem "Binding to SignalR" [ref=e207]
+                  - treeitem "Working Offline" [ref=e208]
+              - treeitem " Smart Grid" [ref=e209]:
+                - generic [ref=e210]: 
+                - text: Smart Grid
+                - group [ref=e211]:
+                  - treeitem "AI Smart Box" [ref=e212]
+                  - treeitem "AI Chat Assistant" [ref=e213]
+                  - treeitem "AI Toolbar Assistant" [ref=e214]
+                  - treeitem "AI Row Highlight" [ref=e215]
+                  - treeitem "AI Assistant - Custom Column" [ref=e216]
+                  - treeitem "Semantic Search" [ref=e217]
+              - treeitem " Exporting" [ref=e218]:
+                - generic [ref=e219]: 
+                - text: Exporting
+                - group [ref=e220]:
+                  - treeitem "Export to Excel" [ref=e221]
+                  - treeitem "Export to PDF" [ref=e222]
+                  - treeitem "Export to CSV" [ref=e223]
+                  - treeitem "Selection & Export" [ref=e224]
+                  - treeitem "Copy to Excel" [ref=e225]
+              - treeitem " Data Editing" [ref=e226]:
+                - generic [ref=e227]: 
+                - text: Data Editing
+                - group [ref=e228]:
+                  - treeitem "Batch Editing" [ref=e229]
+                  - treeitem "Batch Editing OData-v4" [ref=e230]
+                  - treeitem "Inline Editing" [ref=e231]
+                  - treeitem "Popup Editing" [ref=e232]
+                  - treeitem "Editing Custom Editor" [ref=e233]
+                  - treeitem "Custom Validator Editing" [ref=e234]
+                  - treeitem "Toggle Edit Mode" [ref=e235]
+                  - treeitem "Toolbar Editing Tools" [ref=e236]
+              - treeitem " Scrolling" [ref=e237]:
+                - generic [ref=e238]: 
+                - text: Scrolling
+                - group [ref=e239]:
+                  - treeitem "Virtualization of Local Data" [ref=e240]
+                  - treeitem "Virtualization of Remote Data" [ref=e241]
+                  - treeitem "Column Virtualization" [ref=e242]
+                  - treeitem "Endless Scrolling of Local Data" [ref=e243]
+                  - treeitem "Endless Scrolling of Remote Data" [ref=e244]
+                  - treeitem "Scroll To Item" [ref=e245]
+              - treeitem " Filtering" [ref=e246]:
+                - generic [ref=e247]: 
+                - text: Filtering
+                - group [ref=e248]:
+                  - treeitem "Filter Row" [ref=e249]
+                  - treeitem "Filter Multi Checkboxes" [ref=e250]
+                  - treeitem "Filter Menu Customization" [ref=e251]
+              - treeitem " Grouping" [ref=e252]:
+                - generic [ref=e253]: 
+                - text: Grouping
+                - group [ref=e254]:
+                  - treeitem "Aggregates" [ref=e255]
+                  - treeitem "Sticky Groups" [ref=e256]
+                  - treeitem "Hiding Grouped Columns" [ref=e257]
+                  - treeitem "Group Paging of Remote Data" [ref=e258]
+                  - treeitem "Server Grouping with Virtualization" [ref=e259]
+              - treeitem " Functionality" [ref=e260]:
+                - generic [ref=e261]: 
+                - text: Functionality
+                - group [ref=e262]:
+                  - treeitem "Adaptive Mode" [ref=e263]
+                  - treeitem "Toolbar Tools" [ref=e264]
+                  - treeitem "Stacked Display Mode" [ref=e265]
+                  - treeitem "Drag & Drop" [ref=e266]
+                  - treeitem "Paste from Excel" [ref=e267]
+                  - treeitem "Row & Column Spanning" [ref=e268]
+                  - treeitem "Row Resizing" [ref=e269]
+                  - treeitem "Sizing" [ref=e270]
+                  - treeitem "Context Menu" [ref=e271]
+                  - treeitem "Sorting" [ref=e272]
+                  - treeitem "Search Panel" [ref=e273]
+                  - treeitem "Selection" [ref=e274]
+                  - treeitem "Checkbox Selection" [ref=e275]
+                  - treeitem "Selection Aggregates" [ref=e276]
+                  - treeitem "Hierarchy" [ref=e277]
+                  - treeitem "Persist State" [ref=e278]
+                  - treeitem "Pager Functionality" [ref=e279]
+                  - treeitem "Responsive Columns" [ref=e280]
+                  - treeitem "Chart Integration" [ref=e281]
+                  - treeitem "Row Pinning" [ref=e282]
+              - treeitem " Templates" [ref=e283]:
+                - generic [ref=e284]: 
+                - text: Templates
+                - group [ref=e285]:
+                  - treeitem "Toolbar Template" [ref=e286]
+                  - treeitem "Row Template" [ref=e287]
+                  - treeitem "Detail Template" [ref=e288]
+              - treeitem " Columns" [ref=e289]:
+                - generic [ref=e290]: 
+                - text: Columns
+                - group [ref=e291]:
+                  - treeitem "Frozen Columns" [ref=e292]
+                  - treeitem "Sticky Columns" [ref=e293]
+                  - treeitem "Multi-column Headers" [ref=e294]
+                  - treeitem "Column Reordering" [ref=e295]
+                  - treeitem "Column Resizing" [ref=e296]
+                  - treeitem "Column Menu" [ref=e297]
+                  - treeitem "Toolbar Columns Menu" [ref=e298]
+                  - treeitem "ForeignKey Column" [ref=e299]
+                  - treeitem "ForeignKey Column Binding" [ref=e300]
+                  - treeitem "Custom Command" [ref=e301]
+                  - treeitem "Content Alignment" [ref=e302]
+              - treeitem " API" [ref=e303]:
+                - generic [ref=e304]: 
+                - text: API
+                - group [ref=e305]:
+                  - treeitem "Events" [ref=e306]
+                  - treeitem "API" [ref=e307]
+              - treeitem " Accessibility and Internationalization" [ref=e308]:
+                - generic [ref=e309]: 
+                - text: Accessibility and Internationalization
+                - group [ref=e310]:
+                  - treeitem "Localization" [ref=e311]
+                  - treeitem "RTL Support" [ref=e312]
+                  - treeitem "Keyboard Navigation" [ref=e313]
+                  - treeitem "Draggable Interaction Alternatives" [ref=e314]
+          - treeitem " Heatmap" [ref=e315] [cursor=pointer]:
+            - generic [ref=e316]: 
+            - text: Heatmap
+          - treeitem " ImageEditor Updated" [ref=e317] [cursor=pointer]:
+            - generic [ref=e318]: 
+            - text: ImageEditor
+            - generic [ref=e319]: Updated
+          - treeitem " Inline AI Prompt" [ref=e320] [cursor=pointer]:
+            - generic [ref=e321]: 
+            - text: Inline AI Prompt
+          - treeitem " Line Charts" [ref=e322] [cursor=pointer]:
+            - generic [ref=e323]: 
+            - text: Line Charts   
+          - treeitem " Linear Gauge" [ref=e324] [cursor=pointer]:
+            - generic [ref=e325]: 
+            - text: Linear Gauge
+          - treeitem " ListBox" [ref=e326] [cursor=pointer]:
+            - generic [ref=e327]: 
+            - text: ListBox
+          - treeitem " ListView" [ref=e328] [cursor=pointer]:
+            - generic [ref=e329]: 
+            - text: ListView
+          - treeitem " LLM Kit" [ref=e330] [cursor=pointer]:
+            - generic [ref=e331]: 
+            - text: LLM Kit
+          - treeitem " Loader" [ref=e332] [cursor=pointer]:
+            - generic [ref=e333]: 
+            - text: Loader
+          - treeitem " Map" [ref=e334] [cursor=pointer]:
+            - generic [ref=e335]: 
+            - text: Map
+          - treeitem " MaskedTextBox" [ref=e336] [cursor=pointer]:
+            - generic [ref=e337]: 
+            - text: MaskedTextBox
+          - treeitem " MediaPlayer" [ref=e338] [cursor=pointer]:
+            - generic [ref=e339]: 
+            - text: MediaPlayer
+          - treeitem " Menu" [ref=e340] [cursor=pointer]:
+            - generic [ref=e341]: 
+            - text: Menu
+          - treeitem " MultiColumnComboBox" [ref=e342] [cursor=pointer]:
+            - generic [ref=e343]: 
+            - text: MultiColumnComboBox
+          - treeitem " MultiSelect" [ref=e344] [cursor=pointer]:
+            - generic [ref=e345]: 
+            - text: MultiSelect
+          - treeitem " MultiViewCalendar" [ref=e346] [cursor=pointer]:
+            - generic [ref=e347]: 
+            - text: MultiViewCalendar
+          - treeitem " MVVM" [ref=e348] [cursor=pointer]:
+            - generic [ref=e349]: 
+            - text: MVVM
+          - treeitem " Notification" [ref=e350] [cursor=pointer]:
+            - generic [ref=e351]: 
+            - text: Notification
+          - treeitem " NumericTextBox" [ref=e352] [cursor=pointer]:
+            - generic [ref=e353]: 
+            - text: NumericTextBox
+          - treeitem " OrgChart" [ref=e354] [cursor=pointer]:
+            - generic [ref=e355]: 
+            - text: OrgChart
+          - treeitem " OTP Input" [ref=e356] [cursor=pointer]:
+            - generic [ref=e357]: 
+            - text: OTP Input
+          - treeitem " Pager" [ref=e358] [cursor=pointer]:
+            - generic [ref=e359]: 
+            - text: Pager
+          - treeitem " PanelBar" [ref=e360] [cursor=pointer]:
+            - generic [ref=e361]: 
+            - text: PanelBar
+          - treeitem " PDF Export" [ref=e362] [cursor=pointer]:
+            - generic [ref=e363]: 
+            - text: PDF Export
+          - treeitem " PDFViewer" [ref=e364] [cursor=pointer]:
+            - generic [ref=e365]: 
+            - text: PDFViewer
+          - treeitem " Pie Charts" [ref=e366] [cursor=pointer]:
+            - generic [ref=e367]: 
+            - text: Pie Charts
+          - treeitem " PivotGrid" [ref=e368] [cursor=pointer]:
+            - generic [ref=e369]: 
+            - text: PivotGrid
+          - treeitem " PivotGridV2" [ref=e370] [cursor=pointer]:
+            - generic [ref=e371]: 
+            - text: PivotGridV2
+          - treeitem " Polar Charts" [ref=e372] [cursor=pointer]:
+            - generic [ref=e373]: 
+            - text: Polar Charts
+          - treeitem " Popover" [ref=e374] [cursor=pointer]:
+            - generic [ref=e375]: 
+            - text: Popover
+          - treeitem " ProgressBar" [ref=e376] [cursor=pointer]:
+            - generic [ref=e377]: 
+            - text: ProgressBar
+          - treeitem " PromptBox" [ref=e378] [cursor=pointer]:
+            - generic [ref=e379]: 
+            - text: PromptBox
+          - treeitem " PropertyGrid" [ref=e380] [cursor=pointer]:
+            - generic [ref=e381]: 
+            - text: PropertyGrid
+          - treeitem " Pyramid Charts" [ref=e382] [cursor=pointer]:
+            - generic [ref=e383]: 
+            - text: Pyramid Charts
+          - treeitem " QR Code" [ref=e384] [cursor=pointer]:
+            - generic [ref=e385]: 
+            - text: QR Code
+          - treeitem " Radar Charts" [ref=e386] [cursor=pointer]:
+            - generic [ref=e387]: 
+            - text: Radar Charts
+          - treeitem " Radial Gauge" [ref=e388] [cursor=pointer]:
+            - generic [ref=e389]: 
+            - text: Radial Gauge
+          - treeitem " RadioButton" [ref=e390] [cursor=pointer]:
+            - generic [ref=e391]: 
+            - text: RadioButton
+          - treeitem " RadioGroup" [ref=e392] [cursor=pointer]:
+            - generic [ref=e393]: 
+            - text: RadioGroup
+          - treeitem " Range Area Charts" [ref=e394] [cursor=pointer]:
+            - generic [ref=e395]: 
+            - text: Range Area Charts
+          - treeitem " Range Bar Charts" [ref=e396] [cursor=pointer]:
+            - generic [ref=e397]: 
+            - text: Range Bar Charts
+          - treeitem " Rating" [ref=e398] [cursor=pointer]:
+            - generic [ref=e399]: 
+            - text: Rating
+          - treeitem " Responsive Panel" [ref=e400] [cursor=pointer]:
+            - generic [ref=e401]: 
+            - text: Responsive Panel
+          - treeitem " Ripple Container" [ref=e402] [cursor=pointer]:
+            - generic [ref=e403]: 
+            - text: Ripple Container
+          - treeitem " Sankey Diagram" [ref=e404] [cursor=pointer]:
+            - generic [ref=e405]: 
+            - text: Sankey Diagram
+          - treeitem " Scatter Charts" [ref=e406] [cursor=pointer]:
+            - generic [ref=e407]: 
+            - text: Scatter Charts   
+          - treeitem " Scheduler Updated" [ref=e408] [cursor=pointer]:
+            - generic [ref=e409]: 
+            - text: Scheduler
+            - generic [ref=e410]: Updated
+            - text:    
+          - treeitem " ScrollView" [ref=e411] [cursor=pointer]:
+            - generic [ref=e412]: 
+            - text: ScrollView
+          - treeitem " SegmentedControl" [ref=e413] [cursor=pointer]:
+            - generic [ref=e414]: 
+            - text: SegmentedControl
+          - treeitem " Signature" [ref=e415] [cursor=pointer]:
+            - generic [ref=e416]: 
+            - text: Signature
+          - treeitem " SkeletonContainer" [ref=e417] [cursor=pointer]:
+            - generic [ref=e418]: 
+            - text: SkeletonContainer
+          - treeitem " Slider" [ref=e419] [cursor=pointer]:
+            - generic [ref=e420]: 
+            - text: Slider
+          - treeitem " SmartPasteButton" [ref=e421] [cursor=pointer]:
+            - generic [ref=e422]: 
+            - text: SmartPasteButton
+          - treeitem " Sortable" [ref=e423] [cursor=pointer]:
+            - generic [ref=e424]: 
+            - text: Sortable
+          - treeitem " Sparklines" [ref=e425] [cursor=pointer]:
+            - generic [ref=e426]: 
+            - text: Sparklines
+          - treeitem " SpeechToTextButton" [ref=e427] [cursor=pointer]:
+            - generic [ref=e428]: 
+            - text: SpeechToTextButton
+          - treeitem " SplitButton" [ref=e429] [cursor=pointer]:
+            - generic [ref=e430]: 
+            - text: SplitButton
+          - treeitem " Splitter" [ref=e431] [cursor=pointer]:
+            - generic [ref=e432]: 
+            - text: Splitter
+          - treeitem " Spreadsheet" [ref=e433] [cursor=pointer]:
+            - generic [ref=e434]: 
+            - text: Spreadsheet
+          - treeitem " Stepper" [ref=e435] [cursor=pointer]:
+            - generic [ref=e436]: 
+            - text: Stepper
+          - treeitem " Stock Charts" [ref=e437] [cursor=pointer]:
+            - generic [ref=e438]: 
+            - text: Stock Charts
+          - treeitem " Styling" [ref=e439] [cursor=pointer]:
+            - generic [ref=e440]: 
+            - text: Styling
+          - treeitem " Switch" [ref=e441] [cursor=pointer]:
+            - generic [ref=e442]: 
+            - text: Switch
+          - treeitem " TabStrip" [ref=e443] [cursor=pointer]:
+            - generic [ref=e444]: 
+            - text: TabStrip
+          - treeitem " TaskBoard" [ref=e445] [cursor=pointer]:
+            - generic [ref=e446]: 
+            - text: TaskBoard
+          - treeitem " Templates" [ref=e447] [cursor=pointer]:
+            - generic [ref=e448]: 
+            - text: Templates
+          - treeitem " TextArea" [ref=e449] [cursor=pointer]:
+            - generic [ref=e450]: 
+            - text: TextArea
+          - treeitem " TextBox" [ref=e451] [cursor=pointer]:
+            - generic [ref=e452]: 
+            - text: TextBox
+          - treeitem " TileLayout" [ref=e453] [cursor=pointer]:
+            - generic [ref=e454]: 
+            - text: TileLayout
+          - treeitem " TimeDurationPicker" [ref=e455] [cursor=pointer]:
+            - generic [ref=e456]: 
+            - text: TimeDurationPicker
+          - treeitem " Timeline" [ref=e457] [cursor=pointer]:
+            - generic [ref=e458]: 
+            - text: Timeline
+          - treeitem " TimePicker" [ref=e459] [cursor=pointer]:
+            - generic [ref=e460]: 
+            - text: TimePicker
+          - treeitem " ToggleButton" [ref=e461] [cursor=pointer]:
+            - generic [ref=e462]: 
+            - text: ToggleButton
+          - treeitem " ToolBar" [ref=e463] [cursor=pointer]:
+            - generic [ref=e464]: 
+            - text: ToolBar
+          - treeitem " Tooltip" [ref=e465] [cursor=pointer]:
+            - generic [ref=e466]: 
+            - text: Tooltip
+          - treeitem " Touch Events" [ref=e467] [cursor=pointer]:
+            - generic [ref=e468]: 
+            - text: Touch Events
+          - treeitem " TreeList" [ref=e469] [cursor=pointer]:
+            - generic [ref=e470]: 
+            - text: TreeList 
+          - treeitem " TreeMap" [ref=e471] [cursor=pointer]:
+            - generic [ref=e472]: 
+            - text: TreeMap
+          - treeitem " TreeView" [ref=e473] [cursor=pointer]:
+            - generic [ref=e474]: 
+            - text: TreeView    
+          - treeitem " Upload" [ref=e475] [cursor=pointer]:
+            - generic [ref=e476]: 
+            - text: Upload
+          - treeitem " Validator" [ref=e477] [cursor=pointer]:
+            - generic [ref=e478]: 
+            - text: Validator
+          - treeitem " Waterfall Charts" [ref=e479] [cursor=pointer]:
+            - generic [ref=e480]: 
+            - text: Waterfall Charts
+          - treeitem " Window" [ref=e481] [cursor=pointer]:
+            - generic [ref=e482]: 
+            - text: Window
+          - treeitem " Wizard" [ref=e483] [cursor=pointer]:
+            - generic [ref=e484]: 
+            - text: Wizard
+      - generic [ref=e485]:
+        - generic [ref=e486]:
+          - navigation "Demos breadcrumbs" [ref=e487]:
+            - list [ref=e488]:
+              - listitem [ref=e489]:
+                - link "Components" [ref=e490] [cursor=pointer]:
+                  - /url: /kendo-ui
+                - generic [ref=e491]: /
+              - listitem [ref=e492]:
+                - link "Grid" [ref=e493] [cursor=pointer]:
+                  - /url: /kendo-ui/grid
+                - generic [ref=e494]: /
+              - listitem [ref=e495]:
+                - link "Overview" [ref=e496]:
+                  - /url: ""
+          - heading "Kendo UI for jQuery Grid Overview" [level=1] [ref=e497]
+          - generic [ref=e498]:
+            - list [ref=e505]:
+              - listitem [ref=e506]:
+                - button "EXAMPLE" [ref=e509] [cursor=pointer]
+                - button "VIEW SOURCE" [ref=e512] [cursor=pointer]
+              - listitem [ref=e516]
+              - listitem [ref=e517] [cursor=pointer]:
+                - button "EDIT IN" [ref=e518]
+              - listitem [aria-hidden] [ref=e520]
+              - listitem [ref=e521] [cursor=pointer]:
+                - button "Open in New Window" [ref=e522]
+              - listitem [aria-hidden] [ref=e523]
+              - listitem [ref=e524] [cursor=pointer]:
+                - button "Enlarge" [ref=e525]
+              - listitem [ref=e526] [cursor=pointer]:
+                - generic [ref=e528]:
+                  - button "Change theme" [ref=e804]:
+                    - generic [ref=e805]: Meridian
+                  - button "Switch to Dark Mode" [ref=e814]
+                  - button "Theme Customization" [ref=e817]
+            - generic [ref=e821]:
+              - toolbar "grid toolbar" [ref=e822]:
+                - button "Export to Excel" [ref=e823] [cursor=pointer]
+                - button "Export to PDF" [ref=e828] [cursor=pointer]
+                - textbox "Search..." [ref=e839]
+              - toolbar "grid grouping header" [ref=e840]:
+                - button "Category" [ref=e842] [cursor=pointer]
+              - rowgroup [ref=e869]:
+                - row [ref=e870]:
+                  - columnheader [ref=e871]
+                  - columnheader "Select all rows" [ref=e872]:
+                    - checkbox "Select all rows" [ref=e874] [cursor=pointer]
+                  - columnheader "Product Name" [ref=e875]:
+                    - generic [ref=e876]:
+                      - generic [ref=e877] [cursor=pointer]: Product Name
+                      - link [aria-hidden] [ref=e879] [cursor=pointer]:
+                        - /url: "#"
+                  - columnheader "Price" [ref=e883]:
+                    - generic [ref=e884]:
+                      - generic [ref=e885] [cursor=pointer]: Price
+                      - link [aria-hidden] [ref=e887] [cursor=pointer]:
+                        - /url: "#"
+                  - columnheader "In Stock" [ref=e891]:
+                    - generic [ref=e892]:
+                      - generic [ref=e893] [cursor=pointer]: In Stock
+                      - link [aria-hidden] [ref=e895] [cursor=pointer]:
+                        - /url: "#"
+                  - columnheader "Category" [ref=e899]:
+                    - generic [ref=e900]:
+                      - generic [ref=e901] [cursor=pointer]: Category
+                      - link [aria-hidden] [ref=e903] [cursor=pointer]:
+                        - /url: "#"
+                  - columnheader "Rating" [ref=e907]:
+                    - generic [ref=e908]:
+                      - generic [ref=e909] [cursor=pointer]: Rating
+                      - link [aria-hidden] [ref=e911] [cursor=pointer]:
+                        - /url: "#"
+                  - columnheader "Country" [ref=e915]:
+                    - generic [ref=e916]:
+                      - generic [ref=e917] [cursor=pointer]: Country
+                      - link [aria-hidden] [ref=e919] [cursor=pointer]:
+                        - /url: "#"
+                  - columnheader "Units" [ref=e923]:
+                    - generic [ref=e924]:
+                      - generic [ref=e925] [cursor=pointer]: Units
+                      - link [aria-hidden] [ref=e927] [cursor=pointer]:
+                        - /url: "#"
+                  - columnheader "Total Sales" [ref=e931]:
+                    - generic [ref=e932]:
+                      - generic [ref=e933] [cursor=pointer]: Total Sales
+                      - link [aria-hidden] [ref=e935] [cursor=pointer]:
+                        - /url: "#"
+                  - columnheader "Target Sales" [ref=e939]:
+                    - generic [ref=e940]:
+                      - generic [ref=e941] [cursor=pointer]: Target Sales
+                      - link [aria-hidden] [ref=e943] [cursor=pointer]:
+                        - /url: "#"
+                  - columnheader [ref=e947]
+              - grid [ref=e950]:
+                - rowgroup [ref=e964]:
+                  - row [ref=e965]:
+                    - 'gridcell "Category: Seafood, Total Sales: $21,100.00" [expanded] [ref=e966]':
+                      - paragraph [ref=e967]:
+                        - link [aria-hidden] [ref=e968] [cursor=pointer]:
+                          - /url: "#"
+                        - generic [ref=e971]: "Category: Seafood, Total Sales: $21,100.00"
+                  - row [ref=e972]:
+                    - gridcell [ref=e973]
+                    - gridcell [ref=e974]:
+                      - checkbox "Select row" [ref=e977] [cursor=pointer]
+                    - gridcell "Ikura" [ref=e978]
+                    - gridcell "$31.00" [ref=e981]
+                    - gridcell "not available" [ref=e982]
+                    - gridcell "Seafood" [ref=e985]
+                    - gridcell [ref=e986]:
+                      - slider "Rating" [ref=e987]:
+                        - generic [ref=e988]:
+                          - generic "1" [ref=e989]
+                          - generic "2" [ref=e990]
+                          - generic "3" [ref=e991]
+                          - generic "4" [ref=e992]
+                          - generic "5" [ref=e993]
+                    - gridcell [ref=e994]:
+                      - img "Kendo UI for jQuery Grid Great Britain Flag" [ref=e2041]
+                    - gridcell "31" [ref=e996]
+                    - gridcell "$2,800.00" [ref=e997]
+                    - gridcell [ref=e998]:
+                      - document [ref=e999]:
+                        - img [ref=e1001]:
+                          - generic [ref=e1006]:
+                            - generic "28%" [ref=e1010]
+                            - generic [ref=e1012]: 28%
+                    - gridcell [ref=e1015]:
+                      - button "Delete" [ref=e1016] [cursor=pointer]
+                  - row [ref=e1021]:
+                    - gridcell [ref=e1022]
+                    - gridcell [ref=e1023]:
+                      - checkbox "Select row" [ref=e1026] [cursor=pointer]
+                    - gridcell "Konbu" [ref=e1027]
+                    - gridcell "$6.00" [ref=e1030]
+                    - gridcell "not available" [ref=e1031]
+                    - gridcell "Seafood" [ref=e1034]
+                    - gridcell [ref=e1035]:
+                      - slider "Rating" [ref=e1036]:
+                        - generic [ref=e1037]:
+                          - generic "1" [ref=e1038]
+                          - generic "2" [ref=e1039]
+                          - generic "3" [ref=e1040]
+                          - generic "4" [ref=e1041]
+                          - generic "5" [ref=e1042]
+                    - gridcell [ref=e1043]:
+                      - img "Kendo UI for jQuery Grid Italy Flag" [ref=e2042]
+                    - gridcell "24" [ref=e1045]
+                    - gridcell "$1,900.00" [ref=e1046]
+                    - gridcell [ref=e1047]:
+                      - document [ref=e1048]:
+                        - img [ref=e1050]:
+                          - generic [ref=e1055]:
+                            - generic "19%" [ref=e1059]
+                            - generic [ref=e1061]: 19%
+                    - gridcell [ref=e1064]:
+                      - button "Delete" [ref=e1065] [cursor=pointer]
+                  - row [ref=e1070]:
+                    - gridcell [ref=e1071]
+                    - gridcell [ref=e1072]:
+                      - checkbox "Select row" [ref=e1075] [cursor=pointer]
+                    - gridcell "Carnarvon Tigers" [ref=e1076]
+                    - gridcell "$62.50" [ref=e1079]
+                    - gridcell "available" [ref=e1080]
+                    - gridcell "Seafood" [ref=e1083]
+                    - gridcell [ref=e1084]:
+                      - slider "Rating" [ref=e1085]:
+                        - generic [ref=e1086]:
+                          - generic "1" [ref=e1087]
+                          - generic "2" [ref=e1088]
+                          - generic "3" [ref=e1089]
+                          - generic "4" [ref=e1090]
+                          - generic "5" [ref=e1091]
+                    - gridcell [ref=e1092]:
+                      - img "Kendo UI for jQuery Grid Great Britain Flag" [ref=e2043]
+                    - gridcell "42" [ref=e1094]
+                    - gridcell "$6,400.00" [ref=e1095]
+                    - gridcell [ref=e1096]:
+                      - document [ref=e1097]:
+                        - img [ref=e1099]:
+                          - generic [ref=e1104]:
+                            - generic "64%" [ref=e1108]
+                            - generic [ref=e1110]: 64%
+                    - gridcell [ref=e1113]:
+                      - button "Delete" [ref=e1114] [cursor=pointer]
+                  - row [ref=e1119]:
+                    - gridcell [ref=e1120]
+                    - gridcell [ref=e1121]:
+                      - checkbox "Select row" [ref=e1124] [cursor=pointer]
+                    - gridcell "Nord-Ost Matjeshering" [ref=e1125]
+                    - gridcell "$25.89" [ref=e1128]
+                    - gridcell "not available" [ref=e1129]
+                    - gridcell "Seafood" [ref=e1132]
+                    - gridcell [ref=e1133]:
+                      - slider "Rating" [ref=e1134]:
+                        - generic [ref=e1135]:
+                          - generic "1" [ref=e1136]
+                          - generic "2" [ref=e1137]
+                          - generic "3" [ref=e1138]
+                          - generic "4" [ref=e1139]
+                          - generic "5" [ref=e1140]
+                    - gridcell [ref=e1141]:
+                      - img "Kendo UI for jQuery Grid Great Britain Flag" [ref=e2044]
+                    - gridcell "10" [ref=e1143]
+                    - gridcell "$10,000.00" [ref=e1144]
+                    - gridcell [ref=e1145]:
+                      - document [ref=e1146]:
+                        - img [ref=e1148]:
+                          - generic [ref=e1153]:
+                            - generic "100%" [ref=e1157]
+                            - generic [ref=e1159]: 100%
+                    - gridcell [ref=e1162]:
+                      - button "Delete" [ref=e1163] [cursor=pointer]
+                  - row [ref=e1168]:
+                    - 'gridcell "Category: Produce, Total Sales: $27,300.00" [expanded] [ref=e1169]':
+                      - paragraph [ref=e1170]:
+                        - link [aria-hidden] [ref=e1171] [cursor=pointer]:
+                          - /url: "#"
+                        - generic [ref=e1174]: "Category: Produce, Total Sales: $27,300.00"
+                  - row [ref=e1175]:
+                    - gridcell [ref=e1176]
+                    - gridcell [ref=e1177]:
+                      - checkbox "Select row" [ref=e1180] [cursor=pointer]
+                    - gridcell "Uncle Bob's Organic Dried Pears" [ref=e1181]
+                    - gridcell "$30.00" [ref=e1184]
+                    - gridcell "available" [ref=e1185]
+                    - gridcell "Produce" [ref=e1188]
+                    - gridcell [ref=e1189]:
+                      - slider "Rating" [ref=e1190]:
+                        - generic [ref=e1191]:
+                          - generic "1" [ref=e1192]
+                          - generic "2" [ref=e1193]
+                          - generic "3" [ref=e1194]
+                          - generic "4" [ref=e1195]
+                          - generic "5" [ref=e1196]
+                    - gridcell [ref=e1197]:
+                      - img "Kendo UI for jQuery Grid Italy Flag" [ref=e2045]
+                    - gridcell "15" [ref=e1199]
+                    - gridcell "$8,400.00" [ref=e1200]
+                    - gridcell [ref=e1201]:
+                      - document [ref=e1202]:
+                        - img [ref=e1204]:
+                          - generic [ref=e1209]:
+                            - generic "84%" [ref=e1213]
+                            - generic [ref=e1215]: 84%
+                    - gridcell [ref=e1218]:
+                      - button "Delete" [ref=e1219] [cursor=pointer]
+                  - row [ref=e1224]:
+                    - gridcell [ref=e1225]
+                    - gridcell [ref=e1226]:
+                      - checkbox "Select row" [ref=e1229] [cursor=pointer]
+                    - gridcell "Tofu" [ref=e1230]
+                    - gridcell "$23.25" [ref=e1233]
+                    - gridcell "available" [ref=e1234]
+                    - gridcell "Produce" [ref=e1237]
+                    - gridcell [ref=e1238]:
+                      - slider "Rating" [ref=e1239]:
+                        - generic [ref=e1240]:
+                          - generic "1" [ref=e1241]
+                          - generic "2" [ref=e1242]
+                          - generic "3" [ref=e1243]
+                          - generic "4" [ref=e1244]
+                          - generic "5" [ref=e1245]
+                    - gridcell [ref=e1246]:
+                      - img "Kendo UI for jQuery Grid India Flag" [ref=e2046]
+                    - gridcell "35" [ref=e1248]
+                    - gridcell "$9,300.00" [ref=e1249]
+                    - gridcell [ref=e1250]:
+                      - document [ref=e1251]:
+                        - img [ref=e1253]:
+                          - generic [ref=e1258]:
+                            - generic "93%" [ref=e1262]
+                            - generic [ref=e1264]: 93%
+                    - gridcell [ref=e1267]:
+                      - button "Delete" [ref=e1268] [cursor=pointer]
+                  - row [ref=e1273]:
+                    - gridcell [ref=e1274]
+                    - gridcell [ref=e1275]:
+                      - checkbox "Select row" [ref=e1278] [cursor=pointer]
+                    - gridcell "Rössle Sauerkraut" [ref=e1279]
+                    - gridcell "$45.60" [ref=e1282]
+                    - gridcell "available" [ref=e1283]
+                    - gridcell "Produce" [ref=e1286]
+                    - gridcell [ref=e1287]:
+                      - slider "Rating" [ref=e1288]:
+                        - generic [ref=e1289]:
+                          - generic "1" [ref=e1290]
+                          - generic "2" [ref=e1291]
+                          - generic "3" [ref=e1292]
+                          - generic "4" [ref=e1293]
+                          - generic "5" [ref=e1294]
+                    - gridcell [ref=e1295]:
+                      - img "Kendo UI for jQuery Grid Great Britain Flag" [ref=e2047]
+                    - gridcell "26" [ref=e1297]
+                    - gridcell "$6,200.00" [ref=e1298]
+                    - gridcell [ref=e1299]:
+                      - document [ref=e1300]:
+                        - img [ref=e1302]:
+                          - generic [ref=e1307]:
+                            - generic "62%" [ref=e1311]
+                            - generic [ref=e1313]: 62%
+                    - gridcell [ref=e1316]:
+                      - button "Delete" [ref=e1317] [cursor=pointer]
+                  - row [ref=e1322]:
+                    - gridcell [ref=e1323]
+                    - gridcell [ref=e1324]:
+                      - checkbox "Select row" [ref=e1327] [cursor=pointer]
+                    - gridcell "Manjimup Dried Apples" [ref=e1328]
+                    - gridcell "$53.00" [ref=e1331]
+                    - gridcell "not available" [ref=e1332]
+                    - gridcell "Produce" [ref=e1335]
+                    - gridcell [ref=e1336]:
+                      - slider "Rating" [ref=e1337]:
+                        - generic [ref=e1338]:
+                          - generic "1" [ref=e1339]
+                          - generic "2" [ref=e1340]
+                          - generic "3" [ref=e1341]
+                          - generic "4" [ref=e1342]
+                          - generic "5" [ref=e1343]
+                    - gridcell [ref=e1344]:
+                      - img "Kendo UI for jQuery Grid Great Britain Flag" [ref=e2048]
+                    - gridcell "20" [ref=e1346]
+                    - gridcell "$900.00" [ref=e1347]
+                    - gridcell [ref=e1348]:
+                      - document [ref=e1349]:
+                        - img [ref=e1351]:
+                          - generic [ref=e1356]:
+                            - generic "9%" [ref=e1360]
+                            - generic [ref=e1362]: 9%
+                    - gridcell [ref=e1365]:
+                      - button "Delete" [ref=e1366] [cursor=pointer]
+                  - row [ref=e1371]:
+                    - gridcell [ref=e1372]
+                    - gridcell [ref=e1373]:
+                      - checkbox "Select row" [ref=e1376] [cursor=pointer]
+                    - gridcell "Longlife Tofu" [ref=e1377]
+                    - gridcell "$10.00" [ref=e1380]
+                    - gridcell "not available" [ref=e1381]
+                    - gridcell "Produce" [ref=e1384]
+                    - gridcell [ref=e1385]:
+                      - slider "Rating" [ref=e1386]:
+                        - generic [ref=e1387]:
+                          - generic "1" [ref=e1388]
+                          - generic "2" [ref=e1389]
+                          - generic "3" [ref=e1390]
+                          - generic "4" [ref=e1391]
+                          - generic "5" [ref=e1392]
+                    - gridcell [ref=e1393]:
+                      - img "Kendo UI for jQuery Grid Great Britain Flag" [ref=e2049]
+                    - gridcell "4" [ref=e1395]
+                    - gridcell "$2,500.00" [ref=e1396]
+                    - gridcell [ref=e1397]:
+                      - document [ref=e1398]:
+                        - img [ref=e1400]:
+                          - generic [ref=e1405]:
+                            - generic "25%" [ref=e1409]
+                            - generic [ref=e1411]: 25%
+                    - gridcell [ref=e1414]:
+                      - button "Delete" [ref=e1415] [cursor=pointer]
+                  - row [ref=e1420]:
+                    - 'gridcell "Category: Meat/Poultry, Total Sales: $39,200.00" [expanded] [ref=e1421]':
+                      - paragraph [ref=e1422]:
+                        - link [aria-hidden] [ref=e1423] [cursor=pointer]:
+                          - /url: "#"
+                        - generic [ref=e1426]: "Category: Meat/Poultry, Total Sales: $39,200.00"
+                  - row [ref=e1427]:
+                    - gridcell [ref=e1428]
+                    - gridcell [ref=e1429]:
+                      - checkbox "Select row" [ref=e1432] [cursor=pointer]
+                    - gridcell "Mishi Kobe Niku" [ref=e1433]
+                    - gridcell "$97.00" [ref=e1436]
+                    - gridcell "available" [ref=e1437]
+                    - gridcell "Meat/Poultry" [ref=e1440]
+                    - gridcell [ref=e1441]:
+                      - slider "Rating" [ref=e1442]:
+                        - generic [ref=e1443]:
+                          - generic "1" [ref=e1444]
+                          - generic "2" [ref=e1445]
+                          - generic "3" [ref=e1446]
+                          - generic "4" [ref=e1447]
+                          - generic "5" [ref=e1448]
+                    - gridcell [ref=e1449]:
+                      - img "Kendo UI for jQuery Grid Italy Flag" [ref=e2050]
+                    - gridcell "29" [ref=e1451]
+                    - gridcell "$5,100.00" [ref=e1452]
+                    - gridcell [ref=e1453]:
+                      - document [ref=e1454]:
+                        - img [ref=e1456]:
+                          - generic [ref=e1461]:
+                            - generic "51%" [ref=e1465]
+                            - generic [ref=e1467]: 51%
+                    - gridcell [ref=e1470]:
+                      - button "Delete" [ref=e1471] [cursor=pointer]
+                  - row [ref=e1476]:
+                    - gridcell [ref=e1477]
+                    - gridcell [ref=e1478]:
+                      - checkbox "Select row" [ref=e1481] [cursor=pointer]
+                    - gridcell "Alice Mutton" [ref=e1482]
+                    - gridcell "$39.00" [ref=e1485]
+                    - gridcell "not available" [ref=e1486]
+                    - gridcell "Meat/Poultry" [ref=e1489]
+                    - gridcell [ref=e1490]:
+                      - slider "Rating" [ref=e1491]:
+                        - generic [ref=e1492]:
+                          - generic "1" [ref=e1493]
+                          - generic "2" [ref=e1494]
+                          - generic "3" [ref=e1495]
+                          - generic "4" [ref=e1496]
+                          - generic "5" [ref=e1497]
+                    - gridcell [ref=e1498]:
+                      - img "Kendo UI for jQuery Grid India Flag" [ref=e2051]
+                    - gridcell "0" [ref=e1500]
+                    - gridcell "$7,800.00" [ref=e1501]
+                    - gridcell [ref=e1502]:
+                      - document [ref=e1503]:
+                        - img [ref=e1505]:
+                          - generic [ref=e1510]:
+                            - generic "78%" [ref=e1514]
+                            - generic [ref=e1516]: 78%
+                    - gridcell [ref=e1519]:
+                      - button "Delete" [ref=e1520] [cursor=pointer]
+                  - row [ref=e1525]:
+                    - gridcell [ref=e1526]
+                    - gridcell [ref=e1527]:
+                      - checkbox "Select row" [ref=e1530] [cursor=pointer]
+                    - gridcell "Thüringer Rostbratwurst" [ref=e1531]
+                    - gridcell "$123.79" [ref=e1534]
+                    - gridcell "not available" [ref=e1535]
+                    - gridcell "Meat/Poultry" [ref=e1538]
+                    - gridcell [ref=e1539]:
+                      - slider "Rating" [ref=e1540]:
+                        - generic [ref=e1541]:
+                          - generic "1" [ref=e1542]
+                          - generic "2" [ref=e1543]
+                          - generic "3" [ref=e1544]
+                          - generic "4" [ref=e1545]
+                          - generic "5" [ref=e1546]
+                    - gridcell [ref=e1547]:
+                      - img "Kendo UI for jQuery Grid Great Britain Flag" [ref=e2052]
+                    - gridcell "0" [ref=e1549]
+                    - gridcell "$3,700.00" [ref=e1550]
+                    - gridcell [ref=e1551]:
+                      - document [ref=e1552]:
+                        - img [ref=e1554]:
+                          - generic [ref=e1559]:
+                            - generic "37%" [ref=e1563]
+                            - generic [ref=e1565]: 37%
+                    - gridcell [ref=e1568]:
+                      - button "Delete" [ref=e1569] [cursor=pointer]
+                  - row [ref=e1574]:
+                    - gridcell [ref=e1575]
+                    - gridcell [ref=e1576]:
+                      - checkbox "Select row" [ref=e1579] [cursor=pointer]
+                    - gridcell "Perth Pasties" [ref=e1580]
+                    - gridcell "$32.80" [ref=e1583]
+                    - gridcell "available" [ref=e1584]
+                    - gridcell "Meat/Poultry" [ref=e1587]
+                    - gridcell [ref=e1588]:
+                      - slider "Rating" [ref=e1589]:
+                        - generic [ref=e1590]:
+                          - generic "1" [ref=e1591]
+                          - generic "2" [ref=e1592]
+                          - generic "3" [ref=e1593]
+                          - generic "4" [ref=e1594]
+                          - generic "5" [ref=e1595]
+                    - gridcell [ref=e1596]:
+                      - img "Kendo UI for jQuery Grid Brazil Flag" [ref=e2053]
+                    - gridcell "0" [ref=e1598]
+                    - gridcell "$4,600.00" [ref=e1599]
+                    - gridcell [ref=e1600]:
+                      - document [ref=e1601]:
+                        - img [ref=e1603]:
+                          - generic [ref=e1608]:
+                            - generic "46%" [ref=e1612]
+                            - generic [ref=e1614]: 46%
+                    - gridcell [ref=e1617]:
+                      - button "Delete" [ref=e1618] [cursor=pointer]
+                  - row [ref=e1623]:
+                    - gridcell [ref=e1624]
+                    - gridcell [ref=e1625]:
+                      - checkbox "Select row" [ref=e1628] [cursor=pointer]
+                    - gridcell "Tourtière" [ref=e1629]
+                    - gridcell "$7.45" [ref=e1632]
+                    - gridcell "available" [ref=e1633]
+                    - gridcell "Meat/Poultry" [ref=e1636]
+                    - gridcell [ref=e1637]:
+                      - slider "Rating" [ref=e1638]:
+                        - generic [ref=e1639]:
+                          - generic "1" [ref=e1640]
+                          - generic "2" [ref=e1641]
+                          - generic "3" [ref=e1642]
+                          - generic "4" [ref=e1643]
+                          - generic "5" [ref=e1644]
+                    - gridcell [ref=e1645]:
+                      - img "Kendo UI for jQuery Grid Italy Flag" [ref=e2054]
+                    - gridcell "21" [ref=e1647]
+                    - gridcell "$8,400.00" [ref=e1648]
+                    - gridcell [ref=e1649]:
+                      - document [ref=e1650]:
+                        - img [ref=e1652]:
+                          - generic [ref=e1657]:
+                            - generic "84%" [ref=e1661]
+                            - generic [ref=e1663]: 84%
+                    - gridcell [ref=e1666]:
+                      - button "Delete" [ref=e1667] [cursor=pointer]
+                  - row [ref=e1672]:
+                    - gridcell [ref=e1673]
+                    - gridcell [ref=e1674]:
+                      - checkbox "Select row" [ref=e1677] [cursor=pointer]
+                    - gridcell "Pâté chinois" [ref=e1678]
+                    - gridcell "$24.00" [ref=e1681]
+                    - gridcell "not available" [ref=e1682]
+                    - gridcell "Meat/Poultry" [ref=e1685]
+                    - gridcell [ref=e1686]:
+                      - slider "Rating" [ref=e1687]:
+                        - generic [ref=e1688]:
+                          - generic "1" [ref=e1689]
+                          - generic "2" [ref=e1690]
+                          - generic "3" [ref=e1691]
+                          - generic "4" [ref=e1692]
+                          - generic "5" [ref=e1693]
+                    - gridcell [ref=e1694]:
+                      - img "Kendo UI for jQuery Grid Italy Flag" [ref=e2055]
+                    - gridcell "115" [ref=e1696]
+                    - gridcell "$9,600.00" [ref=e1697]
+                    - gridcell [ref=e1698]:
+                      - document [ref=e1699]:
+                        - img [ref=e1701]:
+                          - generic [ref=e1706]:
+                            - generic "96%" [ref=e1710]
+                            - generic [ref=e1712]: 96%
+                    - gridcell [ref=e1715]:
+                      - button "Delete" [ref=e1716] [cursor=pointer]
+                  - row [ref=e1721]:
+                    - 'gridcell "Category: Grains/Cereals, Total Sales: $35,800.00" [expanded] [ref=e1722]':
+                      - paragraph [ref=e1723]:
+                        - link [aria-hidden] [ref=e1724] [cursor=pointer]:
+                          - /url: "#"
+                        - generic [ref=e1727]: "Category: Grains/Cereals, Total Sales: $35,800.00"
+                  - row [ref=e1728]:
+                    - gridcell [ref=e1729]
+                    - gridcell [ref=e1730]:
+                      - checkbox "Select row" [ref=e1733] [cursor=pointer]
+                    - gridcell "Gustaf's Knäckebröd" [ref=e1734]
+                    - gridcell "$21.00" [ref=e1737]
+                    - gridcell "available" [ref=e1738]
+                    - gridcell "Grains/Cereals" [ref=e1741]
+                    - gridcell [ref=e1742]:
+                      - slider "Rating" [ref=e1743]:
+                        - generic [ref=e1744]:
+                          - generic "1" [ref=e1745]
+                          - generic "2" [ref=e1746]
+                          - generic "3" [ref=e1747]
+                          - generic "4" [ref=e1748]
+                          - generic "5" [ref=e1749]
+                    - gridcell [ref=e1750]:
+                      - img "Kendo UI for jQuery Grid India Flag" [ref=e2056]
+                    - gridcell "104" [ref=e1752]
+                    - gridcell "$9,400.00" [ref=e1753]
+                    - gridcell [ref=e1754]:
+                      - document [ref=e1755]:
+                        - img [ref=e1757]:
+                          - generic [ref=e1762]:
+                            - generic "94%" [ref=e1766]
+                            - generic [ref=e1768]: 94%
+                    - gridcell [ref=e1771]:
+                      - button "Delete" [ref=e1772] [cursor=pointer]
+                  - row [ref=e1777]:
+                    - gridcell [ref=e1778]
+                    - gridcell [ref=e1779]:
+                      - checkbox "Select row" [ref=e1782] [cursor=pointer]
+                    - gridcell "Tunnbröd" [ref=e1783]
+                    - gridcell "$9.00" [ref=e1786]
+                    - gridcell "available" [ref=e1787]
+                    - gridcell "Grains/Cereals" [ref=e1790]
+                    - gridcell [ref=e1791]:
+                      - slider "Rating" [ref=e1792]:
+                        - generic [ref=e1793]:
+                          - generic "1" [ref=e1794]
+                          - generic "2" [ref=e1795]
+                          - generic "3" [ref=e1796]
+                          - generic "4" [ref=e1797]
+                          - generic "5" [ref=e1798]
+                    - gridcell [ref=e1799]:
+                      - img "Kendo UI for jQuery Grid France Flag" [ref=e2057]
+                    - gridcell "61" [ref=e1801]
+                    - gridcell "$3,300.00" [ref=e1802]
+                    - gridcell [ref=e1803]:
+                      - document [ref=e1804]:
+                        - img [ref=e1806]:
+                          - generic [ref=e1811]:
+                            - generic "33%" [ref=e1815]
+                            - generic [ref=e1817]: 33%
+                    - gridcell [ref=e1820]:
+                      - button "Delete" [ref=e1821] [cursor=pointer]
+                  - row [ref=e1826]:
+                    - gridcell [ref=e1827]
+                    - gridcell [ref=e1828]:
+                      - checkbox "Select row" [ref=e1831] [cursor=pointer]
+                    - gridcell "Singaporean Hokkien Fried Mee" [ref=e1832]
+                    - gridcell "$14.00" [ref=e1835]
+                    - gridcell "available" [ref=e1836]
+                    - gridcell "Grains/Cereals" [ref=e1839]
+                    - gridcell [ref=e1840]:
+                      - slider "Rating" [ref=e1841]:
+                        - generic [ref=e1842]:
+                          - generic "1" [ref=e1843]
+                          - generic "2" [ref=e1844]
+                          - generic "3" [ref=e1845]
+                          - generic "4" [ref=e1846]
+                          - generic "5" [ref=e1847]
+                    - gridcell [ref=e1848]:
+                      - img "Kendo UI for jQuery Grid Brazil Flag" [ref=e2058]
+                    - gridcell "26" [ref=e1850]
+                    - gridcell "$2,600.00" [ref=e1851]
+                    - gridcell [ref=e1852]:
+                      - document [ref=e1853]:
+                        - img [ref=e1855]:
+                          - generic [ref=e1860]:
+                            - generic "26%" [ref=e1864]
+                            - generic [ref=e1866]: 26%
+                    - gridcell [ref=e1869]:
+                      - button "Delete" [ref=e1870] [cursor=pointer]
+                  - row [ref=e1875]:
+                    - gridcell [ref=e1876]
+                    - gridcell [ref=e1877]:
+                      - checkbox "Select row" [ref=e1880] [cursor=pointer]
+                    - gridcell "Filo Mix" [ref=e1881]
+                    - gridcell "$7.00" [ref=e1884]
+                    - gridcell "available" [ref=e1885]
+                    - gridcell "Grains/Cereals" [ref=e1888]
+                    - gridcell [ref=e1889]:
+                      - slider "Rating" [ref=e1890]:
+                        - generic [ref=e1891]:
+                          - generic "1" [ref=e1892]
+                          - generic "2" [ref=e1893]
+                          - generic "3" [ref=e1894]
+                          - generic "4" [ref=e1895]
+                          - generic "5" [ref=e1896]
+                    - gridcell [ref=e1897]:
+                      - img "Kendo UI for jQuery Grid India Flag" [ref=e2059]
+                    - gridcell "38" [ref=e1899]
+                    - gridcell "$4,100.00" [ref=e1900]
+                    - gridcell [ref=e1901]:
+                      - document [ref=e1902]:
+                        - img [ref=e1904]:
+                          - generic [ref=e1909]:
+                            - generic "41%" [ref=e1913]
+                            - generic [ref=e1915]: 41%
+                    - gridcell [ref=e1918]:
+                      - button "Delete" [ref=e1919] [cursor=pointer]
+                  - row [ref=e1924]:
+                    - gridcell [ref=e1925]
+                    - gridcell [ref=e1926]:
+                      - checkbox "Select row" [ref=e1929] [cursor=pointer]
+                    - gridcell "Gnocchi di nonna Alice" [ref=e1930]
+                    - gridcell "$38.00" [ref=e1933]
+                    - gridcell "not available" [ref=e1934]
+                    - gridcell "Grains/Cereals" [ref=e1937]
+                    - gridcell [ref=e1938]:
+                      - slider "Rating" [ref=e1939]:
+                        - generic [ref=e1940]:
+                          - generic "1" [ref=e1941]
+                          - generic "2" [ref=e1942]
+                          - generic "3" [ref=e1943]
+                          - generic "4" [ref=e1944]
+                          - generic "5" [ref=e1945]
+                    - gridcell [ref=e1946]:
+                      - img "Kendo UI for jQuery Grid France Flag" [ref=e2060]
+                    - gridcell "21" [ref=e1948]
+                    - gridcell "$9,700.00" [ref=e1949]
+                    - gridcell [ref=e1950]:
+                      - document [ref=e1951]:
+                        - img [ref=e1953]:
+                          - generic [ref=e1958]:
+                            - generic "97%" [ref=e1962]
+                            - generic [ref=e1964]: 97%
+                    - gridcell [ref=e1967]:
+                      - button "Delete" [ref=e1968] [cursor=pointer]
+                - rowgroup [ref=e1973]:
+                  - row [ref=e1974]:
+                    - gridcell [ref=e1975]
+                    - gridcell [ref=e1976]
+                    - gridcell [ref=e1977]
+                    - gridcell [ref=e1978]
+                    - gridcell [ref=e1979]
+                    - gridcell [ref=e1980]
+                    - gridcell [ref=e1981]
+                    - gridcell [ref=e1982]
+                    - gridcell [ref=e1983]
+                    - gridcell [ref=e1984]
+                    - gridcell [ref=e1985]
+                    - gridcell [ref=e1986]
+              - application "Page 1 of 4" [ref=e2002]:
+                - generic [ref=e2003]:
+                  - button "Go to the first page" [disabled]
+                  - button "Go to the previous page" [disabled]
+                  - generic [ref=e2004]:
+                    - button "Page 1" [ref=e2005]:
+                      - generic [ref=e2006]: "1"
+                    - button "Page 2" [ref=e2007] [cursor=pointer]:
+                      - generic [ref=e2008]: "2"
+                    - button "Page 3" [ref=e2009] [cursor=pointer]:
+                      - generic [ref=e2010]: "3"
+                    - button "Page 4" [ref=e2011] [cursor=pointer]:
+                      - generic [ref=e2012]: "4"
+                  - button "Go to the next page" [ref=e2013] [cursor=pointer]
+                  - button "Go to the last page" [ref=e2017] [cursor=pointer]
+                - generic [ref=e2021]: 1 - 20 of 69 items
+          - generic [ref=e533]:
+            - paragraph [ref=e534]: "Also available for:"
+            - navigation [ref=e535]:
+              - list [ref=e536]:
+                - listitem [ref=e537]:
+                  - link "Angular" [ref=e538] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-angular-ui/components/grid/
+                - listitem [ref=e539]:
+                  - link "React" [ref=e540] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-react-ui/components/grid/
+                - listitem [ref=e541]:
+                  - link "Vue" [ref=e542] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-vue-ui/components/grid/
+                - listitem [ref=e543]:
+                  - link "ASP.NET MVC" [ref=e544] [cursor=pointer]:
+                    - /url: /aspnet-mvc/grid/index
+                - listitem [ref=e545]:
+                  - link "ASP.NET Core" [ref=e546] [cursor=pointer]:
+                    - /url: /aspnet-core/grid/index
+            - link "API REFERENCE" [ref=e547] [cursor=pointer]:
+              - /url: https://www.telerik.com/kendo-jquery-ui/documentation/api/web/grid
+          - generic [ref=e553]:
+            - generic [ref=e554]:
+              - img "kendo ui kendoka logo" [ref=e556]
+              - paragraph [ref=e559]:
+                - text: The Grid component is part of
+                - link "Kendo UI for jQuery" [ref=e560] [cursor=pointer]:
+                  - /url: https://www.telerik.com/kendo-jquery-ui
+                - text: ", a professional grade UI library with 120+ components for building modern and feature-rich applications. To try it out sign up for a free 30-day trial."
+            - link "Download Free Trial" [ref=e562] [cursor=pointer]:
+              - /url: https://www.telerik.com/try/kendo-ui
+          - generic [ref=e563]:
+            - generic [ref=e564]:
+              - heading "Description" [level=2] [ref=e565]
+              - generic [ref=e566]:
+                - paragraph [ref=e567]:
+                  - text: The
+                  - link "Kendo UI for jQuery Grid" [ref=e568] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/data-grid-(table)
+                  - text: component renders data in a tabular format and supports a vast range of powerful data management and customization features such as
+                  - link "filtering" [ref=e569] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/filtering
+                  - text: ","
+                  - link "grouping" [ref=e570] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/grouping/overview
+                  - text: ","
+                  - link "sorting" [ref=e571] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/sorting
+                  - text: ","
+                  - link "editing" [ref=e572] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/editing/editing
+                  - text: ", and many more. The jQuery Grid comes with local and remote data-binding capabilities which are implemented over the"
+                  - link "Kendo UI for jQuery DataSource component" [ref=e573] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/framework/datasource/overview
+                  - text: .
+                - paragraph [ref=e574]:
+                  - text: This demo shows a Grid component with enabled paging, sorting, filtering, grouping, Excel and PDF export, a search panel, checkbox selection, aggregates, frozen columns, and a column menu. The Grid also uses the template engine to customize its appearance and incorporate external Kendo UI for jQuery components such as the
+                  - link "Badge" [ref=e575] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/badge/overview
+                  - text: ","
+                  - link "Chart" [ref=e576] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/charts/overview
+                  - text: ","
+                  - link "Rating" [ref=e577] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/rating/overview
+                  - text: ", and"
+                  - link "DropDownList" [ref=e578] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/dropdownlist/overview
+                  - text: .
+                - paragraph [ref=e579]:
+                  - text: The Grid product also includes
+                  - link "Smart Grid features" [ref=e580] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/smart-grid
+                  - text: such as the AI Smart Box, semantic search, and the AI Chat Assistant for natural-language data exploration and Grid operations.
+                - paragraph [ref=e581]:
+                  - text: The jQuery Grid control is part of
+                  - link "Kendo UI for jQuery" [ref=e582] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui
+                  - text: ", a comprehensive, professional-grade UI library for building modern and feature-rich applications. The Kendo UI for jQuery collection provides 120+ UI components, an abundance of data-visualization gadgets, client-side data source, and a built-in MVVM (Model-View-ViewModel) library."
+                - paragraph [ref=e583]:
+                  - text: This Grid example is part of a unique collection of hundreds of jQuery demos, with which you can see all
+                  - link "Kendo UI for jQuery components" [ref=e584] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui
+                  - text: and their features in action. View the source code of the demos from the library or directly adapt, and edit them and their theme appearance in
+                  - link "Kendo UI for jQuery Dojo" [ref=e585] [cursor=pointer]:
+                    - /url: https://dojo.telerik.com/
+                  - text: or
+                  - link "ThemeBuilder" [ref=e586] [cursor=pointer]:
+                    - /url: https://themebuilder.telerik.com/
+                  - text: .
+              - heading "Functionality and Features" [level=2] [ref=e587]
+              - list [ref=e589]:
+                - listitem [ref=e590]:
+                  - link "Data binding" [ref=e591] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/binding/overview
+                  - text: "- By default, the Grid automatically binds to data through the DataSource component. However, you can disable this behavior and bind the component to local arrays of data and to remote data of your choice."
+                - listitem [ref=e592]:
+                  - link "Editing" [ref=e593] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/editing/editing
+                  - text: "- The Grid supports various editing scenarios such as creating and saving batch updates, editing data inline, in cells, or in a popup, and also enables you to implement custom column editors and specify your own validation rules."
+                - listitem [ref=e594]:
+                  - link "Filtering" [ref=e595] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/filtering
+                  - text: "- You can control the filtering functionality of the Grid and implement header row, checkbox, and custom menu filtering."
+                - listitem [ref=e596]:
+                  - link "Grouping" [ref=e597] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/grouping/overview
+                  - text: "- The Grid enables you to group its data by using row templates and while paging is enabled. Additionally, you can load groups on demand, page through the groups at the same time, and display aggregate results."
+                - listitem [ref=e598]:
+                  - link "Paging" [ref=e599] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/paging
+                  - text: "- You can render your Grid data in pages as required and optimize the performance of the control by applying the paging operations on the server."
+                - listitem [ref=e600]:
+                  - link "Sorting" [ref=e601] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/sorting
+                  - text: "- The Grid allows you to cover a set of sorting approaches by providing the single-, multi-, and mixed-sort modes."
+                - listitem [ref=e602]:
+                  - link "Smart Grid features" [ref=e603] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/smart-grid
+                  - text: "- The Grid product also offers AI-powered tools such as the AI Smart Box, semantic search, and AI Chat Assistant for natural-language data exploration."
+                - listitem [ref=e604]:
+                  - link "Column enhancements" [ref=e605] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/columns/widths
+                  - text: "- The Grid provides various options to control its column behavior by delivering features such as locked and sticky columns, built-in column operations, multi-column headers, column resizing, and column reordering."
+                - listitem [ref=e606]:
+                  - link "Accessibility" [ref=e607] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/accessibility/overview
+                  - text: "- The Grid is accessible for screen readers, supports WAI-ARIA attributes, and delivers keyboard shortcuts for faster navigation."
+                - listitem [ref=e608]:
+                  - link "Additional features" [ref=e609] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/scrolling/overview
+                  - text: "- The Grid also supports scrolling modes, selection, templates, export, state persistence, hierarchy, and other advanced scenarios."
+            - generic [ref=e610]:
+              - heading "Support & Learning Resources" [level=2] [ref=e611]
+              - list [ref=e612]:
+                - listitem [ref=e613]:
+                  - link "jQuery Grid Documentation Overview" [ref=e614] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/getting-started/web/grid/overview
+                - listitem [ref=e615]:
+                  - link "jQuery Grid API" [ref=e616] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/api/web/grid
+                - listitem [ref=e617]:
+                  - link "jQuery Grid Forums" [ref=e618] [cursor=pointer]:
+                    - /url: https://www.telerik.com/forums/kendo-ui?tagId=749
+                - listitem [ref=e619]:
+                  - link "Kendo UI for jQuery Grid Product Homepage" [ref=e620] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/data-grid-(table)
+                - listitem [ref=e621]:
+                  - link "Kendo UI for jQuery Knowledge Base" [ref=e622] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui/documentation/knowledge-base
+            - generic [ref=e623]:
+              - heading "Additional Resources" [level=2] [ref=e624]
+              - list [ref=e625]:
+                - listitem [ref=e626]:
+                  - link "Kendo UI for jQuery Product Overview" [ref=e627] [cursor=pointer]:
+                    - /url: https://www.telerik.com/kendo-jquery-ui
+                - listitem [ref=e628]:
+                  - link "Kendo UI for jQuery Blog" [ref=e629] [cursor=pointer]:
+                    - /url: https://www.telerik.com/blogs/web-jquery
+                - listitem [ref=e630]:
+                  - link "Kendo UI for jQuery Videos" [ref=e631] [cursor=pointer]:
+                    - /url: https://www.telerik.com/videos/kendo-ui
+                - listitem [ref=e632]:
+                  - link "Kendo UI for jQuery Roadmap" [ref=e633] [cursor=pointer]:
+                    - /url: https://www.telerik.com/support/whats-new/kendo-jquery-ui/roadmap
+                - listitem [ref=e634]:
+                  - link "Kendo UI for jQuery Pricing" [ref=e635] [cursor=pointer]:
+                    - /url: https://www.telerik.com/purchase/kendo-ui
+                - listitem [ref=e636]:
+                  - link "Kendo UI for jQuery Training" [ref=e637] [cursor=pointer]:
+                    - /url: https://learn.telerik.com/learn/course/external/view/elearning/23/kendo-ui-for-jquery
+        - generic [ref=e639]:
+          - generic [ref=e640]:
+            - generic [ref=e641]:
+              - generic [ref=e642]:
+                - generic [ref=e643]: Complete .NET Toolbox
+                - link "Telerik DevCraft" [ref=e644] [cursor=pointer]:
+                  - /url: https://www.telerik.com/devcraft
+              - generic [ref=e645]:
+                - generic [ref=e646]: Complete JavaScript Toolbox
+                - link "Kendo UI" [ref=e647] [cursor=pointer]:
+                  - /url: https://www.telerik.com/kendo-ui
+              - generic [ref=e648]:
+                - generic [ref=e649]: Complete AI Toolbox
+                - link "MCP Servers" [ref=e650] [cursor=pointer]:
+                  - /url: https://www.telerik.com/mcp-servers
+                - link "AI-Ready Components" [ref=e651] [cursor=pointer]:
+                  - /url: https://www.telerik.com/ai-components
+            - generic [ref=e653]:
+              - generic [ref=e654]:
+                - generic [ref=e655]: Get Products
+                - list [ref=e656]:
+                  - listitem [ref=e657]:
+                    - link "Free Trials" [ref=e658] [cursor=pointer]:
+                      - /url: https://www.telerik.com/download
+                  - listitem [ref=e659]:
+                    - link "Pricing" [ref=e660] [cursor=pointer]:
+                      - /url: https://www.telerik.com/purchase.aspx
+              - generic [ref=e661]:
+                - generic [ref=e662]: Resources
+                - list [ref=e663]:
+                  - listitem [ref=e664]:
+                    - link "Developer Experience Hub" [ref=e665] [cursor=pointer]:
+                      - /url: https://www.telerik.com/developer
+                  - listitem [ref=e666]:
+                    - link "Demos" [ref=e667] [cursor=pointer]:
+                      - /url: https://www.telerik.com/support/demos
+                  - listitem [ref=e668]:
+                    - link "Documentation" [ref=e669] [cursor=pointer]:
+                      - /url: https://www.telerik.com/documentation
+                  - listitem [ref=e670]:
+                    - link "Release History" [ref=e671] [cursor=pointer]:
+                      - /url: https://www.telerik.com/support/whats-new/release-history
+                  - listitem [ref=e672]:
+                    - link "Forums" [ref=e673] [cursor=pointer]:
+                      - /url: https://www.telerik.com/forums
+                  - listitem [ref=e674]:
+                    - link "Blogs" [ref=e675] [cursor=pointer]:
+                      - /url: https://www.telerik.com/blogs
+                  - listitem [ref=e676]:
+                    - link "Webinars" [ref=e677] [cursor=pointer]:
+                      - /url: https://www.telerik.com/webinars
+                  - listitem [ref=e678]:
+                    - link "Professional Services" [ref=e679] [cursor=pointer]:
+                      - /url: https://www.telerik.com/services
+                  - listitem [ref=e680]:
+                    - link "Partners" [ref=e681] [cursor=pointer]:
+                      - /url: https://www.progress.com/partners/partner-locator?Products=KendoUI+and+Telerik
+                  - listitem [ref=e682]:
+                    - link "Virtual Classroom" [ref=e683] [cursor=pointer]:
+                      - /url: https://www.telerik.com/support/video-courses
+                  - listitem [ref=e684]:
+                    - link "Events" [ref=e685] [cursor=pointer]:
+                      - /url: https://www.progress.com/events
+                  - listitem [ref=e686]:
+                    - link "FAQs" [ref=e687] [cursor=pointer]:
+                      - /url: https://www.telerik.com/faqs
+              - generic [ref=e688]:
+                - generic [ref=e689]: Recognition
+                - list [ref=e690]:
+                  - listitem [ref=e691]:
+                    - link "Success Stories" [ref=e692] [cursor=pointer]:
+                      - /url: https://www.telerik.com/about/success-stories
+                  - listitem [ref=e693]:
+                    - link "Testimonials" [ref=e694] [cursor=pointer]:
+                      - /url: https://www.telerik.com/about/testimonials
+              - generic [ref=e695]:
+                - generic [ref=e696]: Get in touch
+                - list [ref=e697]:
+                  - listitem [ref=e698]:
+                    - link "Contact Us" [ref=e699] [cursor=pointer]:
+                      - /url: https://www.telerik.com/contact
+                  - listitem [ref=e700]:
+                    - list [ref=e701]:
+                      - listitem [ref=e702]:
+                        - 'link "USA: +1 888 679 0442" [ref=e703] [cursor=pointer]':
+                          - /url: tel:+18886790442
+                      - listitem [ref=e704]:
+                        - 'link "UK: +44 13 4483 8186" [ref=e705] [cursor=pointer]':
+                          - /url: tel:+441344838186
+                      - listitem [ref=e706]:
+                        - 'link "India: +91 406 9019447" [ref=e707] [cursor=pointer]':
+                          - /url: tel:+914069019447
+                      - listitem [ref=e708]:
+                        - 'link "Bulgaria: +359 2 8099850" [ref=e709] [cursor=pointer]':
+                          - /url: tel:+35928099850
+                      - listitem [ref=e710]:
+                        - 'link "Australia: +61 3 7068 8610" [ref=e711] [cursor=pointer]':
+                          - /url: tel:+61370688610
+                  - listitem [ref=e712]:
+                    - list [ref=e713]:
+                      - listitem [ref=e714]:
+                        - link "105k+" [ref=e715] [cursor=pointer]:
+                          - /url: https://www.facebook.com/TelerikandKendoUI
+                      - listitem [ref=e719]:
+                        - link "50k+" [ref=e720] [cursor=pointer]:
+                          - /url: https://x.com/telerik
+                      - listitem [ref=e724]:
+                        - link "17k+" [ref=e725] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/company/telerik
+                      - listitem [ref=e729]:
+                        - link "4k+" [ref=e730] [cursor=pointer]:
+                          - /url: https://www.twitch.tv/codeitlive
+                      - listitem [ref=e734]:
+                        - link "14k+" [ref=e735] [cursor=pointer]:
+                          - /url: https://www.youtube.com/c/telerik
+                      - listitem [ref=e739]:
+                        - link "GitHub" [ref=e740] [cursor=pointer]:
+                          - /url: https://github.com/telerik
+                      - listitem [ref=e743]:
+                        - link "Discord" [ref=e744] [cursor=pointer]:
+                          - /url: https://discord.gg/pQXvHhjb7e
+          - link "Go to Progress.com" [ref=e749] [cursor=pointer]:
+            - /url: https://www.progress.com/
+          - generic [ref=e753]:
+            - paragraph [ref=e755]: Telerik and Kendo UI are part of Progress product portfolio. Progress is the leading provider of application development and digital experience technologies.
+            - list [ref=e758]:
+              - listitem [ref=e759]:
+                - link "Company" [ref=e760] [cursor=pointer]:
+                  - /url: https://www.progress.com/company
+              - listitem [ref=e761]:
+                - link "Technology" [ref=e762] [cursor=pointer]:
+                  - /url: https://www.progress.com/products
+              - listitem [ref=e763]:
+                - link "Awards" [ref=e764] [cursor=pointer]:
+                  - /url: https://www.progress.com/company/awards
+              - listitem [ref=e765]:
+                - link "Press Releases" [ref=e766] [cursor=pointer]:
+                  - /url: https://investors.progress.com/press-releases
+              - listitem [ref=e767]:
+                - link "Media Coverage" [ref=e768] [cursor=pointer]:
+                  - /url: https://www.progress.com/company/press-coverage
+              - listitem [ref=e769]:
+                - link "Careers" [ref=e770] [cursor=pointer]:
+                  - /url: https://www.progress.com/company/careers
+              - listitem [ref=e771]:
+                - link "Offices" [ref=e772] [cursor=pointer]:
+                  - /url: https://www.progress.com/company/offices
+          - generic [ref=e773]:
+            - generic [ref=e774]:
+              - paragraph [ref=e775]: Copyright © 2026 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
+              - paragraph [ref=e776]:
+                - text: Progress and certain product names used herein are trademarks or registered trademarks of Progress Software Corporation and/or one of its subsidiaries or affiliates in the U.S. and/or other countries. See
+                - link "Trademarks" [ref=e777] [cursor=pointer]:
+                  - /url: https://www.progress.com/legal/trademarks
+                - text: for appropriate markings. All rights in any other trademarks contained herein are reserved by their respective owners and their inclusion does not imply an endorsement, affiliation, or sponsorship as between Progress and the respective owners.
+            - generic [ref=e778]:
+              - list [ref=e779]:
+                - listitem [ref=e780]:
+                  - link "Terms of Use" [ref=e781] [cursor=pointer]:
+                    - /url: https://www.telerik.com/about/terms-of-use
+                - listitem [ref=e782]:
+                  - link "Site Feedback" [ref=e783] [cursor=pointer]:
+                    - /url: https://www.telerik.com/feedback
+                - listitem [ref=e784]:
+                  - link "Privacy Center" [ref=e785] [cursor=pointer]:
+                    - /url: https://www.progress.com/legal/privacy-center
+                - listitem [ref=e786]:
+                  - link "Trust Center" [ref=e787] [cursor=pointer]:
+                    - /url: https://www.progress.com/trust-center
+              - link "Do Not Sell or Share My Personal Information" [ref=e789] [cursor=pointer]:
+                - /url: https://forms.progress.com/ccpa-subscription
+              - paragraph [ref=e790]:
+                - text: Powered by
+                - link "Progress Sitefinity" [ref=e791] [cursor=pointer]:
+                  - /url: https://www.progress.com/sitefinity-cms
+  - complementary "feedback form":
+    - button "Open feedback form" [ref=e2024] [cursor=pointer]:
+      - img "Feedback form product icon" [ref=e2025]
+  - region "Cookie banner" [active] [ref=e2026]:
+    - dialog "We value your privacy" [ref=e2027]:
+      - generic [ref=e2028]:
+        - generic [ref=e2030]:
+          - heading "We value your privacy" [level=2] [ref=e2031]
+          - paragraph [ref=e2033]:
+            - text: Cookies help make your experience on our website better. We use cookies to personalize content, provide features and analyze our web traffic. Some of these cookies may record user sessions, also help improve and track our promotional and marketing efforts. To see the full list of cookies and learn more please see our
+            - link "Cookie Policy" [ref=e2034] [cursor=pointer]:
+              - /url: https://www.progress.com/legal/cookie-policy
+            - text: .
+        - generic [ref=e2036]:
+          - button "Change Settings" [ref=e2037] [cursor=pointer]
+          - generic [ref=e2038]:
+            - button "Reject All" [ref=e2039] [cursor=pointer]
+            - button "Accept and Close" [ref=e2040] [cursor=pointer]
+```

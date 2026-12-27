@@ -1,0 +1,64 @@
+### Result
+Found 710 matches for "timeout" (showing first 5):
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - complementary [ref=e34]:
+      - navigation "Docs sidebar" [ref=e37]:
+        - list [ref=e38]:
+          - listitem [ref=e39]:
+            - list [ref=e43]:
+              - listitem [ref=e50]:
+                - list [ref=e54]:
+                  - listitem [ref=e145]:
+                    - link "Selectors" [ref=e146] [cursor=pointer]:
+                      - /url: /docs/api/class-selectors
+                  - listitem [ref=e148]:
+                    - link "TimeoutError" [ref=e149] [cursor=pointer]:
+                      - /url: /docs/api/class-timeouterror
+                  - listitem [ref=e151]:
+                    - link "Touchscreen" [ref=e152] [cursor=pointer]:
+                      - /url: /docs/api/class-touchscreen
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e468]:
+                - listitem [ref=e473]:
+                  ...
+                  - link "noWaitAfter" [ref=e474] [cursor=pointer]:
+                    - /url: "#page-add-locator-handler-option-no-wait-after"
+                  - text: .
+                - listitem [ref=e475]: The execution time of the handler counts towards the timeout of the action/assertion that executed the handler. If your handler takes too long, it might cause timeouts.
+                - listitem [ref=e476]: You can register multiple handlers. However, only a single handler will be running at a time. Make sure the actions within a handler don't depend on another handler.
+              - generic [ref=e477]:
+                - generic [ref=e478]: warning
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e716]:
+                - listitem [ref=e717]:
+                  - list [ref=e721]:
+                    - listitem [ref=e751]:
+                      - paragraph [ref=e757]:
+                        - link [ref=e758] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e759]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e760] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e761] [cursor=pointer]:

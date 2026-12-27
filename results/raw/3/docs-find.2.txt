@@ -1,0 +1,43 @@
+### Result
+Found 3 matches for "Writing tests":
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - complementary [ref=e34]:
+      - navigation "Docs sidebar" [ref=e37]:
+        - list [ref=e38]:
+          - listitem [ref=e39]:
+            - list [ref=e43]:
+              - listitem [ref=e44]:
+                - link "Installation" [ref=e45] [cursor=pointer]:
+                  - /url: ""
+              - listitem [ref=e47]:
+                - link "Writing tests" [ref=e48] [cursor=pointer]:
+                  - /url: /docs/writing-tests
+              - listitem [ref=e50]:
+                - link "Generating tests" [ref=e51] [cursor=pointer]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e260]:
+      - generic [ref=e262]:
+        - generic [ref=e264]:
+          - article [ref=e265]:
+            ...
+            - generic [ref=e276]:
+              ...
+              - list [ref=e448]:
+                ...
+                - listitem [ref=e455]:
+                  - link "View a trace of your tests" [ref=e456] [cursor=pointer]:
+                    - /url: /docs/trace-viewer-intro
+          - navigation "Docs pages" [ref=e457]:
+            - link "Next Writing tests »" [ref=e458] [cursor=pointer]:
+              - /url: /docs/writing-tests
+              - generic [ref=e459]: Next
+              - generic [ref=e460]: Writing tests »
+        - list [ref=e463]:
+          - listitem [ref=e464]:
+            - link "Introduction" [ref=e465] [cursor=pointer]:

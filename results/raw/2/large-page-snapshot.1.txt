@@ -1,0 +1,12 @@
+### Ran Playwright code
+```js
+await page.goto('https://the-internet.herokuapp.com/large');
+```
+### Page
+- Page URL: https://the-internet.herokuapp.com/large
+- Page Title: The Internet
+- Console: 2 errors, 0 warnings
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-50-827Z.yml)
+### Events
+- New console entries: results/raw/files/console-2026-12-27T11-49-49-605Z.log#L1

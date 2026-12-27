@@ -1,0 +1,22 @@
+### Result
+Found 1 match for "quite trivially":
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e58]:
+              - cell [ref=e59]:
+                - table [ref=e60]:
+                  - rowgroup [ref=e61]:
+                    - row [ref=e62]:
+                      - cell [ref=e68]:
+                        - generic [ref=e77]:
+                          - generic [ref=e78]:
+                            - text: "I have a few qualms with this app:"
+                            - paragraph [ref=e79]: 1. For a Linux user, you can already build such a system yourself quite trivially by getting an FTP account, mounting it locally with curlftpfs, and then using SVN or CVS on the mounted filesystem. From Windows or Mac, this FTP account could be accessed through built-in software.
+                            - paragraph [ref=e80]: 2. It doesn't actually replace a USB drive. Most people I know e-mail files to themselves or host them somewhere online to be able to perform presentations, but they still carry a USB drive in case there are connectivity problems. This does not solve the connectivity issue.
+                            - paragraph [ref=e81]: 3. It does not seem very "viral" or income-generating. I know this is premature at this point, but without charging users for the service, is it reasonable to expect to make money off of this?
+                          - generic:

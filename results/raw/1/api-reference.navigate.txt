@@ -1,0 +1,9 @@
+### Ran Playwright code
+```js
+await page.goto('https://playwright.dev/docs/api/class-page');
+```
+### Page
+- Page URL: https://playwright.dev/docs/api/class-page
+- Page Title: Page | Playwright
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-42-241Z.yml)

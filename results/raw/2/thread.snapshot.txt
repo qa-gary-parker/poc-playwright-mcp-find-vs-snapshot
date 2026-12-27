@@ -1,0 +1,2545 @@
+### Page
+- Page URL: https://news.ycombinator.com/item?id=8863
+- Page Title: My YC app: Dropbox - Throw away your USB drive | Hacker News
+### Snapshot r1
+```yaml
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e5]:
+      - cell [ref=e6]:
+        - table [ref=e7]:
+          - rowgroup [ref=e8]:
+            - row [ref=e9]:
+              - cell [ref=e10]:
+                - link [ref=e11] [cursor=pointer]:
+                  - /url: /
+              - cell [ref=e13]:
+                - generic [ref=e14]:
+                  - link "Hacker News" [ref=e16] [cursor=pointer]:
+                    - /url: /news
+                  - link "new" [ref=e17] [cursor=pointer]:
+                    - /url: /newest
+                  - text: "|"
+                  - link "past" [ref=e18] [cursor=pointer]:
+                    - /url: /front
+                  - text: "|"
+                  - link "comments" [ref=e19] [cursor=pointer]:
+                    - /url: /newcomments
+                  - text: "|"
+                  - link "ask" [ref=e20] [cursor=pointer]:
+                    - /url: /ask
+                  - text: "|"
+                  - link "show" [ref=e21] [cursor=pointer]:
+                    - /url: /show
+                  - text: "|"
+                  - link "jobs" [ref=e22] [cursor=pointer]:
+                    - /url: /jobs
+                  - text: "|"
+                  - link "submit" [ref=e23] [cursor=pointer]:
+                    - /url: /submit
+              - cell [ref=e24]:
+                - link "login" [ref=e26] [cursor=pointer]:
+                  - /url: /login?goto=item%3Fid%3D8863
+    - row [ref=e27]
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e30]:
+          - rowgroup [ref=e31]:
+            - row [ref=e32]:
+              - cell [ref=e33]
+              - cell [ref=e34]:
+                - link "upvote" [ref=e36] [cursor=pointer]:
+                  - /url: /vote?id=8863&how=up&goto=item%3Fid%3D8863
+              - cell [ref=e38]:
+                - generic [ref=e39]:
+                  - 'link "My YC app: Dropbox - Throw away your USB drive" [ref=e40] [cursor=pointer]':
+                    - /url: http://www.getdropbox.com/u/2/screencast.html
+                  - generic [ref=e41]:
+                    - text: (
+                    - link "getdropbox.com" [ref=e42] [cursor=pointer]:
+                      - /url: /from?site=getdropbox.com
+                    - text: )
+            - row [ref=e43]:
+              - cell [ref=e44]
+              - cell [ref=e45]:
+                - generic [ref=e46]:
+                  - text: 104 points by
+                  - link "dhouston" [ref=e47] [cursor=pointer]:
+                    - /url: /user?id=dhouston
+                  - generic "2007-04-04T19:16:40" [ref=e48]:
+                    - link "on April 4, 2007" [ref=e49] [cursor=pointer]:
+                      - /url: ""
+                  - text: "|"
+                  - link "past" [ref=e50] [cursor=pointer]:
+                    - /url: https://hn.algolia.com/?query=My%20YC%20app%3A%20Dropbox%20-%20Throw%20away%20your%20USB%20drive&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                  - text: "|"
+                  - link "favorite" [ref=e51] [cursor=pointer]:
+                    - /url: /fave?id=8863
+                  - text: "|"
+                  - link "71 comments" [ref=e52] [cursor=pointer]:
+                    - /url: ""
+            - row [ref=e53]:
+              - cell [ref=e54]
+              - cell [ref=e55]
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e58]:
+              - cell [ref=e59]:
+                - table [ref=e60]:
+                  - rowgroup [ref=e61]:
+                    - row [ref=e62]:
+                      - cell [ref=e63]
+                      - cell [ref=e64]:
+                        - link "upvote" [ref=e66] [cursor=pointer]:
+                          - /url: /vote?id=9224&how=up&goto=item%3Fid%3D8863#9224
+                      - cell [ref=e68]:
+                        - generic [ref=e70]:
+                          - link "BrandonM" [ref=e71] [cursor=pointer]:
+                            - /url: /user?id=BrandonM
+                          - generic "2007-04-05T15:16:54" [ref=e72]:
+                            - link "on April 5, 2007" [ref=e73] [cursor=pointer]:
+                              - /url: /item?id=9224
+                          - generic [ref=e74]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e75] [cursor=pointer]:
+                              - /url: "#8917"
+                              - text: next
+                            - link "[–]" [ref=e76] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e77]:
+                          - generic [ref=e78]:
+                            - text: "I have a few qualms with this app:"
+                            - paragraph [ref=e79]: 1. For a Linux user, you can already build such a system yourself quite trivially by getting an FTP account, mounting it locally with curlftpfs, and then using SVN or CVS on the mounted filesystem. From Windows or Mac, this FTP account could be accessed through built-in software.
+                            - paragraph [ref=e80]: 2. It doesn't actually replace a USB drive. Most people I know e-mail files to themselves or host them somewhere online to be able to perform presentations, but they still carry a USB drive in case there are connectivity problems. This does not solve the connectivity issue.
+                            - paragraph [ref=e81]: 3. It does not seem very "viral" or income-generating. I know this is premature at this point, but without charging users for the service, is it reasonable to expect to make money off of this?
+                          - generic:
+                            - paragraph
+            - row [ref=e82]:
+              - cell [ref=e83]:
+                - table [ref=e84]:
+                  - rowgroup [ref=e85]:
+                    - row [ref=e86]:
+                      - cell [ref=e87]
+                      - cell [ref=e89]:
+                        - link "upvote" [ref=e91] [cursor=pointer]:
+                          - /url: /vote?id=9272&how=up&goto=item%3Fid%3D8863#9272
+                      - cell [ref=e93]:
+                        - generic [ref=e95]:
+                          - link "dhouston" [ref=e96] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+                          - generic "2007-04-05T16:47:01" [ref=e97]:
+                            - link "on April 5, 2007" [ref=e98] [cursor=pointer]:
+                              - /url: /item?id=9272
+                          - generic [ref=e99]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e100] [cursor=pointer]:
+                              - /url: "#9224"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e101] [cursor=pointer]:
+                              - /url: "#8917"
+                              - text: next
+                            - link "[–]" [ref=e102] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e103]:
+                          - generic [ref=e104]:
+                            - text: "1. re: the first part, many people want something plug and play. and even if they were plug and play, the problem is that the user experience (on windows at least) with online drives generally sucks, and you don't have disconnected access."
+                            - paragraph [ref=e105]: windows for sure doesn't hide latency well (CIFS is bad, webdav etc. are worse), and most apps are written as if the disk was local, and assume, for example, accessing a file only takes a few ms. if the server is 80ms away, and you do 100 accesses (e.g. the open file common dialog listing a directory and poking files for various attributes or icons) serially, suddenly your UI locks up for _seconds_ (joel spolsky summarizes this well in his article on leaky abstractions.) ditto saving any file; you change one character in your 20mb word file and hit save, and your upstream-capped 40k/sec comcast connection is hosed for 8 minutes. sure for docs of a few hundred k it's fine, but doing work on large docs on an online drive feels like walking around with cinder blocks tied to your feet. anyway, the point of that rant was that dropbox uses a _local_ folder with efficient sync in the background, which is an important difference :)
+                            - paragraph [ref=e106]: 2. true, if you're both not at your computer and on another computer without net access, this won't replace a usb drive :) but the case i'm worried about is being, for example, on a plane, and dropbox will let you get to the most recent version of your docs at the time you were last connected, and will sync everything up when you get back online (without you having to copy anything or really do anything.)
+                            - paragraph [ref=e107]: 3. there are some unannounced viral parts i didn't get to show in there :) it'll be a freemium model. up to x gb free, tiered plans above that.
+                          - generic:
+                            - paragraph
+            - row [ref=e108]:
+              - cell [ref=e109]:
+                - table [ref=e110]:
+                  - rowgroup [ref=e111]:
+                    - row [ref=e112]:
+                      - cell [ref=e113]
+                      - cell [ref=e115]:
+                        - link "upvote" [ref=e117] [cursor=pointer]:
+                          - /url: /vote?id=9479&how=up&goto=item%3Fid%3D8863#9479
+                      - cell [ref=e119]:
+                        - generic [ref=e121]:
+                          - link "BrandonM" [ref=e122] [cursor=pointer]:
+                            - /url: /user?id=BrandonM
+                          - generic "2007-04-06T01:39:04" [ref=e123]:
+                            - link "on April 6, 2007" [ref=e124] [cursor=pointer]:
+                              - /url: /item?id=9479
+                          - generic [ref=e125]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e126] [cursor=pointer]:
+                              - /url: "#9224"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e127] [cursor=pointer]:
+                              - /url: "#9272"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e128] [cursor=pointer]:
+                              - /url: "#8917"
+                              - text: next
+                            - link "[–]" [ref=e129] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e130]:
+                          - generic [ref=e131]:
+                            - text: You are correct that this presents a very good, easy-to-install piece of functionality for Windows users. The Windows shortcomings that you point out are certainly problems, and I think that your software does a good job of overcoming that.
+                            - paragraph [ref=e132]: The part about efficient background sync is a good point, too. I have noticed some minor lagging using curlftpfs in Linux, and that might be something that would make for a better solution in the Linux world, so thanks for that idea.
+                            - paragraph [ref=e133]: "Your use-case described in #2 does make sense, but I still agree with others' comments here that claiming that it replaces USB drives is a bad idea in general. All of your feedback was well-thought-out and appreciated; I only hope that I was able to give you a sneak preview of some of the potential criticisms you may receive. Best of luck to you!"
+                          - generic:
+                            - paragraph
+            - row [ref=e134]:
+              - cell [ref=e135]:
+                - table [ref=e136]:
+                  - rowgroup [ref=e137]:
+                    - row [ref=e138]:
+                      - cell [ref=e139]
+                      - cell [ref=e140]:
+                        - link "upvote" [ref=e142] [cursor=pointer]:
+                          - /url: /vote?id=8917&how=up&goto=item%3Fid%3D8863#8917
+                      - cell [ref=e144]:
+                        - generic [ref=e146]:
+                          - link "brett" [ref=e147] [cursor=pointer]:
+                            - /url: /user?id=brett
+                          - generic "2007-04-04T21:48:13" [ref=e148]:
+                            - link "on April 4, 2007" [ref=e149] [cursor=pointer]:
+                              - /url: /item?id=8917
+                          - generic [ref=e150]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e151] [cursor=pointer]:
+                              - /url: "#9224"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e152] [cursor=pointer]:
+                              - /url: "#8884"
+                              - text: next
+                            - link "[–]" [ref=e153] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e154]:
+                          - generic [ref=e155]:
+                            - text: This is genius. It's is problem everyone is having, and everyone knew it (
+                            - link "http://www.aaronsw.com/weblog/lazybackup" [ref=e156] [cursor=pointer]:
+                              - /url: http://www.aaronsw.com/weblog/lazybackup
+                            - text: ). If it really works as well as it looks in that demo then they nailed it. I'm both envious and inspired. I'll be surprised if YC does not fund them.
+                          - generic:
+                            - paragraph
+            - row [ref=e157]:
+              - cell [ref=e158]:
+                - table [ref=e159]:
+                  - rowgroup [ref=e160]:
+                    - row [ref=e161]:
+                      - cell [ref=e162]
+                      - cell [ref=e163]:
+                        - link "upvote" [ref=e165] [cursor=pointer]:
+                          - /url: /vote?id=8884&how=up&goto=item%3Fid%3D8863#8884
+                      - cell [ref=e167]:
+                        - generic [ref=e169]:
+                          - link "nefele" [ref=e170] [cursor=pointer]:
+                            - /url: /user?id=nefele
+                          - generic "2007-04-04T20:07:23" [ref=e171]:
+                            - link "on April 4, 2007" [ref=e172] [cursor=pointer]:
+                              - /url: /item?id=8884
+                          - generic [ref=e173]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e174] [cursor=pointer]:
+                              - /url: "#8917"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e175] [cursor=pointer]:
+                              - /url: "#8887"
+                              - text: next
+                            - link "[–]" [ref=e176] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e177]:
+                          - generic [ref=e178]:
+                            - text: Drew,
+                            - paragraph [ref=e179]: I saw your short demo at BarCamp and I must say Dropbox looks great! Are you planning on having a Linux port as well, or is too early to talk about that?
+                            - paragraph [ref=e180]: Also, as another SFP applicant I have to tell you that I really hope you get the funding - you deserve it.
+                          - generic:
+                            - paragraph
+            - row [ref=e181]:
+              - cell [ref=e182]:
+                - table [ref=e183]:
+                  - rowgroup [ref=e184]:
+                    - row [ref=e185]:
+                      - cell [ref=e186]
+                      - cell [ref=e188]:
+                        - link "upvote" [ref=e190] [cursor=pointer]:
+                          - /url: /vote?id=8892&how=up&goto=item%3Fid%3D8863#8892
+                      - cell [ref=e192]:
+                        - generic [ref=e194]:
+                          - link "dhouston" [ref=e195] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+                          - generic "2007-04-04T20:25:43" [ref=e196]:
+                            - link "on April 4, 2007" [ref=e197] [cursor=pointer]:
+                              - /url: /item?id=8892
+                          - generic [ref=e198]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e199] [cursor=pointer]:
+                              - /url: "#8884"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e200] [cursor=pointer]:
+                              - /url: "#9024"
+                              - text: next
+                            - link "[–]" [ref=e201] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e202]:
+                          - generic [ref=e203]:
+                            - text: thanks :)
+                            - paragraph [ref=e204]: a linux port is doable (mac will come first) -- everything's written in python and was designed from the outset to be portable. although this isn't the initial focus of dropbox, a linux port would be interesting for maintaining small web sites or web apps -- instead of using scp/sftp or equivalent you could just modify the files on your desktop and have them synced to your web host.
+                          - generic:
+                            - paragraph
+            - row [ref=e205]:
+              - cell [ref=e206]:
+                - table [ref=e207]:
+                  - rowgroup [ref=e208]:
+                    - row [ref=e209]:
+                      - cell [ref=e210]
+                      - cell [ref=e212]:
+                        - link "upvote" [ref=e214] [cursor=pointer]:
+                          - /url: /vote?id=9081&how=up&goto=item%3Fid%3D8863#9081
+                      - cell [ref=e216]:
+                        - generic [ref=e218]:
+                          - link "Sam_Odio" [ref=e219] [cursor=pointer]:
+                            - /url: /user?id=Sam_Odio
+                          - generic "2007-04-05T06:09:46" [ref=e220]:
+                            - link "on April 5, 2007" [ref=e221] [cursor=pointer]:
+                              - /url: /item?id=9081
+                          - generic [ref=e222]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e223] [cursor=pointer]:
+                              - /url: "#8884"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e224] [cursor=pointer]:
+                              - /url: "#8892"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e225] [cursor=pointer]:
+                              - /url: "#9073"
+                              - text: next
+                            - link "[–]" [ref=e226] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e227]:
+                          - generic [ref=e228]:
+                            - text: Hey Drew,
+                            - paragraph [ref=e229]: Congrats on a great product. A linux port would be great for servers - I'm always rsyncing stuff between my linux boxes.
+                            - paragraph [ref=e230]: For those who don't have shell access though, it would be cool if you integrated the service with (S)FTP. I don't even think you'd need to sync to the server.
+                            - paragraph [ref=e231]: Just giving the user the ability push his/her dropbox public folder to a server using (S)FTP would give your software several new use cases.
+                          - generic:
+                            - paragraph
+            - row [ref=e232]:
+              - cell [ref=e233]:
+                - table [ref=e234]:
+                  - rowgroup [ref=e235]:
+                    - row [ref=e236]:
+                      - cell [ref=e237]
+                      - cell [ref=e239]:
+                        - link "upvote" [ref=e241] [cursor=pointer]:
+                          - /url: /vote?id=9151&how=up&goto=item%3Fid%3D8863#9151
+                      - cell "vlad on April 5, 2007 | | | [–] +1 on being able to specify a folder inside the dropbox as a \"server\" folder, which means it has it's own ftp address, user, and password settings. Anything dragged there is automatically synched with that account. I thought of this as well as soon as I read that post about Linux support, as this would work with shared hosting without expecting hosts to install dropbox on their linux boxes. And the data would be backed up as well automatically in a third place (the drop box.) And, you'd have access to retrieve an older version of a file. This basically replaces the need for FTP clients if you also add a way to chmod the folders inside the \"server\" folder. Sam is 100% right." [ref=e243]:
+                        - generic [ref=e245]:
+                          - link "vlad" [ref=e246] [cursor=pointer]:
+                            - /url: /user?id=vlad
+                          - generic "2007-04-05T11:41:56" [ref=e247]:
+                            - link "on April 5, 2007" [ref=e248] [cursor=pointer]:
+                              - /url: /item?id=9151
+                          - generic [ref=e249]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e250] [cursor=pointer]:
+                              - /url: "#8884"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e251] [cursor=pointer]:
+                              - /url: "#9081"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e252] [cursor=pointer]:
+                              - /url: "#9073"
+                              - text: next
+                            - link "[–]" [ref=e253] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e254]:
+                          - generic [ref=e255]: +1 on being able to specify a folder inside the dropbox as a "server" folder, which means it has it's own ftp address, user, and password settings. Anything dragged there is automatically synched with that account. I thought of this as well as soon as I read that post about Linux support, as this would work with shared hosting without expecting hosts to install dropbox on their linux boxes. And the data would be backed up as well automatically in a third place (the drop box.) And, you'd have access to retrieve an older version of a file. This basically replaces the need for FTP clients if you also add a way to chmod the folders inside the "server" folder. Sam is 100% right.
+                          - generic:
+                            - paragraph
+            - row [ref=e256]:
+              - cell [ref=e257]:
+                - table [ref=e258]:
+                  - rowgroup [ref=e259]:
+                    - row [ref=e260]:
+                      - cell [ref=e261]
+                      - cell [ref=e263]:
+                        - link "upvote" [ref=e265] [cursor=pointer]:
+                          - /url: /vote?id=9073&how=up&goto=item%3Fid%3D8863#9073
+                      - cell [ref=e267]:
+                        - generic [ref=e269]:
+                          - link "blakeross" [ref=e270] [cursor=pointer]:
+                            - /url: /user?id=blakeross
+                          - generic "2007-04-05T05:41:32" [ref=e271]:
+                            - link "on April 5, 2007" [ref=e272] [cursor=pointer]:
+                              - /url: /item?id=9073
+                          - generic [ref=e273]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e274] [cursor=pointer]:
+                              - /url: "#8884"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e275] [cursor=pointer]:
+                              - /url: "#8892"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e276] [cursor=pointer]:
+                              - /url: "#9081"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e277] [cursor=pointer]:
+                              - /url: "#9024"
+                              - text: next
+                            - link "[–]" [ref=e278] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e279]:
+                          - generic [ref=e280]:
+                            - text: All written in Python? I'd love to know a bit more about what you're doing if you can share. I put together a similar tool last year for myself (Windows-only) using NTFS' USN journal, but it sounds like you're doing something different.
+                            - paragraph [ref=e281]: The app looks great.
+                          - generic:
+                            - paragraph
+            - row [ref=e282]:
+              - cell [ref=e283]:
+                - table [ref=e284]:
+                  - rowgroup [ref=e285]:
+                    - row [ref=e286]:
+                      - cell [ref=e287]
+                      - cell [ref=e289]:
+                        - link "upvote" [ref=e291] [cursor=pointer]:
+                          - /url: /vote?id=9083&how=up&goto=item%3Fid%3D8863#9083
+                      - cell "dhouston on April 5, 2007 | | | [–] yup; i'd be happy to talk offline about it; shoot me an email at drew@getdropbox.com ." [ref=e293]:
+                        - generic [ref=e295]:
+                          - link "dhouston" [ref=e296] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+                          - generic "2007-04-05T06:13:12" [ref=e297]:
+                            - link "on April 5, 2007" [ref=e298] [cursor=pointer]:
+                              - /url: /item?id=9083
+                          - generic [ref=e299]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e300] [cursor=pointer]:
+                              - /url: "#8884"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e301] [cursor=pointer]:
+                              - /url: "#9073"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e302] [cursor=pointer]:
+                              - /url: "#9024"
+                              - text: next
+                            - link "[–]" [ref=e303] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e304]:
+                          - generic [ref=e305]: yup; i'd be happy to talk offline about it; shoot me an email at drew@getdropbox.com .
+                          - generic:
+                            - paragraph
+            - row [ref=e306]:
+              - cell [ref=e307]:
+                - table [ref=e308]:
+                  - rowgroup [ref=e309]:
+                    - row [ref=e310]:
+                      - cell [ref=e311]
+                      - cell [ref=e313]:
+                        - link "upvote" [ref=e315] [cursor=pointer]:
+                          - /url: /vote?id=9024&how=up&goto=item%3Fid%3D8863#9024
+                      - cell [ref=e317]:
+                        - generic [ref=e319]:
+                          - link "BrandonM" [ref=e320] [cursor=pointer]:
+                            - /url: /user?id=BrandonM
+                          - generic "2007-04-05T02:28:51" [ref=e321]:
+                            - link "on April 5, 2007" [ref=e322] [cursor=pointer]:
+                              - /url: /item?id=9024
+                          - generic [ref=e323]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e324] [cursor=pointer]:
+                              - /url: "#8884"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e325] [cursor=pointer]:
+                              - /url: "#8892"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e326] [cursor=pointer]:
+                              - /url: "#8888"
+                              - text: next
+                            - link "[–]" [ref=e327] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e328]:
+                          - generic [ref=e329]:
+                            - text: You might want to check out FUSE for Linux. There are various programs built on top of it which allow remote filesystems to look exactly like local ones. Two that I use are curlftpfs and sshfs. It's really nice to be able to perform any of my computer's programs on these remote files, and it looks very similar to what Dropbox accomplishes. Of course, you would need to have an FTP or SSH login somewhere, but you can get free FTP access from e.g. Lycos, so that shouldn't be an issue.
+                            - paragraph [ref=e330]: In short, I guess I'm curious what separates Dropbox from using a free FTP service which is connected either through Windows' built-in Network Places or Linux's curlftpfs. There are obvious differences, but are they enough to warrant fees?
+                          - generic:
+                            - paragraph
+            - row [ref=e331]:
+              - cell [ref=e332]:
+                - table [ref=e333]:
+                  - rowgroup [ref=e334]:
+                    - row [ref=e335]:
+                      - cell [ref=e336]
+                      - cell [ref=e338]:
+                        - link "upvote" [ref=e340] [cursor=pointer]:
+                          - /url: /vote?id=8888&how=up&goto=item%3Fid%3D8863#8888
+                      - cell "jkush on April 4, 2007 | | | [–] I second that notion. I'm very impressed at how clean and easy you made it. What kind of a response have you gotten?" [ref=e342]:
+                        - generic [ref=e344]:
+                          - link "jkush" [ref=e345] [cursor=pointer]:
+                            - /url: /user?id=jkush
+                          - generic "2007-04-04T20:14:15" [ref=e346]:
+                            - link "on April 4, 2007" [ref=e347] [cursor=pointer]:
+                              - /url: /item?id=8888
+                          - generic [ref=e348]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e349] [cursor=pointer]:
+                              - /url: "#8884"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e350] [cursor=pointer]:
+                              - /url: "#9024"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e351] [cursor=pointer]:
+                              - /url: "#8887"
+                              - text: next
+                            - link "[–]" [ref=e352] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e353]:
+                          - generic [ref=e354]: I second that notion. I'm very impressed at how clean and easy you made it. What kind of a response have you gotten?
+                          - generic:
+                            - paragraph
+            - row [ref=e355]:
+              - cell [ref=e356]:
+                - table [ref=e357]:
+                  - rowgroup [ref=e358]:
+                    - row [ref=e359]:
+                      - cell [ref=e360]
+                      - cell [ref=e361]:
+                        - link "upvote" [ref=e363] [cursor=pointer]:
+                          - /url: /vote?id=8887&how=up&goto=item%3Fid%3D8863#8887
+                      - cell [ref=e365]:
+                        - generic [ref=e367]:
+                          - link "markovich" [ref=e368] [cursor=pointer]:
+                            - /url: /user?id=markovich
+                          - generic "2007-04-04T20:13:13" [ref=e369]:
+                            - link "on April 4, 2007" [ref=e370] [cursor=pointer]:
+                              - /url: /item?id=8887
+                          - generic [ref=e371]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e372] [cursor=pointer]:
+                              - /url: "#8884"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e373] [cursor=pointer]:
+                              - /url: "#8952"
+                              - text: next
+                            - link "[–]" [ref=e374] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e375]:
+                          - generic [ref=e376]:
+                            - text: It's pretty nice, and I was thinking to myself - hey cool, I could make an online backup of my code. Then it occured to me - who the hell is this guy, and why should I trust my code to be on his server!?
+                            - paragraph [ref=e377]: That's a huge issue you should consider. Why would people feel comfortable leaving their valuable stuff on "Drews" server?
+                          - generic:
+                            - paragraph
+            - row [ref=e378]:
+              - cell [ref=e379]:
+                - table [ref=e380]:
+                  - rowgroup [ref=e381]:
+                    - row [ref=e382]:
+                      - cell [ref=e383]
+                      - cell [ref=e385]:
+                        - link "upvote" [ref=e387] [cursor=pointer]:
+                          - /url: /vote?id=8889&how=up&goto=item%3Fid%3D8863#8889
+                      - cell "dhouston on April 4, 2007 | | [–] data's stored on s3, and encrypted before storage -- there'll be another option to enter in an additional passphrase (or private key) when installing in order to encrypt your data before it leaves your computer (kind of like what mozy does.)" [ref=e389]:
+                        - generic [ref=e391]:
+                          - link "dhouston" [ref=e392] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+                          - generic "2007-04-04T20:17:46" [ref=e393]:
+                            - link "on April 4, 2007" [ref=e394] [cursor=pointer]:
+                              - /url: /item?id=8889
+                          - generic [ref=e395]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e396] [cursor=pointer]:
+                              - /url: "#8887"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e397] [cursor=pointer]:
+                              - /url: "#8952"
+                              - text: next
+                            - link "[–]" [ref=e398] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e399]:
+                          - generic [ref=e400]: data's stored on s3, and encrypted before storage -- there'll be another option to enter in an additional passphrase (or private key) when installing in order to encrypt your data before it leaves your computer (kind of like what mozy does.)
+                          - generic:
+                            - paragraph
+            - row [ref=e401]:
+              - cell [ref=e402]:
+                - table [ref=e403]:
+                  - rowgroup [ref=e404]:
+                    - row [ref=e405]:
+                      - cell [ref=e406]
+                      - cell [ref=e408]:
+                        - link "upvote" [ref=e410] [cursor=pointer]:
+                          - /url: /vote?id=9707&how=up&goto=item%3Fid%3D8863#9707
+                      - cell "Tichy on April 6, 2007 | | | [–] Maybe, but the encryption is entirely in the hands of the client application that dropbox provides (I suppose it is not open source), so it is still a matter of faith." [ref=e412]:
+                        - generic [ref=e414]:
+                          - link "Tichy" [ref=e415] [cursor=pointer]:
+                            - /url: /user?id=Tichy
+                          - generic "2007-04-06T20:33:28" [ref=e416]:
+                            - link "on April 6, 2007" [ref=e417] [cursor=pointer]:
+                              - /url: /item?id=9707
+                          - generic [ref=e418]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e419] [cursor=pointer]:
+                              - /url: "#8887"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e420] [cursor=pointer]:
+                              - /url: "#8889"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e421] [cursor=pointer]:
+                              - /url: "#8952"
+                              - text: next
+                            - link "[–]" [ref=e422] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e423]:
+                          - generic [ref=e424]: Maybe, but the encryption is entirely in the hands of the client application that dropbox provides (I suppose it is not open source), so it is still a matter of faith.
+                          - generic:
+                            - paragraph
+            - row [ref=e425]:
+              - cell [ref=e426]:
+                - table [ref=e427]:
+                  - rowgroup [ref=e428]:
+                    - row [ref=e429]:
+                      - cell [ref=e430]
+                      - cell [ref=e431]:
+                        - link "upvote" [ref=e433] [cursor=pointer]:
+                          - /url: /vote?id=8952&how=up&goto=item%3Fid%3D8863#8952
+                      - cell [ref=e435]:
+                        - generic [ref=e437]:
+                          - link "nickb" [ref=e438] [cursor=pointer]:
+                            - /url: /user?id=nickb
+                          - generic "2007-04-04T22:54:46" [ref=e439]:
+                            - link "on April 4, 2007" [ref=e440] [cursor=pointer]:
+                              - /url: /item?id=8952
+                          - generic [ref=e441]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e442] [cursor=pointer]:
+                              - /url: "#8887"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e443] [cursor=pointer]:
+                              - /url: "#8869"
+                              - text: next
+                            - link "[–]" [ref=e444] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e445]:
+                          - generic [ref=e446]:
+                            - text: The only problem is that you have to install something. See, it's not the same as USB drive. Most corporate laptops are locked and you can't install anything on them. That's gonna be the problem. Also, another point where your USB comparison fails is that USB works in places where you don't have internet access.
+                            - paragraph [ref=e447]: My suggestion is to drop the "Throw away your USB drive" tag line and use something else... it will just muddy your vision.
+                            - paragraph [ref=e448]: Kudos for launching it!!! Launching/shipping is extremely hard and you pulled it off! Super!
+                          - generic:
+                            - paragraph
+            - row [ref=e449]:
+              - cell [ref=e450]:
+                - table [ref=e451]:
+                  - rowgroup [ref=e452]:
+                    - row [ref=e453]:
+                      - cell [ref=e454]
+                      - cell [ref=e456]:
+                        - link "upvote" [ref=e458] [cursor=pointer]:
+                          - /url: /vote?id=9153&how=up&goto=item%3Fid%3D8863#9153
+                      - cell [ref=e460]:
+                        - generic [ref=e462]:
+                          - link "vlad" [ref=e463] [cursor=pointer]:
+                            - /url: /user?id=vlad
+                          - generic "2007-04-05T11:48:41" [ref=e464]:
+                            - link "on April 5, 2007" [ref=e465] [cursor=pointer]:
+                              - /url: /item?id=9153
+                          - generic [ref=e466]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e467] [cursor=pointer]:
+                              - /url: "#8952"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e468] [cursor=pointer]:
+                              - /url: "#8869"
+                              - text: next
+                            - link "[–]" [ref=e469] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e470]:
+                          - generic [ref=e471]:
+                            - text: What about this on the download page (also good for a press release.)
+                            - paragraph [ref=e472]: "Drop Box: Automatically safeguards even your biggest worries, so you don't have any!"
+                            - paragraph [ref=e473]: What is a Drop Box?
+                            - paragraph [ref=e474]: Your Drop Box is a File Cabinet that Follows You Around Everywhere You Want to Go, Across Your Computers, or Across The Country.
+                            - paragraph [ref=e475]: Download and start using it today. (link goes here.)
+                            - paragraph [ref=e476]: Your Drop Box includes your own Secretary who Files and Photocopies Every Document You Make or Edit, So You Can See What Each Document Looked Like Yesterday, Two Days Ago, or at Any Point In Time. Did I Mention the Secretary and the File Cabinet are Fire-Proof and Wireless?
+                            - paragraph [ref=e477]: But, it's all digital. And, it's secure. And it's built to work between as many Windows desktops or laptop computer you use at NO EXTRA COST! See for yourself! (another link to the download.)
+                            - paragraph [ref=e478]: Or, access your files at work from a web-based interface! It's so flexible!
+                            - paragraph [ref=e479]: "Q: Do I have to change how I work?"
+                            - paragraph [ref=e480]: "A: Absolutely not. Any file and folder (Word documents, spreadsheets, family photos, etc) you add to your Drop Box folder is automatically synchronized and saved remotely."
+                            - paragraph [ref=e481]: "Q: What is the Drop Box folder?"
+                            - paragraph [ref=e482]: "A: It's just a special folder which will appear on your computer. Anything added to it is automatically saved, synchronized, and \"dated\" so you can go back in time!"
+                            - paragraph [ref=e483]: Try it now! (another download link) It's safe, it's free, and you can use it on as many computers to share, backup, and keep archived file versions on, as you need to, by registering for just one account!
+                          - generic:
+                            - paragraph
+            - row [ref=e484]:
+              - cell [ref=e485]:
+                - table [ref=e486]:
+                  - rowgroup [ref=e487]:
+                    - row [ref=e488]:
+                      - cell [ref=e489]
+                      - cell [ref=e491]:
+                        - link "upvote" [ref=e493] [cursor=pointer]:
+                          - /url: /vote?id=9235&how=up&goto=item%3Fid%3D8863#9235
+                      - cell [ref=e495]:
+                        - generic [ref=e497]:
+                          - link "JMiao" [ref=e498] [cursor=pointer]:
+                            - /url: /user?id=JMiao
+                          - generic "2007-04-05T15:50:06" [ref=e499]:
+                            - link "on April 5, 2007" [ref=e500] [cursor=pointer]:
+                              - /url: /item?id=9235
+                          - generic [ref=e501]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e502] [cursor=pointer]:
+                              - /url: "#8952"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e503] [cursor=pointer]:
+                              - /url: "#9153"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e504] [cursor=pointer]:
+                              - /url: "#8869"
+                              - text: next
+                            - link "[–]" [ref=e505] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e506]:
+                          - generic [ref=e507]:
+                            - text: "\"Your Drop Box is a File Cabinet that Follows You Around Everywhere You Want to Go, Across Your Computers, or Across The Country.\""
+                            - paragraph [ref=e508]: Ladies & Gentlemen, the WORLD'S LIGHTEST FILE CABINET. Great for cross-country roadtrips! =)
+                          - generic:
+                            - paragraph
+            - row [ref=e509]:
+              - cell [ref=e510]:
+                - table [ref=e511]:
+                  - rowgroup [ref=e512]:
+                    - row [ref=e513]:
+                      - cell [ref=e514]
+                      - cell [ref=e515]:
+                        - link "upvote" [ref=e517] [cursor=pointer]:
+                          - /url: /vote?id=8869&how=up&goto=item%3Fid%3D8863#8869
+                      - cell [ref=e519]:
+                        - generic [ref=e521]:
+                          - link "zaidf" [ref=e522] [cursor=pointer]:
+                            - /url: /user?id=zaidf
+                          - generic "2007-04-04T19:36:20" [ref=e523]:
+                            - link "on April 4, 2007" [ref=e524] [cursor=pointer]:
+                              - /url: /item?id=8869
+                          - generic [ref=e525]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e526] [cursor=pointer]:
+                              - /url: "#8952"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e527] [cursor=pointer]:
+                              - /url: "#8873"
+                              - text: next
+                            - link "[–]" [ref=e528] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e529]:
+                          - generic [ref=e530]:
+                            - text: This has great potential!
+                            - paragraph [ref=e531]: Only suggestion I would have is go slower on the demo. I know you lost me very early into it switching between windows.
+                            - paragraph [ref=e532]: If you are looking for a wider audience than those who already know the context of dropbox, make a video where you lay out the case for use of dropbox using simple examples from user point of view(think a college student) and then in the demo show just the basic features. I got the feeling you tried to show too many features too quickly.
+                            - paragraph [ref=e533]: In general, I have realized it is much better to launch with something that does a few things REALLY well rather than a lot of things with little focus. When you launch with whole lot of features people assume you are competing with the big companies. When you launch small and do it well, it is easier to attract a user-base and THEN keep feeding it more advance features in form of updates.
+                            - paragraph [ref=e534]: Good luck! Looks slick from the UI.
+                          - generic:
+                            - paragraph
+            - row [ref=e535]:
+              - cell [ref=e536]:
+                - table [ref=e537]:
+                  - rowgroup [ref=e538]:
+                    - row [ref=e539]:
+                      - cell [ref=e540]
+                      - cell [ref=e542]:
+                        - link "upvote" [ref=e544] [cursor=pointer]:
+                          - /url: /vote?id=8949&how=up&goto=item%3Fid%3D8863#8949
+                      - cell [ref=e546]:
+                        - generic [ref=e548]:
+                          - link "rwalker" [ref=e549] [cursor=pointer]:
+                            - /url: /user?id=rwalker
+                          - generic "2007-04-04T22:50:38" [ref=e550]:
+                            - link "on April 4, 2007" [ref=e551] [cursor=pointer]:
+                              - /url: /item?id=8949
+                          - generic [ref=e552]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e553] [cursor=pointer]:
+                              - /url: "#8869"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e554] [cursor=pointer]:
+                              - /url: "#8873"
+                              - text: next
+                            - link "[–]" [ref=e555] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e556]:
+                          - generic [ref=e557]:
+                            - text: Looks like a great product, and I will second the parent comment.
+                            - paragraph [ref=e558]:
+                              - text: One thing they teach at YC, and in one of pg's essays (
+                              - link "http://www.paulgraham.com/investors.html)," [ref=e559] [cursor=pointer]:
+                                - /url: http://www.paulgraham.com/investors.html),
+                              - text: is to present a story instead of a list of features. That way you answer the question of "Why would I use this product?" simultaneously to answering "What does this product do?".
+                          - generic:
+                            - paragraph
+            - row [ref=e560]:
+              - cell [ref=e561]:
+                - table [ref=e562]:
+                  - rowgroup [ref=e563]:
+                    - row [ref=e564]:
+                      - cell [ref=e565]
+                      - cell [ref=e567]:
+                        - link "upvote" [ref=e569] [cursor=pointer]:
+                          - /url: /vote?id=8960&how=up&goto=item%3Fid%3D8863#8960
+                      - cell [ref=e571]:
+                        - generic [ref=e573]:
+                          - link "zach" [ref=e574] [cursor=pointer]:
+                            - /url: /user?id=zach
+                          - generic "2007-04-04T23:17:47" [ref=e575]:
+                            - link "on April 4, 2007" [ref=e576] [cursor=pointer]:
+                              - /url: /item?id=8960
+                          - generic [ref=e577]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e578] [cursor=pointer]:
+                              - /url: "#8869"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e579] [cursor=pointer]:
+                              - /url: "#8949"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e580] [cursor=pointer]:
+                              - /url: "#8873"
+                              - text: next
+                            - link "[–]" [ref=e581] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e582]:
+                          - generic [ref=e583]:
+                            - text: I love that approach (my weblog is called "Story-Driven" after all) because it automatically breaks technical people out of a taxonomic, procedural mindset. So many descriptions of things are on the order of "well, it's a set of pliers with a light on it" instead of "it's how I change fuses in my rusty fusebox in the middle of the night."
+                            - paragraph [ref=e584]: You can't emphasize enough to people to tell a story, and the screencast is a great crucible for whether you have a good story to tell. Screencasts aren't appreciated enough for the way they've helped people understand concepts that are a little more technical than they normally would sit still for.
+                          - generic:
+                            - paragraph
+            - row [ref=e585]:
+              - cell [ref=e586]:
+                - table [ref=e587]:
+                  - rowgroup [ref=e588]:
+                    - row [ref=e589]:
+                      - cell [ref=e590]
+                      - cell [ref=e591]:
+                        - link "upvote" [ref=e593] [cursor=pointer]:
+                          - /url: /vote?id=8873&how=up&goto=item%3Fid%3D8863#8873
+                      - cell "mukund on April 4, 2007 | | [–] Cool stuff indeed. I would give 5 stars for such an useful application. I dont know if users can have administrative rights installing this features on some random computers, cant u incorporate something like web based interface?" [ref=e595]:
+                        - generic [ref=e597]:
+                          - link "mukund" [ref=e598] [cursor=pointer]:
+                            - /url: /user?id=mukund
+                          - generic "2007-04-04T19:45:23" [ref=e599]:
+                            - link "on April 4, 2007" [ref=e600] [cursor=pointer]:
+                              - /url: /item?id=8873
+                          - generic [ref=e601]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e602] [cursor=pointer]:
+                              - /url: "#8869"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e603] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: next
+                            - link "[–]" [ref=e604] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e605]:
+                          - generic [ref=e606]: Cool stuff indeed. I would give 5 stars for such an useful application. I dont know if users can have administrative rights installing this features on some random computers, cant u incorporate something like web based interface?
+                          - generic:
+                            - paragraph
+            - row [ref=e607]:
+              - cell [ref=e608]:
+                - table [ref=e609]:
+                  - rowgroup [ref=e610]:
+                    - row [ref=e611]:
+                      - cell [ref=e612]
+                      - cell [ref=e614]:
+                        - link "upvote" [ref=e616] [cursor=pointer]:
+                          - /url: /vote?id=8875&how=up&goto=item%3Fid%3D8863#8875
+                      - cell "dhouston on April 4, 2007 | | [–] it should degrade gracefully and work without admin rights; in addition you can download (and soon, upload) via the web interface if you're not at one of your computers." [ref=e618]:
+                        - generic [ref=e620]:
+                          - link "dhouston" [ref=e621] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+                          - generic "2007-04-04T19:50:16" [ref=e622]:
+                            - link "on April 4, 2007" [ref=e623] [cursor=pointer]:
+                              - /url: /item?id=8875
+                          - generic [ref=e624]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e625] [cursor=pointer]:
+                              - /url: "#8873"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e626] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: next
+                            - link "[–]" [ref=e627] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e628]:
+                          - generic [ref=e629]: it should degrade gracefully and work without admin rights; in addition you can download (and soon, upload) via the web interface if you're not at one of your computers.
+                          - generic:
+                            - paragraph
+            - row [ref=e630]:
+              - cell [ref=e631]:
+                - table [ref=e632]:
+                  - rowgroup [ref=e633]:
+                    - row [ref=e634]:
+                      - cell [ref=e635]
+                      - cell [ref=e637]:
+                        - link "upvote" [ref=e639] [cursor=pointer]:
+                          - /url: /vote?id=8877&how=up&goto=item%3Fid%3D8863#8877
+                      - cell "mukund on April 4, 2007 | | | [–] Then u would win this YC for sure as i can see potential in this. Good luck mate :)" [ref=e641]:
+                        - generic [ref=e643]:
+                          - link "mukund" [ref=e644] [cursor=pointer]:
+                            - /url: /user?id=mukund
+                          - generic "2007-04-04T19:52:10" [ref=e645]:
+                            - link "on April 4, 2007" [ref=e646] [cursor=pointer]:
+                              - /url: /item?id=8877
+                          - generic [ref=e647]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e648] [cursor=pointer]:
+                              - /url: "#8873"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e649] [cursor=pointer]:
+                              - /url: "#8875"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e650] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: next
+                            - link "[–]" [ref=e651] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e652]:
+                          - generic [ref=e653]: Then u would win this YC for sure as i can see potential in this. Good luck mate :)
+                          - generic:
+                            - paragraph
+            - row [ref=e654]:
+              - cell [ref=e655]:
+                - table [ref=e656]:
+                  - rowgroup [ref=e657]:
+                    - row [ref=e658]:
+                      - cell [ref=e659]
+                      - cell [ref=e660]:
+                        - link "upvote" [ref=e662] [cursor=pointer]:
+                          - /url: /vote?id=8958&how=up&goto=item%3Fid%3D8863#8958
+                      - cell "jganetsk on April 4, 2007 | | [–] How are you going to scale up your storage to meet the demands of the users? Are you doing something clever, like Google Filesystem? This is not an easy problem, if you aren't prepared for it in advance. If 10,000 users sign up tomorrow... you might be very very hosed, as opposed to very very happy." [ref=e664]:
+                        - generic [ref=e666]:
+                          - link "jganetsk" [ref=e667] [cursor=pointer]:
+                            - /url: /user?id=jganetsk
+                          - generic "2007-04-04T23:02:18" [ref=e668]:
+                            - link "on April 4, 2007" [ref=e669] [cursor=pointer]:
+                              - /url: /item?id=8958
+                          - generic [ref=e670]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e671] [cursor=pointer]:
+                              - /url: "#8873"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e672] [cursor=pointer]:
+                              - /url: "#8940"
+                              - text: next
+                            - link "[–]" [ref=e673] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e674]:
+                          - generic [ref=e675]: How are you going to scale up your storage to meet the demands of the users? Are you doing something clever, like Google Filesystem? This is not an easy problem, if you aren't prepared for it in advance. If 10,000 users sign up tomorrow... you might be very very hosed, as opposed to very very happy.
+                          - generic:
+                            - paragraph
+            - row [ref=e676]:
+              - cell [ref=e677]:
+                - table [ref=e678]:
+                  - rowgroup [ref=e679]:
+                    - row [ref=e680]:
+                      - cell [ref=e681]
+                      - cell [ref=e683]:
+                        - link "upvote" [ref=e685] [cursor=pointer]:
+                          - /url: /vote?id=9132&how=up&goto=item%3Fid%3D8863#9132
+                      - cell "soeren on April 5, 2007 | | [–] The linked computers can be used for a kind of distributed storage system (like GFS). Say each user shares an amount of storage resources and can use a specific amount of storage of the system. If the users are willing to accept such a deal, you can reduce the cost of your own storage resources. A major problem of course is the reliability of the system." [ref=e687]:
+                        - generic [ref=e689]:
+                          - link "soeren" [ref=e690] [cursor=pointer]:
+                            - /url: /user?id=soeren
+                          - generic "2007-04-05T08:56:11" [ref=e691]:
+                            - link "on April 5, 2007" [ref=e692] [cursor=pointer]:
+                              - /url: /item?id=9132
+                          - generic [ref=e693]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e694] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e695] [cursor=pointer]:
+                              - /url: "#8969"
+                              - text: next
+                            - link "[–]" [ref=e696] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e697]:
+                          - generic [ref=e698]: The linked computers can be used for a kind of distributed storage system (like GFS). Say each user shares an amount of storage resources and can use a specific amount of storage of the system. If the users are willing to accept such a deal, you can reduce the cost of your own storage resources. A major problem of course is the reliability of the system.
+                          - generic:
+                            - paragraph
+            - row [ref=e699]:
+              - cell [ref=e700]:
+                - table [ref=e701]:
+                  - rowgroup [ref=e702]:
+                    - row [ref=e703]:
+                      - cell [ref=e704]
+                      - cell [ref=e706]:
+                        - link "upvote" [ref=e708] [cursor=pointer]:
+                          - /url: /vote?id=9217&how=up&goto=item%3Fid%3D8863#9217
+                      - cell [ref=e710]:
+                        - generic [ref=e712]:
+                          - link "jganetsk" [ref=e713] [cursor=pointer]:
+                            - /url: /user?id=jganetsk
+                          - generic "2007-04-05T15:04:06" [ref=e714]:
+                            - link "on April 5, 2007" [ref=e715] [cursor=pointer]:
+                              - /url: /item?id=9217
+                          - generic [ref=e716]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e717] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e718] [cursor=pointer]:
+                              - /url: "#9132"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e719] [cursor=pointer]:
+                              - /url: "#8969"
+                              - text: next
+                            - link "[–]" [ref=e720] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e721]:
+                          - generic [ref=e722]:
+                            - text: There's a recent research project called Farsite which tries to answer these questions.
+                            - paragraph [ref=e723]:
+                              - link "http://research.microsoft.com/~adya/pubs/osdi2002.pdf" [ref=e724] [cursor=pointer]:
+                                - /url: http://research.microsoft.com/~adya/pubs/osdi2002.pdf
+                          - generic:
+                            - paragraph
+            - row [ref=e725]:
+              - cell [ref=e726]:
+                - table [ref=e727]:
+                  - rowgroup [ref=e728]:
+                    - row [ref=e729]:
+                      - cell [ref=e730]
+                      - cell [ref=e732]:
+                        - link "upvote" [ref=e734] [cursor=pointer]:
+                          - /url: /vote?id=8969&how=up&goto=item%3Fid%3D8863#8969
+                      - cell "ashu on April 4, 2007 | | | [–] Amazon S3" [ref=e736]:
+                        - generic [ref=e738]:
+                          - link "ashu" [ref=e739] [cursor=pointer]:
+                            - /url: /user?id=ashu
+                          - generic "2007-04-04T23:48:09" [ref=e740]:
+                            - link "on April 4, 2007" [ref=e741] [cursor=pointer]:
+                              - /url: /item?id=8969
+                          - generic [ref=e742]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e743] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e744] [cursor=pointer]:
+                              - /url: "#9132"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e745] [cursor=pointer]:
+                              - /url: "#8940"
+                              - text: next
+                            - link "[–]" [ref=e746] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e747]:
+                          - generic [ref=e748]: Amazon S3
+                          - generic:
+                            - paragraph
+            - row [ref=e749]:
+              - cell [ref=e750]:
+                - table [ref=e751]:
+                  - rowgroup [ref=e752]:
+                    - row [ref=e753]:
+                      - cell [ref=e754]
+                      - cell [ref=e756]:
+                        - link "upvote" [ref=e758] [cursor=pointer]:
+                          - /url: /vote?id=9001&how=up&goto=item%3Fid%3D8863#9001
+                      - cell [ref=e760]:
+                        - generic [ref=e762]:
+                          - link "jganetsk" [ref=e763] [cursor=pointer]:
+                            - /url: /user?id=jganetsk
+                          - generic "2007-04-05T01:30:33" [ref=e764]:
+                            - link "on April 5, 2007" [ref=e765] [cursor=pointer]:
+                              - /url: /item?id=9001
+                          - generic [ref=e766]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e767] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e768] [cursor=pointer]:
+                              - /url: "#8969"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e769] [cursor=pointer]:
+                              - /url: "#8976"
+                              - text: next
+                            - link "[–]" [ref=e770] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e771]:
+                          - generic [ref=e772]:
+                            - text: "Look at the prices for S3:"
+                            - paragraph [ref=e773]: $0.15 per GB-Month of storage used. $0.20 per GB of data transferred.
+                            - paragraph [ref=e774]: So, that means Dropbox is going to have to resell S3 at a premium for the added value of these nice Coda-like features. Would you pay a premium for these Dropbox features? Maybe, I don't know.
+                            - paragraph [ref=e775]: Also, what's the typical use case? How much bandwidth/storage are people going to consume? Because, if I store 100 megabytes... my bill will pennies every month (going on S3 prices). You cannot transact pennies per user per month. If you could, then you've cracked the micropayments problem wide open. Maybe there would be a base fee? Like $5/month or something. Would people pay that much for online storage?
+                            - paragraph [ref=e776]: I don't know how other revenue generation models can be applied. Advertising? Selling a user's data to other businesses? (What's the privacy policy?)
+                          - generic:
+                            - paragraph
+            - row [ref=e777]:
+              - cell [ref=e778]:
+                - table [ref=e779]:
+                  - rowgroup [ref=e780]:
+                    - row [ref=e781]:
+                      - cell [ref=e782]
+                      - cell [ref=e784]:
+                        - link "upvote" [ref=e786] [cursor=pointer]:
+                          - /url: /vote?id=9124&how=up&goto=item%3Fid%3D8863#9124
+                      - cell [ref=e788]:
+                        - generic [ref=e790]:
+                          - link "noisemaker" [ref=e791] [cursor=pointer]:
+                            - /url: /user?id=noisemaker
+                          - generic "2007-04-05T08:15:44" [ref=e792]:
+                            - link "on April 5, 2007" [ref=e793] [cursor=pointer]:
+                              - /url: /item?id=9124
+                          - generic [ref=e794]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e795] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e796] [cursor=pointer]:
+                              - /url: "#9001"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e797] [cursor=pointer]:
+                              - /url: "#9006"
+                              - text: next
+                            - link "[–]" [ref=e798] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e799]:
+                          - generic [ref=e800]:
+                            - text: I think the larger issue is about getting user adoption. It is actually great case to have a situation where users overwhelm your service in a way that it outgrows a system such as this. If he ever gets that large, obviously there will be plenty of people looking to help him figure out how to make the storage portion feasible.
+                            - paragraph [ref=e801]: More interesting is the user experience. Creating something users can enjoy, agree with, and possibly part money for is a much more difficult problem to solve than figuring out to make large scale storage cost effective.
+                          - generic:
+                            - paragraph
+            - row [ref=e802]:
+              - cell [ref=e803]:
+                - table [ref=e804]:
+                  - rowgroup [ref=e805]:
+                    - row [ref=e806]:
+                      - cell [ref=e807]
+                      - cell [ref=e809]:
+                        - link "upvote" [ref=e811] [cursor=pointer]:
+                          - /url: /vote?id=10343&how=up&goto=item%3Fid%3D8863#10343
+                      - cell [ref=e813]:
+                        - generic [ref=e815]:
+                          - link "jganetsk" [ref=e816] [cursor=pointer]:
+                            - /url: /user?id=jganetsk
+                          - generic "2007-04-08T06:40:50" [ref=e817]:
+                            - link "on April 8, 2007" [ref=e818] [cursor=pointer]:
+                              - /url: /item?id=10343
+                          - generic [ref=e819]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e820] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e821] [cursor=pointer]:
+                              - /url: "#9124"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e822] [cursor=pointer]:
+                              - /url: "#9006"
+                              - text: next
+                            - link "[–]" [ref=e823] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e824]:
+                          - generic [ref=e825]:
+                            - text: I think user experience can and will be duplicated. I did post a link to an SVN front-end that has a very similar interface. Maybe the competitors are locked-in to some bad design decisions and can't quite recreate the same user experience... but that's a little optimistic.
+                            - paragraph [ref=e826]: Anyway you slice it, you need to have a profit margin. And with a commodity like storage (and the soon-to-be commodity of online storage), you have to be competitve with market prices. The reason that most YC startups can worry about user adoption is because they aren't tied down to this problem. They aren't really making commodities and the cost of makign the product isn't so suffocating.
+                            - paragraph [ref=e827]: That's why Dropbox needs to plan for moving off S3. There is so much innovation in storage backends... so much research to read. Think of Google Filesystem. It makes storage very very very cheap.
+                            - paragraph [ref=e828]: Here's a good plan for Dropbox. Use S3 as a secondary solution. The primary storage should be local to them (servers running a filesystem that takes advantage of unique properties of the workload... like Google does). When it fills up, traffic thereafter is handled by S3 instead. Then, they can relax in worrying about and scaling local storage. They can take their time buying more hardware, and rolling out software changes to the storage system. They can migrate the data from S3 to local storage at will. And now, their customers can be charged a flexible price, because they control their own expenses. In other words, think of S3 as "datacenter outsourcing".
+                            - paragraph [ref=e829]: But this might be too long-term... it might be something to worry about post-YC.
+                            - paragraph [ref=e830]: But I think it might be easy to build a storage implementation that runs local and exposes the same exact interface as S3. And, poof, we just abstract the whole backend away, and just flip a switch when we want to go one way or the other. And it reduces latency. Then you go after zero-downtime data migration from S3 to your local systems... which can be done I think... and I think you would be happy.
+                          - generic:
+                            - paragraph
+            - row [ref=e831]:
+              - cell [ref=e832]:
+                - table [ref=e833]:
+                  - rowgroup [ref=e834]:
+                    - row [ref=e835]:
+                      - cell [ref=e836]
+                      - cell [ref=e838]:
+                        - link "upvote" [ref=e840] [cursor=pointer]:
+                          - /url: /vote?id=9006&how=up&goto=item%3Fid%3D8863#9006
+                      - cell "ph0rque on April 5, 2007 | | | | [–] How about making up to X GB free, and come up with a tiered charging plan for more than X?" [ref=e842]:
+                        - generic [ref=e844]:
+                          - link "ph0rque" [ref=e845] [cursor=pointer]:
+                            - /url: /user?id=ph0rque
+                          - generic "2007-04-05T01:38:01" [ref=e846]:
+                            - link "on April 5, 2007" [ref=e847] [cursor=pointer]:
+                              - /url: /item?id=9006
+                          - generic [ref=e848]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e849] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e850] [cursor=pointer]:
+                              - /url: "#9001"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e851] [cursor=pointer]:
+                              - /url: "#9124"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e852] [cursor=pointer]:
+                              - /url: "#8976"
+                              - text: next
+                            - link "[–]" [ref=e853] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e854]:
+                          - generic [ref=e855]: How about making up to X GB free, and come up with a tiered charging plan for more than X?
+                          - generic:
+                            - paragraph
+            - row [ref=e856]:
+              - cell [ref=e857]:
+                - table [ref=e858]:
+                  - rowgroup [ref=e859]:
+                    - row [ref=e860]:
+                      - cell [ref=e861]
+                      - cell [ref=e863]:
+                        - link "upvote" [ref=e865] [cursor=pointer]:
+                          - /url: /vote?id=8976&how=up&goto=item%3Fid%3D8863#8976
+                      - cell "jkush on April 5, 2007 | | | | [–] EXACTLY what I was thinking ashu!" [ref=e867]:
+                        - generic [ref=e869]:
+                          - link "jkush" [ref=e870] [cursor=pointer]:
+                            - /url: /user?id=jkush
+                          - generic "2007-04-05T00:16:28" [ref=e871]:
+                            - link "on April 5, 2007" [ref=e872] [cursor=pointer]:
+                              - /url: /item?id=8976
+                          - generic [ref=e873]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e874] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e875] [cursor=pointer]:
+                              - /url: "#8969"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e876] [cursor=pointer]:
+                              - /url: "#9001"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e877] [cursor=pointer]:
+                              - /url: "#8940"
+                              - text: next
+                            - link "[–]" [ref=e878] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e879]:
+                          - generic [ref=e880]: EXACTLY what I was thinking ashu!
+                          - generic:
+                            - paragraph
+            - row [ref=e881]:
+              - cell [ref=e882]:
+                - table [ref=e883]:
+                  - rowgroup [ref=e884]:
+                    - row [ref=e885]:
+                      - cell [ref=e886]
+                      - cell [ref=e887]:
+                        - link "upvote" [ref=e889] [cursor=pointer]:
+                          - /url: /vote?id=8940&how=up&goto=item%3Fid%3D8863#8940
+                      - cell [ref=e891]:
+                        - generic [ref=e893]:
+                          - link "jganetsk" [ref=e894] [cursor=pointer]:
+                            - /url: /user?id=jganetsk
+                          - generic "2007-04-04T22:35:14" [ref=e895]:
+                            - link "on April 4, 2007" [ref=e896] [cursor=pointer]:
+                              - /url: /item?id=8940
+                          - generic [ref=e897]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e898] [cursor=pointer]:
+                              - /url: "#8958"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e899] [cursor=pointer]:
+                              - /url: "#8908"
+                              - text: next
+                            - link "[–]" [ref=e900] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e901]:
+                          - generic [ref=e902]:
+                            - text: I've seen this before. It's called Coda.
+                            - paragraph [ref=e903]:
+                              - link "http://www.coda.cs.cmu.edu/" [ref=e904] [cursor=pointer]:
+                                - /url: http://www.coda.cs.cmu.edu/
+                            - paragraph [ref=e905]: Great work bringing this to the web, and integrating it with Windows!
+                          - generic:
+                            - paragraph
+            - row [ref=e906]:
+              - cell [ref=e907]:
+                - table [ref=e908]:
+                  - rowgroup [ref=e909]:
+                    - row [ref=e910]:
+                      - cell [ref=e911]
+                      - cell [ref=e912]:
+                        - link "upvote" [ref=e914] [cursor=pointer]:
+                          - /url: /vote?id=8908&how=up&goto=item%3Fid%3D8863#8908
+                      - cell [ref=e916]:
+                        - generic [ref=e918]:
+                          - link "JMiao" [ref=e919] [cursor=pointer]:
+                            - /url: /user?id=JMiao
+                          - generic "2007-04-04T20:55:28" [ref=e920]:
+                            - link "on April 4, 2007" [ref=e921] [cursor=pointer]:
+                              - /url: /item?id=8908
+                          - generic [ref=e922]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e923] [cursor=pointer]:
+                              - /url: "#8940"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e924] [cursor=pointer]:
+                              - /url: "#9005"
+                              - text: next
+                            - link "[–]" [ref=e925] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e926]:
+                          - generic [ref=e927]:
+                            - text: Was Dropbox your first idea, or did you start from another point of inspiration? How long did it take to get to a workable demo?
+                            - paragraph [ref=e928]: Great job, Drew!
+                          - generic:
+                            - paragraph
+            - row [ref=e929]:
+              - cell [ref=e930]:
+                - table [ref=e931]:
+                  - rowgroup [ref=e932]:
+                    - row [ref=e933]:
+                      - cell [ref=e934]
+                      - cell [ref=e936]:
+                        - link "upvote" [ref=e938] [cursor=pointer]:
+                          - /url: /vote?id=9247&how=up&goto=item%3Fid%3D8863#9247
+                      - cell [ref=e940]:
+                        - generic [ref=e942]:
+                          - link "dhouston" [ref=e943] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+                          - generic "2007-04-05T16:12:48" [ref=e944]:
+                            - link "on April 5, 2007" [ref=e945] [cursor=pointer]:
+                              - /url: /item?id=9247
+                          - generic [ref=e946]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e947] [cursor=pointer]:
+                              - /url: "#8908"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e948] [cursor=pointer]:
+                              - /url: "#9005"
+                              - text: next
+                            - link "[–]" [ref=e949] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e950]:
+                          - generic [ref=e951]:
+                            - text: nope. informally came up with and tossed around 6 or 7 ideas at the same time -- not so much coding as investigating/talking to potential customers and bouncing them off other friends and entrepreneurs. this was crucial -- ideas don't really fall out of the sky, they evolve.
+                            - paragraph [ref=e952]: there were several times where i'd get really excited about one idea -- like pacing in my living room at 5:30am excited -- and then 5 days later find out (via a different set of search terms or something) there were 3 other people doing the same thing, with a head start and more money.
+                            - paragraph [ref=e953]: ultimately they say scratch your own itch -- this was a problem (syncing a 3gb file across several computers efficiently) i routinely had working on a prior company i had started and i was frustrated that no one had solved it well, and it turned out to be more promising than my original company :)
+                          - generic:
+                            - paragraph
+            - row [ref=e954]:
+              - cell [ref=e955]:
+                - table [ref=e956]:
+                  - rowgroup [ref=e957]:
+                    - row [ref=e958]:
+                      - cell [ref=e959]
+                      - cell [ref=e961]:
+                        - link "upvote" [ref=e963] [cursor=pointer]:
+                          - /url: /vote?id=11003&how=up&goto=item%3Fid%3D8863#11003
+                      - cell "JMiao on April 9, 2007 | | | [–] Thanks for sharing great insight!" [ref=e965]:
+                        - generic [ref=e967]:
+                          - link "JMiao" [ref=e968] [cursor=pointer]:
+                            - /url: /user?id=JMiao
+                          - generic "2007-04-09T22:59:13" [ref=e969]:
+                            - link "on April 9, 2007" [ref=e970] [cursor=pointer]:
+                              - /url: /item?id=11003
+                          - generic [ref=e971]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e972] [cursor=pointer]:
+                              - /url: "#8908"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e973] [cursor=pointer]:
+                              - /url: "#9247"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e974] [cursor=pointer]:
+                              - /url: "#9005"
+                              - text: next
+                            - link "[–]" [ref=e975] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e976]:
+                          - generic [ref=e977]: Thanks for sharing great insight!
+                          - generic:
+                            - paragraph
+            - row [ref=e978]:
+              - cell [ref=e979]:
+                - table [ref=e980]:
+                  - rowgroup [ref=e981]:
+                    - row [ref=e982]:
+                      - cell [ref=e983]
+                      - cell [ref=e984]:
+                        - link "upvote" [ref=e986] [cursor=pointer]:
+                          - /url: /vote?id=9005&how=up&goto=item%3Fid%3D8863#9005
+                      - cell [ref=e988]:
+                        - generic [ref=e990]:
+                          - link "ph0rque" [ref=e991] [cursor=pointer]:
+                            - /url: /user?id=ph0rque
+                          - generic "2007-04-05T01:36:04" [ref=e992]:
+                            - link "on April 5, 2007" [ref=e993] [cursor=pointer]:
+                              - /url: /item?id=9005
+                          - generic [ref=e994]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e995] [cursor=pointer]:
+                              - /url: "#8908"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e996] [cursor=pointer]:
+                              - /url: "#9671"
+                              - text: next
+                            - link "[–]" [ref=e997] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e998]:
+                          - generic [ref=e999]:
+                            - text: You know, your app is something that I've been wishing someone would make for some time now. Congrats!
+                            - paragraph [ref=e1000]: "Here's a suggestion for a future revision: give the ability for office documents to open with online office apps when clicked on in the public folder."
+                          - generic:
+                            - paragraph
+            - row [ref=e1001]:
+              - cell [ref=e1002]:
+                - table [ref=e1003]:
+                  - rowgroup [ref=e1004]:
+                    - row [ref=e1005]:
+                      - cell [ref=e1006]
+                      - cell [ref=e1008]:
+                        - link "upvote" [ref=e1010] [cursor=pointer]:
+                          - /url: /vote?id=9034&how=up&goto=item%3Fid%3D8863#9034
+                      - cell "sumantra2 on April 5, 2007 | | [–] cool demo !!! But I must agree that this is coda stuff." [ref=e1012]:
+                        - generic [ref=e1014]:
+                          - link "sumantra2" [ref=e1015] [cursor=pointer]:
+                            - /url: /user?id=sumantra2
+                          - generic "2007-04-05T02:52:49" [ref=e1016]:
+                            - link "on April 5, 2007" [ref=e1017] [cursor=pointer]:
+                              - /url: /item?id=9034
+                          - generic [ref=e1018]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1019] [cursor=pointer]:
+                              - /url: "#9005"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1020] [cursor=pointer]:
+                              - /url: "#9671"
+                              - text: next
+                            - link "[–]" [ref=e1021] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1022]:
+                          - generic [ref=e1023]: cool demo !!! But I must agree that this is coda stuff.
+                          - generic:
+                            - paragraph
+            - row [ref=e1024]:
+              - cell [ref=e1025]:
+                - table [ref=e1026]:
+                  - rowgroup [ref=e1027]:
+                    - row [ref=e1028]:
+                      - cell [ref=e1029]
+                      - cell [ref=e1030]:
+                        - link "upvote" [ref=e1032] [cursor=pointer]:
+                          - /url: /vote?id=9671&how=up&goto=item%3Fid%3D8863#9671
+                      - cell [ref=e1034]:
+                        - generic [ref=e1036]:
+                          - link "bls" [ref=e1037] [cursor=pointer]:
+                            - /url: /user?id=bls
+                          - generic "2007-04-06T19:05:29" [ref=e1038]:
+                            - link "on April 6, 2007" [ref=e1039] [cursor=pointer]:
+                              - /url: /item?id=9671
+                          - generic [ref=e1040]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1041] [cursor=pointer]:
+                              - /url: "#9005"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1042] [cursor=pointer]:
+                              - /url: "#9067"
+                              - text: next
+                            - link "[–]" [ref=e1043] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1044]:
+                          - generic [ref=e1045]:
+                            - text: "This is an interesting application. But, your demo video does not do it justice: (a) It is too long; (b) your folders that you use in the video have too many files in them; you say about 10x more words than necessary; and (d) your voice, combined with the bad microphone input, make the explanation sounds pad."
+                            - paragraph [ref=e1046]: "Your main competition is not USB drives: it is HotMail, GMail, and Yahoo! Mail. Once people are taught the \"email it to yourself\" trick, they love to use it--I think because it is not so intuitive for people, yet it is so simple, that they are proud that they are doing something so clever."
+                          - generic:
+                            - paragraph
+            - row [ref=e1047]:
+              - cell [ref=e1048]:
+                - table [ref=e1049]:
+                  - rowgroup [ref=e1050]:
+                    - row [ref=e1051]:
+                      - cell [ref=e1052]
+                      - cell [ref=e1053]:
+                        - link "upvote" [ref=e1055] [cursor=pointer]:
+                          - /url: /vote?id=9067&how=up&goto=item%3Fid%3D8863#9067
+                      - cell [ref=e1057]:
+                        - generic [ref=e1059]:
+                          - link "zkinion" [ref=e1060] [cursor=pointer]:
+                            - /url: /user?id=zkinion
+                          - generic "2007-04-05T05:11:36" [ref=e1061]:
+                            - link "on April 5, 2007" [ref=e1062] [cursor=pointer]:
+                              - /url: /item?id=9067
+                          - generic [ref=e1063]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1064] [cursor=pointer]:
+                              - /url: "#9671"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1065] [cursor=pointer]:
+                              - /url: "#9055"
+                              - text: next
+                            - link "[–]" [ref=e1066] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1067]:
+                          - generic [ref=e1068]:
+                            - text: It looks great man. I know you'll be accepted. The writing is on the wall. Posting your video here just seals the deal, and puts yourself out there. I didn't apply to YC, but if I did, I'd be putting my stuff up here as well. I'm surprized nobody else has posted like you did. That takes some balls and self-belief.
+                            - paragraph [ref=e1069]: I didn't agree with some of the things you've said before, like IP rules, etc. but you've earned my respect. Best of luck to you. :)
+                            - paragraph [ref=e1070]: "-Zak Kinion"
+                          - generic:
+                            - paragraph
+            - row [ref=e1071]:
+              - cell [ref=e1072]:
+                - table [ref=e1073]:
+                  - rowgroup [ref=e1074]:
+                    - row [ref=e1075]:
+                      - cell [ref=e1076]
+                      - cell [ref=e1078]:
+                        - link "upvote" [ref=e1080] [cursor=pointer]:
+                          - /url: /vote?id=9097&how=up&goto=item%3Fid%3D8863#9097
+                      - cell "vlad on April 5, 2007 | | [–] I don't know if he applied; he has tried before and was rejected. Way to represent the lone rangers!" [ref=e1082]:
+                        - generic [ref=e1084]:
+                          - link "vlad" [ref=e1085] [cursor=pointer]:
+                            - /url: /user?id=vlad
+                          - generic "2007-04-05T06:41:28" [ref=e1086]:
+                            - link "on April 5, 2007" [ref=e1087] [cursor=pointer]:
+                              - /url: /item?id=9097
+                          - generic [ref=e1088]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1089] [cursor=pointer]:
+                              - /url: "#9067"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1090] [cursor=pointer]:
+                              - /url: "#9055"
+                              - text: next
+                            - link "[–]" [ref=e1091] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1092]:
+                          - generic [ref=e1093]: I don't know if he applied; he has tried before and was rejected. Way to represent the lone rangers!
+                          - generic:
+                            - paragraph
+            - row [ref=e1094]:
+              - cell [ref=e1095]:
+                - table [ref=e1096]:
+                  - rowgroup [ref=e1097]:
+                    - row [ref=e1098]:
+                      - cell [ref=e1099]
+                      - cell [ref=e1101]:
+                        - link "upvote" [ref=e1103] [cursor=pointer]:
+                          - /url: /vote?id=9205&how=up&goto=item%3Fid%3D8863#9205
+                      - cell [ref=e1105]:
+                        - generic [ref=e1107]:
+                          - link "zkinion" [ref=e1108] [cursor=pointer]:
+                            - /url: /user?id=zkinion
+                          - generic "2007-04-05T14:54:19" [ref=e1109]:
+                            - link "on April 5, 2007" [ref=e1110] [cursor=pointer]:
+                              - /url: /item?id=9205
+                          - generic [ref=e1111]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1112] [cursor=pointer]:
+                              - /url: "#9067"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1113] [cursor=pointer]:
+                              - /url: "#9097"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1114] [cursor=pointer]:
+                              - /url: "#9055"
+                              - text: next
+                            - link "[–]" [ref=e1115] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1116]:
+                          - generic [ref=e1117]:
+                            - text: I'm guessing he did, though I may be wrong. The thread title was "...YC app..." something like that.
+                            - paragraph [ref=e1118]: I don't see how after that video and that post how he wouldn't be accepted unless the YC people have some pre-existing opinions about the future of online storage.
+                          - generic:
+                            - paragraph
+            - row [ref=e1119]:
+              - cell [ref=e1120]:
+                - table [ref=e1121]:
+                  - rowgroup [ref=e1122]:
+                    - row [ref=e1123]:
+                      - cell [ref=e1124]
+                      - cell [ref=e1126]:
+                        - link "upvote" [ref=e1128] [cursor=pointer]:
+                          - /url: /vote?id=9324&how=up&goto=item%3Fid%3D8863#9324
+                      - cell "vlad on April 5, 2007 | | | [–] I totally missed that. I just know he was interviewed for this past winter session, and it came up that he was a single founder. I sure hope he gets in, because it shows that you don't always need a team if you can invision, design, draw, code, and test your idea yourself. Too many cooks can spoil the broth, sometimes. Plus, I believe when leading a product that you need to have one leader, not a committee. And, the other thing I believe is that a leader must be willing to do, by himself, anything he asks of others." [ref=e1130]:
+                        - generic [ref=e1132]:
+                          - link "vlad" [ref=e1133] [cursor=pointer]:
+                            - /url: /user?id=vlad
+                          - generic "2007-04-05T18:42:08" [ref=e1134]:
+                            - link "on April 5, 2007" [ref=e1135] [cursor=pointer]:
+                              - /url: /item?id=9324
+                          - generic [ref=e1136]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1137] [cursor=pointer]:
+                              - /url: "#9067"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1138] [cursor=pointer]:
+                              - /url: "#9205"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1139] [cursor=pointer]:
+                              - /url: "#9055"
+                              - text: next
+                            - link "[–]" [ref=e1140] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1141]:
+                          - generic [ref=e1142]: I totally missed that. I just know he was interviewed for this past winter session, and it came up that he was a single founder. I sure hope he gets in, because it shows that you don't always need a team if you can invision, design, draw, code, and test your idea yourself. Too many cooks can spoil the broth, sometimes. Plus, I believe when leading a product that you need to have one leader, not a committee. And, the other thing I believe is that a leader must be willing to do, by himself, anything he asks of others.
+                          - generic:
+                            - paragraph
+            - row [ref=e1143]:
+              - cell [ref=e1144]:
+                - table [ref=e1145]:
+                  - rowgroup [ref=e1146]:
+                    - row [ref=e1147]:
+                      - cell [ref=e1148]
+                      - cell [ref=e1150]:
+                        - link "upvote" [ref=e1152] [cursor=pointer]:
+                          - /url: /vote?id=9353&how=up&goto=item%3Fid%3D8863#9353
+                      - cell [ref=e1154]:
+                        - generic [ref=e1156]:
+                          - link "dhouston" [ref=e1157] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+                          - generic "2007-04-05T19:42:55" [ref=e1158]:
+                            - link "on April 5, 2007" [ref=e1159] [cursor=pointer]:
+                              - /url: /item?id=9353
+                          - generic [ref=e1160]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1161] [cursor=pointer]:
+                              - /url: "#9067"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1162] [cursor=pointer]:
+                              - /url: "#9324"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1163] [cursor=pointer]:
+                              - /url: "#9055"
+                              - text: next
+                            - link "[–]" [ref=e1164] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1165]:
+                          - generic [ref=e1166]:
+                            - text: couple of clarifications :)
+                            - paragraph [ref=e1167]: 1) i have other people working with me on this. i did prototype it alone, but i don't intend to be a single founder. i won't belabor it here, but it's really a good idea to get other people on board and the reasons yc and everyone have for not encouraging single founders are valid. your odds are much worse, and playing superman gets old after a while when you're trying to do everything -- and it's more fun to have more people involved and excited about the idea anyway.
+                            - paragraph [ref=e1168]: "2) re: applying: i am applying for this round, but actually didn't apply for funding for the last wfp. however, i did apply 2 years ago (with a cofounder) with another idea and wasn't selected."
+                          - generic:
+                            - paragraph
+            - row [ref=e1169]:
+              - cell [ref=e1170]:
+                - table [ref=e1171]:
+                  - rowgroup [ref=e1172]:
+                    - row [ref=e1173]:
+                      - cell [ref=e1174]
+                      - cell [ref=e1175]:
+                        - link "upvote" [ref=e1177] [cursor=pointer]:
+                          - /url: /vote?id=9055&how=up&goto=item%3Fid%3D8863#9055
+                      - cell "chandrab on April 5, 2007 | | [–] Nice Application...the question I have is on the marketing side- how are you going to attract users? and how are you going to differentiate yourself from the hordes of other online storage vendors, esp. to the newbie users who can't tell them apart easy? (so you have to have a simple, compelling story for them)" [ref=e1179]:
+                        - generic [ref=e1181]:
+                          - link "chandrab" [ref=e1182] [cursor=pointer]:
+                            - /url: /user?id=chandrab
+                          - generic "2007-04-05T03:55:39" [ref=e1183]:
+                            - link "on April 5, 2007" [ref=e1184] [cursor=pointer]:
+                              - /url: /item?id=9055
+                          - generic [ref=e1185]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1186] [cursor=pointer]:
+                              - /url: "#9067"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1187] [cursor=pointer]:
+                              - /url: "#8865"
+                              - text: next
+                            - link "[–]" [ref=e1188] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1189]:
+                          - generic [ref=e1190]: Nice Application...the question I have is on the marketing side- how are you going to attract users? and how are you going to differentiate yourself from the hordes of other online storage vendors, esp. to the newbie users who can't tell them apart easy? (so you have to have a simple, compelling story for them)
+                          - generic:
+                            - paragraph
+            - row [ref=e1191]:
+              - cell [ref=e1192]:
+                - table [ref=e1193]:
+                  - rowgroup [ref=e1194]:
+                    - row [ref=e1195]:
+                      - cell [ref=e1196]
+                      - cell [ref=e1198]:
+                        - link "upvote" [ref=e1200] [cursor=pointer]:
+                          - /url: /vote?id=9481&how=up&goto=item%3Fid%3D8863#9481
+                      - cell "andreyf on April 6, 2007 | | [–] I'd also love to see how you answered the \"Whom do you fear the most\" and \"What makes this hard to replicate\" questions on the app..." [ref=e1202]:
+                        - generic [ref=e1204]:
+                          - link "andreyf" [ref=e1205] [cursor=pointer]:
+                            - /url: /user?id=andreyf
+                          - generic "2007-04-06T01:48:34" [ref=e1206]:
+                            - link "on April 6, 2007" [ref=e1207] [cursor=pointer]:
+                              - /url: /item?id=9481
+                          - generic [ref=e1208]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1209] [cursor=pointer]:
+                              - /url: "#9055"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1210] [cursor=pointer]:
+                              - /url: "#8865"
+                              - text: next
+                            - link "[–]" [ref=e1211] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1212]:
+                          - generic [ref=e1213]: I'd also love to see how you answered the "Whom do you fear the most" and "What makes this hard to replicate" questions on the app...
+                          - generic:
+                            - paragraph
+            - row [ref=e1214]:
+              - cell [ref=e1215]:
+                - table [ref=e1216]:
+                  - rowgroup [ref=e1217]:
+                    - row [ref=e1218]:
+                      - cell [ref=e1219]
+                      - cell [ref=e1220]:
+                        - link "upvote" [ref=e1222] [cursor=pointer]:
+                          - /url: /vote?id=8865&how=up&goto=item%3Fid%3D8863#8865
+                      - cell "dhouston on April 4, 2007 | | [–] oh, and a mac port is coming :)" [ref=e1224]:
+                        - generic [ref=e1226]:
+                          - link "dhouston" [ref=e1227] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+                          - generic "2007-04-04T19:22:55" [ref=e1228]:
+                            - link "on April 4, 2007" [ref=e1229] [cursor=pointer]:
+                              - /url: /item?id=8865
+                          - generic [ref=e1230]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1231] [cursor=pointer]:
+                              - /url: "#9055"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1232] [cursor=pointer]:
+                              - /url: "#8881"
+                              - text: next
+                            - link "[–]" [ref=e1233] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1234]:
+                          - generic [ref=e1235]: oh, and a mac port is coming :)
+                          - generic:
+                            - paragraph
+            - row [ref=e1236]:
+              - cell [ref=e1237]:
+                - table [ref=e1238]:
+                  - rowgroup [ref=e1239]:
+                    - row [ref=e1240]:
+                      - cell [ref=e1241]
+                      - cell [ref=e1243]:
+                        - link "upvote" [ref=e1245] [cursor=pointer]:
+                          - /url: /vote?id=9007&how=up&goto=item%3Fid%3D8863#9007
+                      - cell "vlad on April 5, 2007 | | [–] Drew, this is awesome! All of the features you mentioned are exactly what people need." [ref=e1247]:
+                        - generic [ref=e1249]:
+                          - link "vlad" [ref=e1250] [cursor=pointer]:
+                            - /url: /user?id=vlad
+                          - generic "2007-04-05T01:48:11" [ref=e1251]:
+                            - link "on April 5, 2007" [ref=e1252] [cursor=pointer]:
+                              - /url: /item?id=9007
+                          - generic [ref=e1253]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1254] [cursor=pointer]:
+                              - /url: "#8865"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1255] [cursor=pointer]:
+                              - /url: "#8881"
+                              - text: next
+                            - link "[–]" [ref=e1256] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1257]:
+                          - generic [ref=e1258]: Drew, this is awesome! All of the features you mentioned are exactly what people need.
+                          - generic:
+                            - paragraph
+            - row [ref=e1259]:
+              - cell [ref=e1260]:
+                - table [ref=e1261]:
+                  - rowgroup [ref=e1262]:
+                    - row [ref=e1263]:
+                      - cell [ref=e1264]
+                      - cell [ref=e1265]:
+                        - link "upvote" [ref=e1267] [cursor=pointer]:
+                          - /url: /vote?id=8881&how=up&goto=item%3Fid%3D8863#8881
+                      - cell "iamwil on April 4, 2007 | | [–] Kudos from myself as well. In fact, just today I was having problems with ftp and samba, and was wishing for a more graphical rsync. Perhaps it is true that a good way to do a web app is to implement a unix command. :) Good job. can't wait until it's out for the rest of us." [ref=e1269]:
+                        - generic [ref=e1271]:
+                          - link "iamwil" [ref=e1272] [cursor=pointer]:
+                            - /url: /user?id=iamwil
+                          - generic "2007-04-04T20:04:24" [ref=e1273]:
+                            - link "on April 4, 2007" [ref=e1274] [cursor=pointer]:
+                              - /url: /item?id=8881
+                          - generic [ref=e1275]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1276] [cursor=pointer]:
+                              - /url: "#8865"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1277] [cursor=pointer]:
+                              - /url: "#8872"
+                              - text: next
+                            - link "[–]" [ref=e1278] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1279]:
+                          - generic [ref=e1280]: Kudos from myself as well. In fact, just today I was having problems with ftp and samba, and was wishing for a more graphical rsync. Perhaps it is true that a good way to do a web app is to implement a unix command. :) Good job. can't wait until it's out for the rest of us.
+                          - generic:
+                            - paragraph
+            - row [ref=e1281]:
+              - cell [ref=e1282]:
+                - table [ref=e1283]:
+                  - rowgroup [ref=e1284]:
+                    - row [ref=e1285]:
+                      - cell [ref=e1286]
+                      - cell [ref=e1287]:
+                        - link "upvote" [ref=e1289] [cursor=pointer]:
+                          - /url: /vote?id=8872&how=up&goto=item%3Fid%3D8863#8872
+                      - 'cell "tyohn on April 4, 2007 | | [–] I like the app; but instead of telling people to throw away their USB drive maybe you could incorporate a sync feature that would allow users to work on their files offline. Sometimes you just dont have internet access. Just a thought." [ref=e1291]':
+                        - generic [ref=e1293]:
+                          - link "tyohn" [ref=e1294] [cursor=pointer]:
+                            - /url: /user?id=tyohn
+                          - generic "2007-04-04T19:42:56" [ref=e1295]:
+                            - link "on April 4, 2007" [ref=e1296] [cursor=pointer]:
+                              - /url: /item?id=8872
+                          - generic [ref=e1297]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1298] [cursor=pointer]:
+                              - /url: "#8881"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1299] [cursor=pointer]:
+                              - /url: "#8955"
+                              - text: next
+                            - link "[–]" [ref=e1300] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1301]:
+                          - generic [ref=e1302]: "I like the app; but instead of telling people to throw away their USB drive maybe you could incorporate a sync feature that would allow users to work on their files offline. Sometimes you just don\x92t have internet access. Just a thought."
+                          - generic:
+                            - paragraph
+            - row [ref=e1303]:
+              - cell [ref=e1304]:
+                - table [ref=e1305]:
+                  - rowgroup [ref=e1306]:
+                    - row [ref=e1307]:
+                      - cell [ref=e1308]
+                      - cell [ref=e1310]:
+                        - link "upvote" [ref=e1312] [cursor=pointer]:
+                          - /url: /vote?id=8874&how=up&goto=item%3Fid%3D8863#8874
+                      - cell "dhouston on April 4, 2007 | | [–] yup -- i didn't get to mention it, but a big piece of dropbox is that it's a local/\"normal\" folder that's synced in the background -- you can work on your files offline (that, among other things, drove me nuts about typical online drives) and get local IO speeds (good for photoshop, film, etc.)" [ref=e1314]:
+                        - generic [ref=e1316]:
+                          - link "dhouston" [ref=e1317] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+                          - generic "2007-04-04T19:45:45" [ref=e1318]:
+                            - link "on April 4, 2007" [ref=e1319] [cursor=pointer]:
+                              - /url: /item?id=8874
+                          - generic [ref=e1320]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1321] [cursor=pointer]:
+                              - /url: "#8872"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1322] [cursor=pointer]:
+                              - /url: "#8955"
+                              - text: next
+                            - link "[–]" [ref=e1323] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1324]:
+                          - generic [ref=e1325]: yup -- i didn't get to mention it, but a big piece of dropbox is that it's a local/"normal" folder that's synced in the background -- you can work on your files offline (that, among other things, drove me nuts about typical online drives) and get local IO speeds (good for photoshop, film, etc.)
+                          - generic:
+                            - paragraph
+            - row [ref=e1326]:
+              - cell [ref=e1327]:
+                - table [ref=e1328]:
+                  - rowgroup [ref=e1329]:
+                    - row [ref=e1330]:
+                      - cell [ref=e1331]
+                      - cell [ref=e1332]:
+                        - link "upvote" [ref=e1334] [cursor=pointer]:
+                          - /url: /vote?id=8955&how=up&goto=item%3Fid%3D8863#8955
+                      - cell "danielha on April 4, 2007 | | [–] Very cool, Drew. I've been meaning to bug you about a beta invite. Good job on the screencast too; it gave me a much better idea of what Dropbox was aiming for than what I had originally thought." [ref=e1336]:
+                        - generic [ref=e1338]:
+                          - link "danielha" [ref=e1339] [cursor=pointer]:
+                            - /url: /user?id=danielha
+                          - generic "2007-04-04T22:55:48" [ref=e1340]:
+                            - link "on April 4, 2007" [ref=e1341] [cursor=pointer]:
+                              - /url: /item?id=8955
+                          - generic [ref=e1342]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1343] [cursor=pointer]:
+                              - /url: "#8872"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1344] [cursor=pointer]:
+                              - /url: "#10403"
+                              - text: next
+                            - link "[–]" [ref=e1345] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1346]:
+                          - generic [ref=e1347]: Very cool, Drew. I've been meaning to bug you about a beta invite. Good job on the screencast too; it gave me a much better idea of what Dropbox was aiming for than what I had originally thought.
+                          - generic:
+                            - paragraph
+            - row [ref=e1348]:
+              - cell [ref=e1349]:
+                - table [ref=e1350]:
+                  - rowgroup [ref=e1351]:
+                    - row [ref=e1352]:
+                      - cell [ref=e1353]
+                      - cell [ref=e1354]:
+                        - link "upvote" [ref=e1356] [cursor=pointer]:
+                          - /url: /vote?id=10403&how=up&goto=item%3Fid%3D8863#10403
+                      - cell "danw on April 8, 2007 | | [–] Looks wonderful. You might want to check on the trademark 'dropbox'. I know dropsend used to be called dropbox but had to change due to trademark difficulties. Otherwise excellent work." [ref=e1358]:
+                        - generic [ref=e1360]:
+                          - link "danw" [ref=e1361] [cursor=pointer]:
+                            - /url: /user?id=danw
+                          - generic "2007-04-08T10:32:05" [ref=e1362]:
+                            - link "on April 8, 2007" [ref=e1363] [cursor=pointer]:
+                              - /url: /item?id=10403
+                          - generic [ref=e1364]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1365] [cursor=pointer]:
+                              - /url: "#8955"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1366] [cursor=pointer]:
+                              - /url: "#8903"
+                              - text: next
+                            - link "[–]" [ref=e1367] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1368]:
+                          - generic [ref=e1369]: Looks wonderful. You might want to check on the trademark 'dropbox'. I know dropsend used to be called dropbox but had to change due to trademark difficulties. Otherwise excellent work.
+                          - generic:
+                            - paragraph
+            - row [ref=e1370]:
+              - cell [ref=e1371]:
+                - table [ref=e1372]:
+                  - rowgroup [ref=e1373]:
+                    - row [ref=e1374]:
+                      - cell [ref=e1375]
+                      - cell [ref=e1376]:
+                        - link "upvote" [ref=e1378] [cursor=pointer]:
+                          - /url: /vote?id=8903&how=up&goto=item%3Fid%3D8863#8903
+                      - cell "eugenejen on April 4, 2007 | | [–] Nice job! I was thinking something like this for a while and wonder why no one did it. It looks like dropbox just scratches the right itches for me." [ref=e1380]:
+                        - generic [ref=e1382]:
+                          - link "eugenejen" [ref=e1383] [cursor=pointer]:
+                            - /url: /user?id=eugenejen
+                          - generic "2007-04-04T20:46:33" [ref=e1384]:
+                            - link "on April 4, 2007" [ref=e1385] [cursor=pointer]:
+                              - /url: /item?id=8903
+                          - generic [ref=e1386]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1387] [cursor=pointer]:
+                              - /url: "#10403"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1388] [cursor=pointer]:
+                              - /url: "#8928"
+                              - text: next
+                            - link "[–]" [ref=e1389] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1390]:
+                          - generic [ref=e1391]: Nice job! I was thinking something like this for a while and wonder why no one did it. It looks like dropbox just scratches the right itches for me.
+                          - generic:
+                            - paragraph
+            - row [ref=e1392]:
+              - cell [ref=e1393]:
+                - table [ref=e1394]:
+                  - rowgroup [ref=e1395]:
+                    - row [ref=e1396]:
+                      - cell [ref=e1397]
+                      - cell [ref=e1398]:
+                        - link "upvote" [ref=e1400] [cursor=pointer]:
+                          - /url: /vote?id=8928&how=up&goto=item%3Fid%3D8863#8928
+                      - 'cell "aaroniba on April 4, 2007 | | [–] Sweet! I especially like the right-click, \"copy link location\" feature: really useful and should help user adoption." [ref=e1402]':
+                        - generic [ref=e1404]:
+                          - link "aaroniba" [ref=e1405] [cursor=pointer]:
+                            - /url: /user?id=aaroniba
+                          - generic "2007-04-04T22:15:49" [ref=e1406]:
+                            - link "on April 4, 2007" [ref=e1407] [cursor=pointer]:
+                              - /url: /item?id=8928
+                          - generic [ref=e1408]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1409] [cursor=pointer]:
+                              - /url: "#8903"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1410] [cursor=pointer]:
+                              - /url: "#9125"
+                              - text: next
+                            - link "[–]" [ref=e1411] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1412]:
+                          - generic [ref=e1413]: "Sweet! I especially like the right-click, \"copy link location\" feature: really useful and should help user adoption."
+                          - generic:
+                            - paragraph
+            - row [ref=e1414]:
+              - cell [ref=e1415]:
+                - table [ref=e1416]:
+                  - rowgroup [ref=e1417]:
+                    - row [ref=e1418]:
+                      - cell [ref=e1419]
+                      - cell [ref=e1420]:
+                        - link "upvote" [ref=e1422] [cursor=pointer]:
+                          - /url: /vote?id=9125&how=up&goto=item%3Fid%3D8863#9125
+                      - cell "noisemaker on April 5, 2007 | | [–] Great job guys, hope to see you get picked up in the next session. Keep me posted for the mac version." [ref=e1424]:
+                        - generic [ref=e1426]:
+                          - link "noisemaker" [ref=e1427] [cursor=pointer]:
+                            - /url: /user?id=noisemaker
+                          - generic "2007-04-05T08:17:31" [ref=e1428]:
+                            - link "on April 5, 2007" [ref=e1429] [cursor=pointer]:
+                              - /url: /item?id=9125
+                          - generic [ref=e1430]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1431] [cursor=pointer]:
+                              - /url: "#8928"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1432] [cursor=pointer]:
+                              - /url: "#8998"
+                              - text: next
+                            - link "[–]" [ref=e1433] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1434]:
+                          - generic [ref=e1435]: Great job guys, hope to see you get picked up in the next session. Keep me posted for the mac version.
+                          - generic:
+                            - paragraph
+            - row [ref=e1436]:
+              - cell [ref=e1437]:
+                - table [ref=e1438]:
+                  - rowgroup [ref=e1439]:
+                    - row [ref=e1440]:
+                      - cell [ref=e1441]
+                      - cell [ref=e1442]:
+                        - link "upvote" [ref=e1444] [cursor=pointer]:
+                          - /url: /vote?id=8998&how=up&goto=item%3Fid%3D8863#8998
+                      - cell "abstractbill on April 5, 2007 | | [–] This definitely qualifies as Something People Want, and it looks nicely executed. Very cool!" [ref=e1446]:
+                        - generic [ref=e1448]:
+                          - link "abstractbill" [ref=e1449] [cursor=pointer]:
+                            - /url: /user?id=abstractbill
+                          - generic "2007-04-05T01:09:58" [ref=e1450]:
+                            - link "on April 5, 2007" [ref=e1451] [cursor=pointer]:
+                              - /url: /item?id=8998
+                          - generic [ref=e1452]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1453] [cursor=pointer]:
+                              - /url: "#9125"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1454] [cursor=pointer]:
+                              - /url: "#8901"
+                              - text: next
+                            - link "[–]" [ref=e1455] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1456]:
+                          - generic [ref=e1457]: This definitely qualifies as Something People Want, and it looks nicely executed. Very cool!
+                          - generic:
+                            - paragraph
+            - row [ref=e1458]:
+              - cell [ref=e1459]:
+                - table [ref=e1460]:
+                  - rowgroup [ref=e1461]:
+                    - row [ref=e1462]:
+                      - cell [ref=e1463]
+                      - cell [ref=e1464]:
+                        - link "upvote" [ref=e1466] [cursor=pointer]:
+                          - /url: /vote?id=8901&how=up&goto=item%3Fid%3D8863#8901
+                      - cell "budu3 on April 4, 2007 | | [–] Wow dude! This looks like a good competitor for Google\"s \"GDrive\". I hope you get accepted." [ref=e1468]:
+                        - generic [ref=e1470]:
+                          - link "budu3" [ref=e1471] [cursor=pointer]:
+                            - /url: /user?id=budu3
+                          - generic "2007-04-04T20:40:19" [ref=e1472]:
+                            - link "on April 4, 2007" [ref=e1473] [cursor=pointer]:
+                              - /url: /item?id=8901
+                          - generic [ref=e1474]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1475] [cursor=pointer]:
+                              - /url: "#8998"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1476] [cursor=pointer]:
+                              - /url: "#8902"
+                              - text: next
+                            - link "[–]" [ref=e1477] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1478]:
+                          - generic [ref=e1479]: Wow dude! This looks like a good competitor for Google"s "GDrive". I hope you get accepted.
+                          - generic:
+                            - paragraph
+            - row [ref=e1480]:
+              - cell [ref=e1481]:
+                - table [ref=e1482]:
+                  - rowgroup [ref=e1483]:
+                    - row [ref=e1484]:
+                      - cell [ref=e1485]
+                      - cell [ref=e1487]:
+                        - link "upvote" [ref=e1489] [cursor=pointer]:
+                          - /url: /vote?id=9029&how=up&goto=item%3Fid%3D8863#9029
+                      - cell [ref=e1491]:
+                        - generic [ref=e1493]:
+                          - link "jganetsk" [ref=e1494] [cursor=pointer]:
+                            - /url: /user?id=jganetsk
+                          - generic "2007-04-05T02:38:48" [ref=e1495]:
+                            - link "on April 5, 2007" [ref=e1496] [cursor=pointer]:
+                              - /url: /item?id=9029
+                          - generic [ref=e1497]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1498] [cursor=pointer]:
+                              - /url: "#8901"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1499] [cursor=pointer]:
+                              - /url: "#8902"
+                              - text: next
+                            - link "[–]" [ref=e1500] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1501]:
+                          - generic [ref=e1502]:
+                            - text: Well there doesn't seem to be a GDrive at the moment... but there are many other similar online storage solutions.
+                            - paragraph [ref=e1503]:
+                              - text: Techcrunch had an article with 13 of them...
+                              - link "http://www.techcrunch.com/2006/01/31/the-online-storage-gang/" [ref=e1504] [cursor=pointer]:
+                                - /url: http://www.techcrunch.com/2006/01/31/the-online-storage-gang/
+                            - paragraph [ref=e1505]: "It's a pretty crowded space. And XDrive gets you 5 GB for free, 50 GB for $9.95 a month. I can't expect Dropbox to charge those prices, given S3 as a backend. The margin just isn't really there, especially given the number of uses that will want free storage. And I think competitors can duplicate Dropbox's nice front end. In fact, here's an open source front end to SVN which is similar to Dropbox's:"
+                            - paragraph [ref=e1506]:
+                              - link "http://tortoisesvn.tigris.org/" [ref=e1507] [cursor=pointer]:
+                                - /url: http://tortoisesvn.tigris.org/
+                            - paragraph [ref=e1508]: Sorry for all the negativity, I guess I'm trying to play devil's advocate here. It's a wonderful product you got going there, but I think you will have to work really hard.
+                            - paragraph
+                          - generic:
+                            - paragraph
+            - row [ref=e1509]:
+              - cell [ref=e1510]:
+                - table [ref=e1511]:
+                  - rowgroup [ref=e1512]:
+                    - row [ref=e1513]:
+                      - cell [ref=e1514]
+                      - cell [ref=e1516]:
+                        - link "upvote" [ref=e1518] [cursor=pointer]:
+                          - /url: /vote?id=9245&how=up&goto=item%3Fid%3D8863#9245
+                      - cell "budu3 on April 5, 2007 | | | [–] Well, the fact that GDrive is not materialising makes this idea a great aquisition target. Then again Google might squash it like it did Kiko if/when it rolls out GDrive." [ref=e1520]:
+                        - generic [ref=e1522]:
+                          - link "budu3" [ref=e1523] [cursor=pointer]:
+                            - /url: /user?id=budu3
+                          - generic "2007-04-05T16:10:34" [ref=e1524]:
+                            - link "on April 5, 2007" [ref=e1525] [cursor=pointer]:
+                              - /url: /item?id=9245
+                          - generic [ref=e1526]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1527] [cursor=pointer]:
+                              - /url: "#8901"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1528] [cursor=pointer]:
+                              - /url: "#9029"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1529] [cursor=pointer]:
+                              - /url: "#9031"
+                              - text: next
+                            - link "[–]" [ref=e1530] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1531]:
+                          - generic [ref=e1532]: Well, the fact that GDrive is not materialising makes this idea a great aquisition target. Then again Google might squash it like it did Kiko if/when it rolls out GDrive.
+                          - generic:
+                            - paragraph
+            - row [ref=e1533]:
+              - cell [ref=e1534]:
+                - table [ref=e1535]:
+                  - rowgroup [ref=e1536]:
+                    - row [ref=e1537]:
+                      - cell [ref=e1538]
+                      - cell [ref=e1540]:
+                        - link "upvote" [ref=e1542] [cursor=pointer]:
+                          - /url: /vote?id=9031&how=up&goto=item%3Fid%3D8863#9031
+                      - cell "jganetsk on April 5, 2007 | | | | [–] I'm going to respond to my own post, and add that... for the initial phase where you don't expect to make money... you have chosen a great setup. S3 is a robust , reliable, and easy way to handle the intial ramp up should hoards of users sign up, a concern I raised in another post. You probably have plans to get onto your own backend in the long-run." [ref=e1544]:
+                        - generic [ref=e1546]:
+                          - link "jganetsk" [ref=e1547] [cursor=pointer]:
+                            - /url: /user?id=jganetsk
+                          - generic "2007-04-05T02:43:58" [ref=e1548]:
+                            - link "on April 5, 2007" [ref=e1549] [cursor=pointer]:
+                              - /url: /item?id=9031
+                          - generic [ref=e1550]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1551] [cursor=pointer]:
+                              - /url: "#8901"
+                              - text: root
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1552] [cursor=pointer]:
+                              - /url: "#9029"
+                              - text: parent
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1553] [cursor=pointer]:
+                              - /url: "#9245"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1554] [cursor=pointer]:
+                              - /url: "#8902"
+                              - text: next
+                            - link "[–]" [ref=e1555] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1556]:
+                          - generic [ref=e1557]: I'm going to respond to my own post, and add that... for the initial phase where you don't expect to make money... you have chosen a great setup. S3 is a robust , reliable, and easy way to handle the intial ramp up should hoards of users sign up, a concern I raised in another post. You probably have plans to get onto your own backend in the long-run.
+                          - generic:
+                            - paragraph
+            - row [ref=e1558]:
+              - cell [ref=e1559]:
+                - table [ref=e1560]:
+                  - rowgroup [ref=e1561]:
+                    - row [ref=e1562]:
+                      - cell [ref=e1563]
+                      - cell [ref=e1564]:
+                        - link "upvote" [ref=e1566] [cursor=pointer]:
+                          - /url: /vote?id=8902&how=up&goto=item%3Fid%3D8863#8902
+                      - cell [ref=e1568]:
+                        - generic [ref=e1570]:
+                          - link "amichail" [ref=e1571] [cursor=pointer]:
+                            - /url: /user?id=amichail
+                          - generic "2007-04-04T20:42:06" [ref=e1572]:
+                            - link "on April 4, 2007" [ref=e1573] [cursor=pointer]:
+                              - /url: /item?id=8902
+                          - generic [ref=e1574]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1575] [cursor=pointer]:
+                              - /url: "#8901"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1576] [cursor=pointer]:
+                              - /url: "#8907"
+                              - text: next
+                            - link "[–]" [ref=e1577] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1578]:
+                          - generic [ref=e1579]:
+                            - text: "Somewhat related:"
+                            - paragraph [ref=e1580]:
+                              - link "http://www.tubesnow.com/" [ref=e1581] [cursor=pointer]:
+                                - /url: http://www.tubesnow.com/
+                          - generic:
+                            - paragraph
+            - row [ref=e1582]:
+              - cell [ref=e1583]:
+                - table [ref=e1584]:
+                  - rowgroup [ref=e1585]:
+                    - row [ref=e1586]:
+                      - cell [ref=e1587]
+                      - cell [ref=e1588]:
+                        - link "upvote" [ref=e1590] [cursor=pointer]:
+                          - /url: /vote?id=8907&how=up&goto=item%3Fid%3D8863#8907
+                      - cell "zach on April 4, 2007 | | [–] Great demo, great product, great business, well done." [ref=e1592]:
+                        - generic [ref=e1594]:
+                          - link "zach" [ref=e1595] [cursor=pointer]:
+                            - /url: /user?id=zach
+                          - generic "2007-04-04T20:52:59" [ref=e1596]:
+                            - link "on April 4, 2007" [ref=e1597] [cursor=pointer]:
+                              - /url: /item?id=8907
+                          - generic [ref=e1598]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1599] [cursor=pointer]:
+                              - /url: "#8902"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1600] [cursor=pointer]:
+                              - /url: "#8894"
+                              - text: next
+                            - link "[–]" [ref=e1601] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1602]:
+                          - generic [ref=e1603]: Great demo, great product, great business, well done.
+                          - generic:
+                            - paragraph
+            - row [ref=e1604]:
+              - cell [ref=e1605]:
+                - table [ref=e1606]:
+                  - rowgroup [ref=e1607]:
+                    - row [ref=e1608]:
+                      - cell [ref=e1609]
+                      - cell [ref=e1610]:
+                        - link "upvote" [ref=e1612] [cursor=pointer]:
+                          - /url: /vote?id=8894&how=up&goto=item%3Fid%3D8863#8894
+                      - cell "richcollins on April 4, 2007 | | [–] Nice work Drew! Lets see it on the mac now ;)" [ref=e1614]:
+                        - generic [ref=e1616]:
+                          - link "richcollins" [ref=e1617] [cursor=pointer]:
+                            - /url: /user?id=richcollins
+                          - generic "2007-04-04T20:29:52" [ref=e1618]:
+                            - link "on April 4, 2007" [ref=e1619] [cursor=pointer]:
+                              - /url: /item?id=8894
+                          - generic [ref=e1620]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1621] [cursor=pointer]:
+                              - /url: "#8907"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1622] [cursor=pointer]:
+                              - /url: "#8870"
+                              - text: next
+                            - link "[–]" [ref=e1623] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1624]:
+                          - generic [ref=e1625]: Nice work Drew! Lets see it on the mac now ;)
+                          - generic:
+                            - paragraph
+            - row [ref=e1626]:
+              - cell [ref=e1627]:
+                - table [ref=e1628]:
+                  - rowgroup [ref=e1629]:
+                    - row [ref=e1630]:
+                      - cell [ref=e1631]
+                      - cell [ref=e1632]:
+                        - link "upvote" [ref=e1634] [cursor=pointer]:
+                          - /url: /vote?id=8870&how=up&goto=item%3Fid%3D8863#8870
+                      - cell "Readmore on April 4, 2007 | | [–] That's hot!" [ref=e1636]:
+                        - generic [ref=e1638]:
+                          - link "Readmore" [ref=e1639] [cursor=pointer]:
+                            - /url: /user?id=Readmore
+                          - generic "2007-04-04T19:38:05" [ref=e1640]:
+                            - link "on April 4, 2007" [ref=e1641] [cursor=pointer]:
+                              - /url: /item?id=8870
+                          - generic [ref=e1642]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1643] [cursor=pointer]:
+                              - /url: "#8894"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1644] [cursor=pointer]:
+                              - /url: "#8878"
+                              - text: next
+                            - link "[–]" [ref=e1645] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1646]:
+                          - generic [ref=e1647]: That's hot!
+                          - generic:
+                            - paragraph
+            - row [ref=e1648]:
+              - cell [ref=e1649]:
+                - table [ref=e1650]:
+                  - rowgroup [ref=e1651]:
+                    - row [ref=e1652]:
+                      - cell [ref=e1653]
+                      - cell [ref=e1654]:
+                        - link "upvote" [ref=e1656] [cursor=pointer]:
+                          - /url: /vote?id=8878&how=up&goto=item%3Fid%3D8863#8878
+                      - cell "nostrademons on April 4, 2007 | | [–] I'm impressed." [ref=e1658]:
+                        - generic [ref=e1660]:
+                          - link "nostrademons" [ref=e1661] [cursor=pointer]:
+                            - /url: /user?id=nostrademons
+                          - generic "2007-04-04T19:57:13" [ref=e1662]:
+                            - link "on April 4, 2007" [ref=e1663] [cursor=pointer]:
+                              - /url: /item?id=8878
+                          - generic [ref=e1664]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1665] [cursor=pointer]:
+                              - /url: "#8870"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1666] [cursor=pointer]:
+                              - /url: "#8980"
+                              - text: next
+                            - link "[–]" [ref=e1667] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1668]:
+                          - generic [ref=e1669]: I'm impressed.
+                          - generic:
+                            - paragraph
+            - row [ref=e1670]:
+              - cell [ref=e1671]:
+                - table [ref=e1672]:
+                  - rowgroup [ref=e1673]:
+                    - row [ref=e1674]:
+                      - cell [ref=e1675]
+                      - cell [ref=e1676]:
+                        - link "upvote" [ref=e1678] [cursor=pointer]:
+                          - /url: /vote?id=8980&how=up&goto=item%3Fid%3D8863#8980
+                      - cell "rokhayakebe on April 5, 2007 | | [–] good stuff man. hope you make it." [ref=e1680]:
+                        - generic [ref=e1682]:
+                          - link "rokhayakebe" [ref=e1683] [cursor=pointer]:
+                            - /url: /user?id=rokhayakebe
+                          - generic "2007-04-05T00:25:15" [ref=e1684]:
+                            - link "on April 5, 2007" [ref=e1685] [cursor=pointer]:
+                              - /url: /item?id=8980
+                          - generic [ref=e1686]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1687] [cursor=pointer]:
+                              - /url: "#8878"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1688] [cursor=pointer]:
+                              - /url: "#8934"
+                              - text: next
+                            - link "[–]" [ref=e1689] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1690]:
+                          - generic [ref=e1691]: good stuff man. hope you make it.
+                          - generic:
+                            - paragraph
+            - row [ref=e1692]:
+              - cell [ref=e1693]:
+                - table [ref=e1694]:
+                  - rowgroup [ref=e1695]:
+                    - row [ref=e1696]:
+                      - cell [ref=e1697]
+                      - cell [ref=e1698]:
+                        - link "upvote" [ref=e1700] [cursor=pointer]:
+                          - /url: /vote?id=8934&how=up&goto=item%3Fid%3D8863#8934
+                      - cell "daliso on April 4, 2007 | | [–] brilliant!" [ref=e1702]:
+                        - generic [ref=e1704]:
+                          - link "daliso" [ref=e1705] [cursor=pointer]:
+                            - /url: /user?id=daliso
+                          - generic "2007-04-04T22:28:37" [ref=e1706]:
+                            - link "on April 4, 2007" [ref=e1707] [cursor=pointer]:
+                              - /url: /item?id=8934
+                          - generic [ref=e1708]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1709] [cursor=pointer]:
+                              - /url: "#8980"
+                              - text: prev
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1710] [cursor=pointer]:
+                              - /url: "#8943"
+                              - text: next
+                            - link "[–]" [ref=e1711] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1712]:
+                          - generic [ref=e1713]: brilliant!
+                          - generic:
+                            - paragraph
+            - row [ref=e1714]:
+              - cell [ref=e1715]:
+                - table [ref=e1716]:
+                  - rowgroup [ref=e1717]:
+                    - row [ref=e1718]:
+                      - cell [ref=e1719]
+                      - cell [ref=e1720]:
+                        - link "upvote" [ref=e1722] [cursor=pointer]:
+                          - /url: /vote?id=8943&how=up&goto=item%3Fid%3D8863#8943
+                      - cell [ref=e1724]:
+                        - generic [ref=e1726]:
+                          - link "palish" [ref=e1727] [cursor=pointer]:
+                            - /url: /user?id=palish
+                          - generic "2007-04-04T22:41:31" [ref=e1728]:
+                            - link "on April 4, 2007" [ref=e1729] [cursor=pointer]:
+                              - /url: /item?id=8943
+                          - generic [ref=e1730]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1731] [cursor=pointer]:
+                              - /url: "#8934"
+                              - text: prev
+                            - link "[–]" [ref=e1732] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1733]:
+                          - generic [ref=e1734]:
+                            - text: How are conflicts handled? If you take your laptop offline, modify your image, then modify the same image on your desktop, then plug your laptop back in, what happens?
+                            - paragraph [ref=e1735]: Great job by the way.
+                          - generic:
+                            - paragraph
+            - row [ref=e1736]:
+              - cell [ref=e1737]:
+                - table [ref=e1738]:
+                  - rowgroup [ref=e1739]:
+                    - row [ref=e1740]:
+                      - cell [ref=e1741]
+                      - cell [ref=e1743]:
+                        - link "upvote" [ref=e1745] [cursor=pointer]:
+                          - /url: /vote?id=8945&how=up&goto=item%3Fid%3D8863#8945
+                      - cell [ref=e1747]:
+                        - generic [ref=e1749]:
+                          - link "jganetsk" [ref=e1750] [cursor=pointer]:
+                            - /url: /user?id=jganetsk
+                          - generic "2007-04-04T22:46:34" [ref=e1751]:
+                            - link "on April 4, 2007" [ref=e1752] [cursor=pointer]:
+                              - /url: /item?id=8945
+                          - generic [ref=e1753]:
+                            - text: "|"
+                            - link [aria-hidden] [ref=e1754] [cursor=pointer]:
+                              - /url: "#8943"
+                              - text: parent
+                            - link "[–]" [ref=e1755] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1756]:
+                          - generic [ref=e1757]:
+                            - text: The Coda guys asked this question nearly 20 years ago.
+                            - paragraph [ref=e1758]:
+                              - link "http://www.coda.cs.cmu.edu/" [ref=e1759] [cursor=pointer]:
+                                - /url: http://www.coda.cs.cmu.edu/
+                            - paragraph [ref=e1760]: Sorry for being a Coda troll.
+                          - generic:
+                            - paragraph
+    - row [ref=e1761]:
+      - cell [ref=e1762]:
+        - table [ref=e1763]:
+          - rowgroup [ref=e1764]:
+            - row [ref=e1765]:
+              - cell [ref=e1766]
+        - link "Consider applying for YC's Spring 2027 batch! Applications are open till February 22." [ref=e1768] [cursor=pointer]:
+          - /url: https://www.ycombinator.com/apply/
+        - generic [ref=e1769]:
+          - generic [ref=e1770]:
+            - link "Guidelines" [ref=e1771] [cursor=pointer]:
+              - /url: /newsguidelines.html
+            - text: "|"
+            - link "FAQ" [ref=e1772] [cursor=pointer]:
+              - /url: /newsfaq.html
+            - text: "|"
+            - link "Lists" [ref=e1773] [cursor=pointer]:
+              - /url: /lists
+            - text: "|"
+            - link "API" [ref=e1774] [cursor=pointer]:
+              - /url: https://github.com/HackerNews/API
+            - text: "|"
+            - link "Security" [ref=e1775] [cursor=pointer]:
+              - /url: /security.html
+            - text: "|"
+            - link "Legal" [ref=e1776] [cursor=pointer]:
+              - /url: https://www.ycombinator.com/legal/
+            - text: "|"
+            - link "Apply to YC" [ref=e1777] [cursor=pointer]:
+              - /url: https://www.ycombinator.com/apply/
+            - text: "|"
+            - link "Contact" [ref=e1778] [cursor=pointer]:
+              - /url: mailto:hn@ycombinator.com
+          - generic [ref=e1779]:
+            - text: "Search:"
+            - textbox [ref=e1780]
+```

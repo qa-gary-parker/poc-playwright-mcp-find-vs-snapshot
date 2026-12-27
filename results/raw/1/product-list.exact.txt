@@ -1,0 +1,17 @@
+### Result
+Found 1 match for "ThinkPad L570":
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e814]:
+            - generic [ref=e816]:
+              - heading [level=4] [ref=e818]:
+                - link "Lenovo ThinkPa..." [ref=e819] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/54
+              - paragraph [ref=e820]: Lenovo ThinkPad L570, 15.6" FHD, Core i7-7500U, 8GB, 256GB SSD, Windows 10 Pro
+            - generic [ref=e821]:
+              - paragraph [ref=e822]: 11 reviews
+              - paragraph [ref=e823]:

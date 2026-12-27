@@ -1,0 +1,358 @@
+### Result
+Found 39 matches for "Lenovo":
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e139]:
+            - generic [ref=e141]:
+              - heading "$321.94" [level=4] [ref=e142]
+              - heading [level=4] [ref=e143]:
+                - link "Lenovo V110-15..." [ref=e144] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/63
+              - paragraph [ref=e145]: Lenovo V110-15IAP, 15.6" HD, Celeron N3350 1.1GHz, 4GB, 128GB SSD, Windows 10 Home
+            - generic [ref=e146]:
+              - paragraph [ref=e147]: 5 reviews
+              - paragraph [ref=e148]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e154]:
+            - generic [ref=e156]:
+              - heading "$356.49" [level=4] [ref=e157]
+              - heading [level=4] [ref=e158]:
+                - link "Lenovo V110-15..." [ref=e159] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/64
+              - paragraph [ref=e160]: Asus VivoBook 15 X540NA-GQ008T Chocolate Black, 15.6" HD, Pentium N4200, 4GB, 500GB, Windows 10 Home, En kbd
+            - generic [ref=e161]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e285]:
+            - generic [ref=e287]:
+              - heading "$404.23" [level=4] [ref=e288]
+              - heading [level=4] [ref=e289]:
+                - link "Lenovo ThinkPa..." [ref=e290] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/72
+              - paragraph [ref=e291]: Lenovo ThinkPad E31-80, 13.3" HD, Celeron 3855U 1.6GHz, 4GB, 128GB SSD, Windows 10 Home
+            - generic [ref=e292]:
+              - paragraph [ref=e293]: 12 reviews
+              - paragraph [ref=e294]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e314]:
+            - generic [ref=e316]:
+              - heading "$409.63" [level=4] [ref=e317]
+              - heading [level=4] [ref=e318]:
+                - link "Lenovo V110-15..." [ref=e319] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/74
+              - paragraph [ref=e320]: Lenovo V110-15ISK, 15.6" HD, Core i3-6006U, 8GB, 128GB SSD, Windows 10 Home
+            - generic [ref=e321]:
+              - paragraph [ref=e322]: 9 reviews
+              - paragraph [ref=e323]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e443]:
+            - generic [ref=e445]:
+              - heading "$454.73" [level=4] [ref=e446]
+              - heading [level=4] [ref=e447]:
+                - link "Lenovo V110-15..." [ref=e448] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/82
+              - paragraph [ref=e449]: Lenovo V110-15ISK, 15.6" HD, Core i3-6006U, 4GB, 128GB SSD, Windows 10 Pro
+            - generic [ref=e450]:
+              - paragraph [ref=e451]: 2 reviews
+              - paragraph [ref=e452]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e472]:
+            - generic [ref=e474]:
+              - heading "$465.95" [level=4] [ref=e475]
+              - heading [level=4] [ref=e476]:
+                - link "Lenovo V110-15..." [ref=e477] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/84
+              - paragraph [ref=e478]: Lenovo V110-15IKB, 15.6" HD, Core i5-7200U, 4GB, 500GB, DOS
+            - generic [ref=e479]:
+              - paragraph [ref=e480]: 7 reviews
+              - paragraph [ref=e481]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e515]:
+            - generic [ref=e517]:
+              - heading "$484.23" [level=4] [ref=e518]
+              - heading [level=4] [ref=e519]:
+                - link "Lenovo V510 Bl..." [ref=e520] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/87
+              - paragraph [ref=e521]: Lenovo V510 Black, 14" HD, Core i3-6006U, 4GB, 128GB SSD, Windows 10 Home
+            - generic [ref=e522]:
+              - paragraph [ref=e523]: 8 reviews
+              - paragraph [ref=e524]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e545]:
+            - generic [ref=e547]:
+              - heading "$487.8" [level=4] [ref=e548]
+              - heading [level=4] [ref=e549]:
+                - link "Lenovo V510 Bl..." [ref=e550] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/89
+              - paragraph [ref=e551]: Lenovo V510 Black, 15.6" HD, Core i3-6006U, 4GB, 128GB SSD, Windows 10 Home
+            - generic [ref=e552]:
+              - paragraph [ref=e553]: 9 reviews
+              - paragraph [ref=e554]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e619]:
+            - generic [ref=e621]:
+              - heading "$498.23" [level=4] [ref=e622]
+              - heading [level=4] [ref=e623]:
+                - link "Lenovo V510 Bl..." [ref=e624] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/93
+              - paragraph [ref=e625]: Lenovo V510 Black, 15.6" FHD, Core i3-7100U, 4GB, 128GB SSD, Windows 10 Pro
+            - generic [ref=e626]:
+              - paragraph [ref=e627]: 5 reviews
+              - paragraph [ref=e628]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e814]:
+            - generic [ref=e816]:
+              - heading "$999" [level=4] [ref=e817]
+              - heading [level=4] [ref=e818]:
+                - link "Lenovo ThinkPa..." [ref=e819] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/54
+              - paragraph [ref=e820]: Lenovo ThinkPad L570, 15.6" FHD, Core i7-7500U, 8GB, 256GB SSD, Windows 10 Pro
+            - generic [ref=e821]:
+              - paragraph [ref=e822]: 11 reviews
+              - paragraph [ref=e823]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e843]:
+            - generic [ref=e845]:
+              - heading "$1096.02" [level=4] [ref=e846]
+              - heading [level=4] [ref=e847]:
+                - link "Lenovo ThinkPa..." [ref=e848] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/94
+              - paragraph [ref=e849]: Lenovo ThinkPad L460, 14" FHD IPS, Core i7-6600U, 8GB, 256GB SSD, Windows 10 Pro
+            - generic [ref=e850]:
+              - paragraph [ref=e851]: 14 reviews
+              - paragraph [ref=e852]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e943]:
+            - generic [ref=e945]:
+              - heading "$1112.91" [level=4] [ref=e946]
+              - heading [level=4] [ref=e947]:
+                - link "Lenovo Legion..." [ref=e948] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/101
+              - paragraph [ref=e949]: Lenovo Legion Y520-15IKBM, Black, 15.6" FHD IPS, Core i5-7300HQ, 8 GB, 128GB SSD + 2 TB HDD, NVIDIA GeForce GTX 1060 6 GB, FreeDOS + Windows 10 Home
+            - generic [ref=e950]:
+              - paragraph [ref=e951]: 1 reviews
+              - paragraph [ref=e952]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e1031]:
+            - generic [ref=e1033]:
+              - heading "$1133.91" [level=4] [ref=e1034]
+              - heading [level=4] [ref=e1035]:
+                - link "Lenovo Legion..." [ref=e1036] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/107
+              - paragraph [ref=e1037]: Lenovo Legion Y520, 15.6" FHD, Core i7-7700HQ, 8GB, 128 GB SSD + 1TB HDD, GTX 1050 4GB, Windows 10 Home
+            - generic [ref=e1038]:
+              - paragraph [ref=e1039]: 13 reviews
+              - paragraph [ref=e1040]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e1118]:
+            - generic [ref=e1120]:
+              - heading "$1149" [level=4] [ref=e1121]
+              - heading [level=4] [ref=e1122]:
+                - link "Lenovo Legion..." [ref=e1123] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/55
+              - paragraph [ref=e1124]: Lenovo Legion Y520-15IKBM, 15.6" FHD IPS, Core i7-7700HQ, 8GB, 128GB SSD + 1TB, GeForce GTX 1060 Max-Q 6GB, DOS
+            - generic [ref=e1125]:
+              - paragraph [ref=e1126]: 11 reviews
+              - paragraph [ref=e1127]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e1146]:
+            - generic [ref=e1148]:
+              - heading "$1149.73" [level=4] [ref=e1149]
+              - heading [level=4] [ref=e1150]:
+                - link "Lenovo Yoga 72..." [ref=e1151] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/114
+              - paragraph [ref=e1152]: Lenovo Yoga 720 Grey, 15.6" FHD IPS, Core i5-7300HQ, 8GB, 256GB SSD, GeForce GTX 1050 2GB, Windows 10 Home
+            - generic [ref=e1153]:
+              - paragraph [ref=e1154]: 12 reviews
+              - paragraph [ref=e1155]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e1284]:
+            - generic [ref=e1286]:
+              - heading "$1199.73" [level=4] [ref=e1287]
+              - heading [level=4] [ref=e1288]:
+                - link "Lenovo Yoga 91..." [ref=e1289] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/123
+              - paragraph [ref=e1290]: Lenovo Yoga 910 Grey, 13.9" FHD Touch, Core i5-7200U, 8GB, 256GB SSD, Windows 10 Home
+            - generic [ref=e1291]:
+              - paragraph [ref=e1292]: 7 reviews
+              - paragraph [ref=e1293]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e1315]:
+            - generic [ref=e1317]:
+              - heading "$1212.16" [level=4] [ref=e1318]
+              - heading [level=4] [ref=e1319]:
+                - link "Lenovo IdeaPad..." [ref=e1320] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/125
+              - paragraph [ref=e1321]: Lenovo IdeaPad Miix 510 Platinum Silver, 12.2" IPS Touch, Core i5-7200U, 8GB, 256GB SSD, 4G, Windows 10 Pro
+            - generic [ref=e1322]:
+              - paragraph [ref=e1323]: 0 reviews
+              - paragraph [ref=e1324]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e1630]:
+            - generic [ref=e1632]:
+              - heading "$1349.23" [level=4] [ref=e1633]
+              - heading [level=4] [ref=e1634]:
+                - link "Lenovo ThinkPa..." [ref=e1635] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/143
+              - paragraph [ref=e1636]: Lenovo ThinkPad T470, 14" FHD IPS, Core i5-7200U, 8GB, 256GB SSD, Windows 10 Pro
+            - generic [ref=e1637]:
+              - paragraph [ref=e1638]: 5 reviews
+              - paragraph [ref=e1639]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e1643]:
+            - generic [ref=e1645]:
+              - heading "$1362.24" [level=4] [ref=e1646]
+              - heading [level=4] [ref=e1647]:
+                - link "Lenovo ThinkPa..." [ref=e1648] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/144
+              - paragraph [ref=e1649]: Lenovo ThinkPad Yoga 370 Black, 13.3" FHD IPS Touch, Core i5-7200U, 8GB, 256GB SSD, 4G, Windows 10 Pro
+            - generic [ref=e1650]:
+              - paragraph [ref=e1651]: 12 reviews
+              - paragraph [ref=e1652]:
+
+----
+
+- generic [active] [ref=e1]:
+  - main [ref=e48]:
+    - generic [ref=e55]:
+      - generic [ref=e73]:
+        - generic [ref=e76]:
+          - generic [ref=e1683]:
+            - generic [ref=e1685]:
+              - heading "$1399" [level=4] [ref=e1686]
+              - heading [level=4] [ref=e1687]:
+                - link "Lenovo Legion..." [ref=e1688] [cursor=pointer]:
+                  - /url: /test-sites/e-commerce/allinone/product/56
+              - paragraph [ref=e1689]: Lenovo Legion Y720, 15.6" FHD IPS, Core i7-7700HQ, 8GB, 128GB SSD + 2TB HDD, GeForce GTX 1060 6GB, DOS, RGB backlit keyboard
+            - generic [ref=e1690]:
+              - paragraph [ref=e1691]: 8 reviews
+              - paragraph [ref=e1692]:

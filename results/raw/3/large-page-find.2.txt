@@ -1,0 +1,21 @@
+### Result
+Found 1 match for "50.50":
+
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - main [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e111]:
+          - generic [ref=e114]:
+            - table [ref=e228]:
+              - rowgroup [ref=e281]:
+                - row [ref=e2781]:
+                  - cell "50.47" [ref=e2828]
+                  - cell "50.48" [ref=e2829]
+                  - cell "50.49" [ref=e2830]
+                  - cell "50.50" [ref=e2831]
+          - contentinfo [ref=e2832]:
+            - generic [ref=e2834]:
+              - text: Powered by
+### Events
+- New console entries: results/raw/files/console-2026-12-27T11-49-59-822Z.log#L2

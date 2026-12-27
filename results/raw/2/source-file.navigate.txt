@@ -1,0 +1,9 @@
+### Ran Playwright code
+```js
+await page.goto('https://github.com/microsoft/playwright/blob/v1.50.0/packages/playwright-core/src/server/frames.ts');
+```
+### Page
+- Page URL: https://github.com/microsoft/playwright/blob/v1.50.0/packages/playwright-core/src/server/frames.ts
+- Page Title: playwright/packages/playwright-core/src/server/frames.ts at v1.50.0 · microsoft/playwright · GitHub
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-49-196Z.yml)

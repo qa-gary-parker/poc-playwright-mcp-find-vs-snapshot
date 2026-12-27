@@ -1,0 +1,28 @@
+### Page
+- Page URL: https://news.ycombinator.com/item?id=8863
+- Page Title: My YC app: Dropbox - Throw away your USB drive | Hacker News
+### Snapshot
+```yaml
+- cell [ref=e68]:
+  - generic [ref=e70]:
+    - link "BrandonM" [ref=e71] [cursor=pointer]:
+      - /url: /user?id=BrandonM
+    - generic "2007-04-05T15:16:54" [ref=e72]:
+      - link "on April 5, 2007" [ref=e73] [cursor=pointer]:
+        - /url: /item?id=9224
+    - generic [ref=e74]:
+      - text: "|"
+      - link [aria-hidden] [ref=e75] [cursor=pointer]:
+        - /url: "#8917"
+        - text: next
+      - link "[–]" [ref=e76] [cursor=pointer]:
+        - /url: javascript:void(0)
+  - generic [ref=e77]:
+    - generic [ref=e78]:
+      - text: "I have a few qualms with this app:"
+      - paragraph [ref=e79]: 1. For a Linux user, you can already build such a system yourself quite trivially by getting an FTP account, mounting it locally with curlftpfs, and then using SVN or CVS on the mounted filesystem. From Windows or Mac, this FTP account could be accessed through built-in software.
+      - paragraph [ref=e80]: 2. It doesn't actually replace a USB drive. Most people I know e-mail files to themselves or host them somewhere online to be able to perform presentations, but they still carry a USB drive in case there are connectivity problems. This does not solve the connectivity issue.
+      - paragraph [ref=e81]: 3. It does not seem very "viral" or income-generating. I know this is premature at this point, but without charging users for the service, is it reasonable to expect to make money off of this?
+    - generic:
+      - paragraph
+```

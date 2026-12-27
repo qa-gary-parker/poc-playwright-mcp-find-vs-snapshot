@@ -1,0 +1,784 @@
+{
+  "mcp": "0.0.88",
+  "date": "2026-12-27",
+  "rounds": 3,
+  "cap": 5,
+  "pages": [
+    {
+      "id": "web-form",
+      "round": 1,
+      "tokens": {
+        "navigate": 86,
+        "snapshot": 623,
+        "exact": 138,
+        "broad": 412,
+        "broadCapped": 280
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": false,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 8,
+        "broadCapped": 8
+      },
+      "lines": 66
+    },
+    {
+      "id": "todo-app",
+      "round": 1,
+      "tokens": {
+        "navigate": 116,
+        "snapshot": 710,
+        "exact": 106,
+        "broad": 681,
+        "broadCapped": 243
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 15,
+        "broadCapped": 15
+      },
+      "lines": 69
+    },
+    {
+      "id": "dashboard",
+      "round": 1,
+      "tokens": {
+        "navigate": 133,
+        "snapshot": 10881,
+        "exact": 233,
+        "broad": 572,
+        "broadCapped": 360
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": true
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 8,
+        "broadCapped": 8
+      },
+      "lines": 958
+    },
+    {
+      "id": "search-results",
+      "round": 1,
+      "tokens": {
+        "navigate": 171,
+        "snapshot": 11316,
+        "exact": 238,
+        "broad": 9109,
+        "broadCapped": 624
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 66,
+        "broadCapped": 66
+      },
+      "lines": 671
+    },
+    {
+      "id": "data-grid",
+      "round": 1,
+      "tokens": {
+        "navigate": 100,
+        "snapshot": 22910,
+        "exact": 189,
+        "broad": 901,
+        "broadCapped": 732
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": true
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 6,
+        "broadCapped": 6
+      },
+      "lines": 1710
+    },
+    {
+      "id": "product-list",
+      "round": 1,
+      "tokens": {
+        "navigate": 105,
+        "snapshot": 26508,
+        "exact": 193,
+        "broad": 4145,
+        "broadCapped": 616,
+        "scoped": 163
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": false,
+        "broad": true,
+        "broadCapped": false,
+        "scoped": true
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 39,
+        "broadCapped": 39
+      },
+      "lines": 1737,
+      "outerRefAfterScoped": "Ref e1 not found in the current page snapshot. Try capturing new snapshot."
+    },
+    {
+      "id": "thread",
+      "round": 1,
+      "tokens": {
+        "navigate": 100,
+        "snapshot": 35721,
+        "exact": 329,
+        "broad": 8020,
+        "broadCapped": 508,
+        "scoped": 444
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": false,
+        "broad": false,
+        "broadCapped": false,
+        "scoped": true
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 32,
+        "broadCapped": 32
+      },
+      "lines": 2545,
+      "outerRefAfterScoped": "Ref e3 not found in the current page snapshot. Try capturing new snapshot."
+    },
+    {
+      "id": "article",
+      "round": 1,
+      "tokens": {
+        "navigate": 106,
+        "snapshot": 87454,
+        "exact": 326,
+        "broad": 79531,
+        "broadCapped": 571
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 705,
+        "broadCapped": 705
+      },
+      "lines": 4630
+    },
+    {
+      "id": "source-file",
+      "round": 1,
+      "tokens": {
+        "navigate": 132,
+        "snapshot": 148178,
+        "exact": 17017,
+        "broad": 27088,
+        "broadCapped": 16549
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": true
+      },
+      "matches": {
+        "exact": 7,
+        "broad": 106,
+        "broadCapped": 106
+      },
+      "lines": 18451
+    },
+    {
+      "id": "api-reference",
+      "round": 1,
+      "tokens": {
+        "navigate": 82,
+        "snapshot": 178722,
+        "exact": 587,
+        "broad": 34273,
+        "broadCapped": 669
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": false,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 5,
+        "broad": 710,
+        "broadCapped": 710
+      },
+      "lines": 13228
+    },
+    {
+      "id": "web-form",
+      "round": 2,
+      "tokens": {
+        "navigate": 86,
+        "snapshot": 623,
+        "exact": 138,
+        "broad": 375,
+        "broadCapped": 284
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": false,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 8,
+        "broadCapped": 8
+      },
+      "lines": 66
+    },
+    {
+      "id": "todo-app",
+      "round": 2,
+      "tokens": {
+        "navigate": 116,
+        "snapshot": 710,
+        "exact": 106,
+        "broad": 681,
+        "broadCapped": 243
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 15,
+        "broadCapped": 15
+      },
+      "lines": 69
+    },
+    {
+      "id": "dashboard",
+      "round": 2,
+      "tokens": {
+        "navigate": 133,
+        "snapshot": 10881,
+        "exact": 233,
+        "broad": 572,
+        "broadCapped": 360
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": true
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 8,
+        "broadCapped": 8
+      },
+      "lines": 958
+    },
+    {
+      "id": "search-results",
+      "round": 2,
+      "tokens": {
+        "navigate": 171,
+        "snapshot": 11483,
+        "exact": 238,
+        "broad": 9563,
+        "broadCapped": 624
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 72,
+        "broadCapped": 72
+      },
+      "lines": 685
+    },
+    {
+      "id": "data-grid",
+      "round": 2,
+      "tokens": {
+        "navigate": 100,
+        "snapshot": 22900,
+        "exact": 188,
+        "broad": 880,
+        "broadCapped": 712
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": true
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 6,
+        "broadCapped": 6
+      },
+      "lines": 1710
+    },
+    {
+      "id": "product-list",
+      "round": 2,
+      "tokens": {
+        "navigate": 105,
+        "snapshot": 26508,
+        "exact": 193,
+        "broad": 4145,
+        "broadCapped": 616,
+        "scoped": 163
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": false,
+        "broad": true,
+        "broadCapped": false,
+        "scoped": true
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 39,
+        "broadCapped": 39
+      },
+      "lines": 1737,
+      "outerRefAfterScoped": "Ref e1 not found in the current page snapshot. Try capturing new snapshot."
+    },
+    {
+      "id": "thread",
+      "round": 2,
+      "tokens": {
+        "navigate": 100,
+        "snapshot": 35721,
+        "exact": 329,
+        "broad": 8020,
+        "broadCapped": 508,
+        "scoped": 444
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": false,
+        "broad": false,
+        "broadCapped": false,
+        "scoped": true
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 32,
+        "broadCapped": 32
+      },
+      "lines": 2545,
+      "outerRefAfterScoped": "Ref e3 not found in the current page snapshot. Try capturing new snapshot."
+    },
+    {
+      "id": "article",
+      "round": 2,
+      "tokens": {
+        "navigate": 106,
+        "snapshot": 87516,
+        "exact": 326,
+        "broad": 79562,
+        "broadCapped": 571
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 705,
+        "broadCapped": 705
+      },
+      "lines": 4630
+    },
+    {
+      "id": "source-file",
+      "round": 2,
+      "tokens": {
+        "navigate": 132,
+        "snapshot": 148154,
+        "exact": 16993,
+        "broad": 26881,
+        "broadCapped": 16534
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": true
+      },
+      "matches": {
+        "exact": 7,
+        "broad": 106,
+        "broadCapped": 106
+      },
+      "lines": 18451
+    },
+    {
+      "id": "api-reference",
+      "round": 2,
+      "tokens": {
+        "navigate": 82,
+        "snapshot": 173729,
+        "exact": 587,
+        "broad": 34273,
+        "broadCapped": 669
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": false,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 5,
+        "broad": 710,
+        "broadCapped": 710
+      },
+      "lines": 12889
+    },
+    {
+      "id": "web-form",
+      "round": 3,
+      "tokens": {
+        "navigate": 130,
+        "snapshot": 634,
+        "exact": 138,
+        "broad": 375,
+        "broadCapped": 246
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": false,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 8,
+        "broadCapped": 8
+      },
+      "lines": 67
+    },
+    {
+      "id": "todo-app",
+      "round": 3,
+      "tokens": {
+        "navigate": 116,
+        "snapshot": 710,
+        "exact": 106,
+        "broad": 681,
+        "broadCapped": 243
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 15,
+        "broadCapped": 15
+      },
+      "lines": 69
+    },
+    {
+      "id": "dashboard",
+      "round": 3,
+      "tokens": {
+        "navigate": 133,
+        "snapshot": 10881,
+        "exact": 233,
+        "broad": 572,
+        "broadCapped": 360
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": true
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 8,
+        "broadCapped": 8
+      },
+      "lines": 958
+    },
+    {
+      "id": "search-results",
+      "round": 3,
+      "tokens": {
+        "navigate": 171,
+        "snapshot": 10892,
+        "exact": 238,
+        "broad": 9054,
+        "broadCapped": 609
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 66,
+        "broadCapped": 66
+      },
+      "lines": 624
+    },
+    {
+      "id": "data-grid",
+      "round": 3,
+      "tokens": {
+        "navigate": 100,
+        "snapshot": 22962,
+        "exact": 188,
+        "broad": 884,
+        "broadCapped": 716
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": true
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 6,
+        "broadCapped": 6
+      },
+      "lines": 1730
+    },
+    {
+      "id": "product-list",
+      "round": 3,
+      "tokens": {
+        "navigate": 105,
+        "snapshot": 26508,
+        "exact": 193,
+        "broad": 4145,
+        "broadCapped": 616,
+        "scoped": 163
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": false,
+        "broad": true,
+        "broadCapped": false,
+        "scoped": true
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 39,
+        "broadCapped": 39
+      },
+      "lines": 1737,
+      "outerRefAfterScoped": "Ref e1 not found in the current page snapshot. Try capturing new snapshot."
+    },
+    {
+      "id": "thread",
+      "round": 3,
+      "tokens": {
+        "navigate": 100,
+        "snapshot": 35721,
+        "exact": 329,
+        "broad": 8020,
+        "broadCapped": 508,
+        "scoped": 444
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": false,
+        "broad": false,
+        "broadCapped": false,
+        "scoped": true
+      },
+      "matches": {
+        "exact": 1,
+        "broad": 32,
+        "broadCapped": 32
+      },
+      "lines": 2545,
+      "outerRefAfterScoped": "Ref e3 not found in the current page snapshot. Try capturing new snapshot."
+    },
+    {
+      "id": "article",
+      "round": 3,
+      "tokens": {
+        "navigate": 106,
+        "snapshot": 88369,
+        "exact": 326,
+        "broad": 79565,
+        "broadCapped": 583
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 2,
+        "broad": 705,
+        "broadCapped": 705
+      },
+      "lines": 4676
+    },
+    {
+      "id": "source-file",
+      "round": 3,
+      "tokens": {
+        "navigate": 132,
+        "snapshot": 148154,
+        "exact": 16993,
+        "broad": 26881,
+        "broadCapped": 16534
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": true,
+        "broadCapped": true
+      },
+      "matches": {
+        "exact": 7,
+        "broad": 106,
+        "broadCapped": 106
+      },
+      "lines": 18451
+    },
+    {
+      "id": "api-reference",
+      "round": 3,
+      "tokens": {
+        "navigate": 82,
+        "snapshot": 178722,
+        "exact": 587,
+        "broad": 34273,
+        "broadCapped": 669
+      },
+      "enough": {
+        "navigate": false,
+        "snapshot": true,
+        "exact": true,
+        "broad": false,
+        "broadCapped": false
+      },
+      "matches": {
+        "exact": 5,
+        "broad": 710,
+        "broadCapped": 710
+      },
+      "lines": 13228
+    }
+  ],
+  "anchors": [
+    {
+      "id": "large-page",
+      "round": 1,
+      "snapshot": 37994,
+      "find": 328
+    },
+    {
+      "id": "docs",
+      "round": 1,
+      "snapshot": 17236,
+      "find": 881
+    },
+    {
+      "id": "large-page",
+      "round": 2,
+      "snapshot": 37960,
+      "find": 294
+    },
+    {
+      "id": "docs",
+      "round": 2,
+      "snapshot": 17234,
+      "find": 881
+    },
+    {
+      "id": "large-page",
+      "round": 3,
+      "snapshot": 37960,
+      "find": 328
+    },
+    {
+      "id": "docs",
+      "round": 3,
+      "snapshot": 17232,
+      "find": 881
+    }
+  ]
+}

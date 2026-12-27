@@ -1,0 +1,21 @@
+### Result
+Found 2 matches for "Cypress (software)":
+
+- generic [active] [ref=e1]:
+  - generic [ref=e38]:
+    - main [ref=e42]:
+      - generic "Search results" [ref=e67]:
+        - generic [ref=e73]:
+          - generic [ref=e90]:
+            - list [ref=e110]:
+              - listitem [ref=e199]:
+                - generic [ref=e200]:
+                  - link [ref=e202] [cursor=pointer]:
+                    - /url: /wiki/Cypress_(software)
+                    - img "Thumbnail for Cypress (software)" [ref=e203]
+                  - generic [ref=e204]:
+                    - generic [ref=e205]:
+                      - link "Cypress (software)" [ref=e206] [cursor=pointer]:
+                        - /url: /wiki/Cypress_(software)
+                      - generic [ref=e207]: (category Graphical user interface testing)
+                    - generic [ref=e208]: and paid plans. Cypress has been compared to Selenium. Playwright (software) List of web testing tools "Public Beta Launch". docs.cypress.io. Archived...

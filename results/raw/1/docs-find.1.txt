@@ -1,0 +1,9 @@
+### Ran Playwright code
+```js
+await page.goto('https://playwright.dev/docs/intro');
+```
+### Page
+- Page URL: https://playwright.dev/docs/intro
+- Page Title: Installation | Playwright
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-44-962Z.yml)

@@ -1,0 +1,12 @@
+### Page
+- Page URL: https://webscraper.io/test-sites/e-commerce/allinone/computers/laptops
+- Page Title: Allinone | Web Scraper Test Sites
+### Snapshot
+```yaml
+- generic [ref=e816]:
+  - heading "$999" [level=4] [ref=e817]
+  - heading [level=4] [ref=e818]:
+    - link "Lenovo ThinkPa..." [ref=e819] [cursor=pointer]:
+      - /url: /test-sites/e-commerce/allinone/product/54
+  - paragraph [ref=e820]: Lenovo ThinkPad L570, 15.6" FHD, Core i7-7500U, 8GB, 256GB SSD, Windows 10 Pro
+```

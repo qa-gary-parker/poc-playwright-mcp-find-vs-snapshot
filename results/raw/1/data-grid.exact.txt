@@ -1,0 +1,20 @@
+### Result
+Found 1 match for "Konbu":
+
+- generic [ref=e1]:
+  - main [ref=e61]:
+    - generic [ref=e62]:
+      - generic [ref=e485]:
+        - generic [ref=e486]:
+          - generic [ref=e498]:
+            - generic [ref=e557]:
+              - grid [ref=e999]:
+                - rowgroup [ref=e1013]:
+                  - row [ref=e1071]:
+                    - gridcell [ref=e1072]
+                    - gridcell [ref=e1073]:
+                      - checkbox "Select row" [ref=e1076] [cursor=pointer]
+                    - gridcell "Konbu" [ref=e1077]
+                    - gridcell "$6.00" [ref=e1080]
+                    - gridcell "not available" [ref=e1081]
+                    - gridcell "Seafood" [ref=e1084]

@@ -1,0 +1,33 @@
+### Result
+Found 8 matches for "input" (showing first 5):
+
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - text: Text input
+          - textbox "Text input" [ref=e11]
+        - generic [ref=e12]:
+          - text: Password
+          - textbox "Password" [ref=e13]
+
+----
+
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e14]:
+          - text: Textarea
+          - textbox "Textarea" [ref=e15]
+        - generic [ref=e16]:
+          - text: Disabled input
+          - textbox "Disabled input" [disabled] [ref=e17]
+        - generic [ref=e18]:
+          - text: Readonly input
+          - textbox "Readonly input" [ref=e19]
+        - link "Return to index" [ref=e21] [cursor=pointer]:
+          - /url: /selenium/web/index.html
+### Events
+- New console entries: results/raw/files/console-2026-12-27T11-49-36-446Z.log#L1

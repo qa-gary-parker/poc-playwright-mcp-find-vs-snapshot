@@ -1,0 +1,3094 @@
+### Result
+Found 710 matches for "timeout":
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - complementary [ref=e34]:
+      - navigation "Docs sidebar" [ref=e37]:
+        - list [ref=e38]:
+          - listitem [ref=e39]:
+            - list [ref=e43]:
+              - listitem [ref=e50]:
+                - list [ref=e54]:
+                  - listitem [ref=e145]:
+                    - link "Selectors" [ref=e146] [cursor=pointer]:
+                      - /url: /docs/api/class-selectors
+                  - listitem [ref=e148]:
+                    - link "TimeoutError" [ref=e149] [cursor=pointer]:
+                      - /url: /docs/api/class-timeouterror
+                  - listitem [ref=e151]:
+                    - link "Touchscreen" [ref=e152] [cursor=pointer]:
+                      - /url: /docs/api/class-touchscreen
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e468]:
+                - listitem [ref=e473]:
+                  ...
+                  - link "noWaitAfter" [ref=e474] [cursor=pointer]:
+                    - /url: "#page-add-locator-handler-option-no-wait-after"
+                  - text: .
+                - listitem [ref=e475]: The execution time of the handler counts towards the timeout of the action/assertion that executed the handler. If your handler takes too long, it might cause timeouts.
+                - listitem [ref=e476]: You can register multiple handlers. However, only a single handler will be running at a time. Make sure the actions within a handler don't depend on another handler.
+              - generic [ref=e477]:
+                - generic [ref=e478]: warning
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e716]:
+                - listitem [ref=e717]:
+                  - list [ref=e721]:
+                    - listitem [ref=e751]:
+                      - paragraph [ref=e757]:
+                        - link [ref=e758] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e759]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e760] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e761] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e762]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e763]:
+                      - paragraph [ref=e764]:
+                        - code [ref=e765]: timeout
+                        - link "number" [ref=e766] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e767]: (optional)
+                        - link "#" [ref=e768] [cursor=pointer]:
+                          - /url: "#page-aria-snapshot-option-timeout"
+                      - paragraph [ref=e769]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e770]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e771]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e772] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e773] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e774]:
+                - strong [ref=e775]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e797]:
+                - listitem [ref=e798]:
+                  - list [ref=e802]:
+                    - listitem [ref=e836]:
+                      - paragraph [ref=e842]:
+                        - link [ref=e843] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e844]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e845] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e846] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e847]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e848]:
+                      - paragraph [ref=e849]:
+                        - code [ref=e850]: timeout
+                        - link "number" [ref=e851] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e852]: (optional)
+                        - link "#" [ref=e853] [cursor=pointer]:
+                          - /url: "#page-aria-snapshot-json-option-timeout"
+                      - paragraph [ref=e854]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e855]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e856]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e857] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e858] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e859]:
+                - strong [ref=e860]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e1112]:
+                - listitem [ref=e1125]:
+                  - list [ref=e1130]:
+                    - listitem [ref=e1162]:
+                      - paragraph [ref=e1168]:
+                        - link [ref=e1169] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e1170]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e1171] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e1172] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e1173]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e1174]:
+                      - paragraph [ref=e1175]:
+                        - code [ref=e1176]: sourcePosition
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e1112]:
+                - listitem [ref=e1125]:
+                  - list [ref=e1130]:
+                    - listitem [ref=e1209]:
+                      ...
+                      - paragraph [ref=e1224]: Drops on the target element at this point relative to the top-left corner of the element's padding box. If not specified, some visible point of the element is used.
+                    - listitem [ref=e1225]:
+                      - paragraph [ref=e1226]:
+                        - code [ref=e1227]: timeout
+                        - link "number" [ref=e1228] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e1229]: (optional)
+                        - link "#" [ref=e1230] [cursor=pointer]:
+                          - /url: "#page-drag-and-drop-option-timeout"
+                      - paragraph [ref=e1231]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e1232]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e1233]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e1234] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e1235] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e1236]:
+                      - paragraph [ref=e1237]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - generic [ref=e2343]:
+                - paragraph [ref=e2349]:
+                  - code [ref=e2351]: page.goBack()
+                  - text: or
+                  - code [ref=e2352]: page.goForward()
+                  - text: to trigger a BFCache restore will result in timeouts and a desynchronized
+                  - code [ref=e2353]: Page
+                  - text: state.
+              - paragraph [ref=e2354]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e2364]:
+                - listitem [ref=e2365]:
+                  - list [ref=e2369]:
+                    - listitem [ref=e2370]:
+                      - paragraph [ref=e2376]:
+                        - link [ref=e2377] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e2378]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e2379] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e2380] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e2381]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e2382]:
+                      - paragraph [ref=e2383]:
+                        - code [ref=e2384]: timeout
+                        - link "number" [ref=e2385] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e2386]: (optional)
+                        - link "#" [ref=e2387] [cursor=pointer]:
+                          - /url: "#page-go-back-option-timeout"
+                      - paragraph [ref=e2388]:
+                        - text: Maximum operation time in milliseconds. Defaults to
+                        - code [ref=e2389]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e2390]: navigationTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultNavigationTimeout()" [ref=e2391] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-navigation-timeout
+                        - text: ","
+                        - link "browserContext.setDefaultTimeout()" [ref=e2392] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ","
+                        - link "page.setDefaultNavigationTimeout()" [ref=e2393] [cursor=pointer]:
+                          - /url: "#page-set-default-navigation-timeout"
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e2394] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e2395]:
+                      - paragraph [ref=e2396]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - generic [ref=e2429]:
+                - paragraph [ref=e2435]:
+                  - code [ref=e2437]: page.goBack()
+                  - text: or
+                  - code [ref=e2438]: page.goForward()
+                  - text: to trigger a BFCache restore will result in timeouts and a desynchronized
+                  - code [ref=e2439]: Page
+                  - text: state.
+              - paragraph [ref=e2440]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e2450]:
+                - listitem [ref=e2451]:
+                  - list [ref=e2455]:
+                    - listitem [ref=e2456]:
+                      - paragraph [ref=e2462]:
+                        - link [ref=e2463] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e2464]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e2465] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e2466] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e2467]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e2468]:
+                      - paragraph [ref=e2469]:
+                        - code [ref=e2470]: timeout
+                        - link "number" [ref=e2471] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e2472]: (optional)
+                        - link "#" [ref=e2473] [cursor=pointer]:
+                          - /url: "#page-go-forward-option-timeout"
+                      - paragraph [ref=e2474]:
+                        - text: Maximum operation time in milliseconds. Defaults to
+                        - code [ref=e2475]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e2476]: navigationTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultNavigationTimeout()" [ref=e2477] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-navigation-timeout
+                        - text: ","
+                        - link "browserContext.setDefaultTimeout()" [ref=e2478] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ","
+                        - link "page.setDefaultNavigationTimeout()" [ref=e2479] [cursor=pointer]:
+                          - /url: "#page-set-default-navigation-timeout"
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e2480] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e2481]:
+                      - paragraph [ref=e2482]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e2514]:
+                - listitem [ref=e2516]: target URL is invalid.
+                - listitem [ref=e2517]:
+                  - text: the
+                  - link "timeout" [ref=e2518] [cursor=pointer]:
+                    - /url: "#page-goto-option-timeout"
+                  - text: is exceeded during navigation.
+                - listitem [ref=e2519]: the remote server does not respond or is unreachable.
+                - listitem [ref=e2520]: the main resource failed to load.
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e2550]:
+                - listitem [ref=e2561]:
+                  - list [ref=e2566]:
+                    - listitem [ref=e2575]:
+                      - paragraph [ref=e2581]:
+                        - link [ref=e2582] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e2583]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e2584] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e2585] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e2586]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e2587]:
+                      - paragraph [ref=e2588]:
+                        - code [ref=e2589]: timeout
+                        - link "number" [ref=e2590] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e2591]: (optional)
+                        - link "#" [ref=e2592] [cursor=pointer]:
+                          - /url: "#page-goto-option-timeout"
+                      - paragraph [ref=e2593]:
+                        - text: Maximum operation time in milliseconds. Defaults to
+                        - code [ref=e2594]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e2595]: navigationTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultNavigationTimeout()" [ref=e2596] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-navigation-timeout
+                        - text: ","
+                        - link "browserContext.setDefaultTimeout()" [ref=e2597] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ","
+                        - link "page.setDefaultNavigationTimeout()" [ref=e2598] [cursor=pointer]:
+                          - /url: "#page-set-default-navigation-timeout"
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e2599] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e2600]:
+                      - paragraph [ref=e2601]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e3152]:
+                - listitem [ref=e3153]:
+                  - list [ref=e3157]:
+                    - listitem [ref=e3158]:
+                      - paragraph [ref=e3164]:
+                        - link [ref=e3165] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e3166]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e3167] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e3168] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e3169]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e3170]:
+                      - paragraph [ref=e3171]:
+                        - code [ref=e3172]: timeout
+                        - link "number" [ref=e3173] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e3174]: (optional)
+                        - link "#" [ref=e3175] [cursor=pointer]:
+                          - /url: "#page-reload-option-timeout"
+                      - paragraph [ref=e3176]:
+                        - text: Maximum operation time in milliseconds. Defaults to
+                        - code [ref=e3177]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e3178]: navigationTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultNavigationTimeout()" [ref=e3179] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-navigation-timeout
+                        - text: ","
+                        - link "browserContext.setDefaultTimeout()" [ref=e3180] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ","
+                        - link "page.setDefaultNavigationTimeout()" [ref=e3181] [cursor=pointer]:
+                          - /url: "#page-set-default-navigation-timeout"
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e3182] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e3183]:
+                      - paragraph [ref=e3184]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e3621]:
+                - listitem [ref=e3622]:
+                  - list [ref=e3626]:
+                    - listitem [ref=e3744]:
+                      - paragraph [ref=e3750]:
+                        - link [ref=e3751] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e3752]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e3753] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e3754] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e3755]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e3756]:
+                      - paragraph [ref=e3757]:
+                        - code [ref=e3758]: style
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e3621]:
+                - listitem [ref=e3622]:
+                  - list [ref=e3626]:
+                    - listitem [ref=e3756]:
+                      ...
+                      - paragraph [ref=e3762]: Text of the stylesheet to apply while making the screenshot. This is where you can hide dynamic elements, make elements invisible or change their properties to help you creating repeatable screenshots. This stylesheet pierces the Shadow DOM and applies to the inner frames.
+                    - listitem [ref=e3763]:
+                      - paragraph [ref=e3764]:
+                        - code [ref=e3765]: timeout
+                        - link "number" [ref=e3766] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e3767]: (optional)
+                        - link "#" [ref=e3768] [cursor=pointer]:
+                          - /url: "#page-screenshot-option-timeout"
+                      - paragraph [ref=e3769]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e3770]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e3771]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e3772] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e3773] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e3774]:
+                      - paragraph [ref=e3775]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e3803]:
+                - listitem [ref=e3810]:
+                  - list [ref=e3815]:
+                    - listitem [ref=e3816]:
+                      - paragraph [ref=e3822]:
+                        - link [ref=e3823] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e3824]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e3825] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e3826] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e3827]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e3828]:
+                      - paragraph [ref=e3829]:
+                        - code [ref=e3830]: timeout
+                        - link "number" [ref=e3831] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e3832]: (optional)
+                        - link "#" [ref=e3833] [cursor=pointer]:
+                          - /url: "#page-set-content-option-timeout"
+                      - paragraph [ref=e3834]:
+                        - text: Maximum operation time in milliseconds. Defaults to
+                        - code [ref=e3835]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e3836]: navigationTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultNavigationTimeout()" [ref=e3837] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-navigation-timeout
+                        - text: ","
+                        - link "browserContext.setDefaultTimeout()" [ref=e3838] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ","
+                        - link "page.setDefaultNavigationTimeout()" [ref=e3839] [cursor=pointer]:
+                          - /url: "#page-set-default-navigation-timeout"
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e3840] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e3841]:
+                      - paragraph [ref=e3842]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e3863]:
+                - listitem [ref=e3864]:
+                  ...
+                  - link "#" [ref=e3867] [cursor=pointer]:
+                    - /url: "#page-set-content-return"
+              - separator [ref=e3868]
+              - heading [level=3] [ref=e3869]:
+                - text: setDefaultNavigationTimeout
+                - link "Direct link to setDefaultNavigationTimeout" [ref=e3870] [cursor=pointer]:
+                  - /url: "#page-set-default-navigation-timeout"
+                  - text: "#"
+              - text: Added before v1.9
+              - paragraph [ref=e3871]: "This setting will change the default maximum navigation time for the following methods and related shortcuts:"
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - generic [ref=e3887]:
+                - generic [ref=e3888]: note
+                - paragraph [ref=e3893]:
+                  - link "page.setDefaultNavigationTimeout()" [ref=e3894] [cursor=pointer]:
+                    - /url: "#page-set-default-navigation-timeout"
+                  - text: takes priority over
+                  - link "page.setDefaultTimeout()" [ref=e3895] [cursor=pointer]:
+                    - /url: "#page-set-default-timeout"
+                  - text: ","
+                  - link "browserContext.setDefaultTimeout()" [ref=e3896] [cursor=pointer]:
+                    - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                  - text: and
+                  - link "browserContext.setDefaultNavigationTimeout()" [ref=e3897] [cursor=pointer]:
+                    - /url: /docs/api/class-browsercontext#browser-context-set-default-navigation-timeout
+                  - text: .
+              - paragraph [ref=e3898]:
+                - strong [ref=e3899]: Usage
+              - generic [ref=e10201]:
+                - code [ref=e10203]:
+                  - generic [ref=e10204]: page.setDefaultNavigationTimeout(timeout);
+                - button "Copy code to clipboard" [ref=e10206] [cursor=pointer]
+              - paragraph [ref=e3905]:
+                - strong [ref=e3906]: Arguments
+              - list [ref=e3907]:
+                - listitem [ref=e3908]:
+                  - paragraph [ref=e3909]:
+                    - code [ref=e3910]: timeout
+                    - link "number" [ref=e3911] [cursor=pointer]:
+                      - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                    - link "#" [ref=e3912] [cursor=pointer]:
+                      - /url: "#page-set-default-navigation-timeout-option-timeout"
+                  - paragraph [ref=e3913]: Maximum navigation time in milliseconds
+              - separator [ref=e3914]
+              - heading [level=3] [ref=e3915]:
+                - text: setDefaultTimeout
+                - link "Direct link to setDefaultTimeout" [ref=e3916] [cursor=pointer]:
+                  - /url: "#page-set-default-timeout"
+                  - text: "#"
+              - text: Added before v1.9
+              - paragraph [ref=e3917]:
+                - text: This setting will change the default maximum time for all the methods accepting
+                - link "timeout" [ref=e3918] [cursor=pointer]:
+                  - /url: "#page-set-default-timeout-option-timeout"
+                - text: option.
+              - generic [ref=e3919]:
+                - generic [ref=e3920]: note
+                - paragraph [ref=e3925]:
+                  - link "page.setDefaultNavigationTimeout()" [ref=e3926] [cursor=pointer]:
+                    - /url: "#page-set-default-navigation-timeout"
+                  - text: takes priority over
+                  - link "page.setDefaultTimeout()" [ref=e3927] [cursor=pointer]:
+                    - /url: "#page-set-default-timeout"
+                  - text: .
+              - paragraph [ref=e3928]:
+                - strong [ref=e3929]: Usage
+              - generic [ref=e10213]:
+                - code [ref=e10215]:
+                  - generic [ref=e10216]: page.setDefaultTimeout(timeout);
+                - button "Copy code to clipboard" [ref=e10218] [cursor=pointer]
+              - paragraph [ref=e3935]:
+                - strong [ref=e3936]: Arguments
+              - list [ref=e3937]:
+                - listitem [ref=e3938]:
+                  - paragraph [ref=e3939]:
+                    - code [ref=e3940]: timeout
+                    - link "number" [ref=e3941] [cursor=pointer]:
+                      - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                    - link "#" [ref=e3942] [cursor=pointer]:
+                      - /url: "#page-set-default-timeout-option-timeout"
+                  - paragraph [ref=e3943]:
+                    - text: Maximum time in milliseconds. Pass
+                    - code [ref=e3944]: "0"
+                    - text: to disable timeout.
+              - separator [ref=e3945]
+              - heading [level=3] [ref=e3946]:
+                - text: setExtraHTTPHeaders
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e4219]:
+                - listitem [ref=e4227]:
+                  - list [ref=e4234]:
+                    - listitem [ref=e4235]:
+                      ...
+                      - paragraph [ref=e4239]: Receives the event data and resolves to truthy value when the waiting should resolve.
+                    - listitem [ref=e4240]:
+                      - paragraph [ref=e4241]:
+                        - code [ref=e4242]: timeout
+                        - link "number" [ref=e4243] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e4244]: (optional)
+                      - paragraph [ref=e4245]:
+                        - text: Maximum time to wait for in milliseconds. Defaults to
+                        - code [ref=e4246]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e4247]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e4248] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e4249] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                  - paragraph [ref=e4250]: Either a predicate that receives an event or an options object. Optional.
+                - listitem [ref=e4251]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e4219]:
+                - listitem [ref=e4251]:
+                  - list [ref=e4256]:
+                    - listitem [ref=e4264]:
+                      - paragraph [ref=e4270]:
+                        - link [ref=e4271] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e4272]: AbortSignal
+                        - text: . If the signal is aborted, the waiting will be aborted and the operation will throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e4273] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ; pass
+                        - code [ref=e4274]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+              - paragraph [ref=e4275]:
+                - strong [ref=e4276]: Returns
+              - list [ref=e4277]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e4315]:
+                - listitem [ref=e4331]:
+                  - list [ref=e4336]:
+                    - listitem [ref=e4350]:
+                      - paragraph [ref=e4356]:
+                        - link [ref=e4357] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e4358]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e4359] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e4360] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e4361]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e4362]:
+                      - paragraph [ref=e4363]:
+                        - code [ref=e4364]: timeout
+                        - link "number" [ref=e4365] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e4366]: (optional)
+                        - link "#" [ref=e4367] [cursor=pointer]:
+                          - /url: "#page-wait-for-function-option-timeout"
+                      - paragraph [ref=e4368]:
+                        - text: Maximum time to wait for in milliseconds. Defaults to
+                        - code [ref=e4369]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e4370]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e4371] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e4372] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e4373]:
+                - strong [ref=e4374]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e4413]:
+                - listitem [ref=e4432]:
+                  - list [ref=e4437]:
+                    - listitem [ref=e4438]:
+                      - paragraph [ref=e4444]:
+                        - link [ref=e4445] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e4446]: AbortSignal
+                        - text: . If the signal is aborted, the waiting will be aborted and the operation will throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e4447] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ; pass
+                        - code [ref=e4448]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e4449]:
+                      - paragraph [ref=e4450]:
+                        - code [ref=e4451]: timeout
+                        - link "number" [ref=e4452] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e4453]: (optional)
+                        - link "#" [ref=e4454] [cursor=pointer]:
+                          - /url: "#page-wait-for-load-state-option-timeout"
+                      - paragraph [ref=e4455]:
+                        - text: Maximum operation time in milliseconds. Defaults to
+                        - code [ref=e4456]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e4457]: navigationTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultNavigationTimeout()" [ref=e4458] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-navigation-timeout
+                        - text: ","
+                        - link "browserContext.setDefaultTimeout()" [ref=e4459] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ","
+                        - link "page.setDefaultNavigationTimeout()" [ref=e4460] [cursor=pointer]:
+                          - /url: "#page-set-default-navigation-timeout"
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e4461] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e4462]:
+                - strong [ref=e4463]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e4493]:
+                - listitem [ref=e4510]:
+                  - list [ref=e4515]:
+                    - listitem [ref=e4516]:
+                      - paragraph [ref=e4522]:
+                        - link [ref=e4523] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e4524]: AbortSignal
+                        - text: . If the signal is aborted, the waiting will be aborted and the operation will throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e4525] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ; pass
+                        - code [ref=e4526]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e4527]:
+                      - paragraph [ref=e4528]:
+                        - code [ref=e4529]: timeout
+                        - link "number" [ref=e4530] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e4531]: (optional)
+                        - link "#" [ref=e4532] [cursor=pointer]:
+                          - /url: "#page-wait-for-request-option-timeout"
+                      - paragraph [ref=e4533]:
+                        - text: Maximum wait time in milliseconds, defaults to 30 seconds, pass
+                        - code [ref=e4534]: "0"
+                        - text: to disable the timeout. The default value can be changed by using the
+                        - link "page.setDefaultTimeout()" [ref=e4535] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: method.
+              - paragraph [ref=e4536]:
+                - strong [ref=e4537]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e4568]:
+                - listitem [ref=e4585]:
+                  - list [ref=e4590]:
+                    - listitem [ref=e4591]:
+                      - paragraph [ref=e4597]:
+                        - link [ref=e4598] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e4599]: AbortSignal
+                        - text: . If the signal is aborted, the waiting will be aborted and the operation will throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e4600] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ; pass
+                        - code [ref=e4601]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e4602]:
+                      - paragraph [ref=e4603]:
+                        - code [ref=e4604]: timeout
+                        - link "number" [ref=e4605] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e4606]: (optional)
+                        - link "#" [ref=e4607] [cursor=pointer]:
+                          - /url: "#page-wait-for-response-option-timeout"
+                      - paragraph [ref=e4608]:
+                        - text: Maximum wait time in milliseconds, defaults to 30 seconds, pass
+                        - code [ref=e4609]: "0"
+                        - text: to disable the timeout. The default value can be changed by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e4610] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e4611] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e4612]:
+                - strong [ref=e4613]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e4633]:
+                - listitem [ref=e4646]:
+                  - list [ref=e4651]:
+                    - listitem [ref=e4652]:
+                      - paragraph [ref=e4658]:
+                        - link [ref=e4659] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e4660]: AbortSignal
+                        - text: . If the signal is aborted, the waiting will be aborted and the operation will throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e4661] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ; pass
+                        - code [ref=e4662]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e4663]:
+                      - paragraph [ref=e4664]:
+                        - code [ref=e4665]: timeout
+                        - link "number" [ref=e4666] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e4667]: (optional)
+                        - link "#" [ref=e4668] [cursor=pointer]:
+                          - /url: "#page-wait-for-url-option-timeout"
+                      - paragraph [ref=e4669]:
+                        - text: Maximum operation time in milliseconds. Defaults to
+                        - code [ref=e4670]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e4671]: navigationTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultNavigationTimeout()" [ref=e4672] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-navigation-timeout
+                        - text: ","
+                        - link "browserContext.setDefaultTimeout()" [ref=e4673] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ","
+                        - link "page.setDefaultNavigationTimeout()" [ref=e4674] [cursor=pointer]:
+                          - /url: "#page-set-default-navigation-timeout"
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e4675] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e4676]:
+                      - paragraph [ref=e4677]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e5610]:
+                ...
+                - listitem [ref=e5620]: Ensure that the element is now checked. If not, this method throws.
+              - paragraph [ref=e5621]:
+                - text: When all steps combined have not finished during the specified
+                - link "timeout" [ref=e5622] [cursor=pointer]:
+                  - /url: "#page-check-option-timeout"
+                - text: ", this method throws a"
+                - link "TimeoutError" [ref=e5623] [cursor=pointer]:
+                  - /url: /docs/api/class-timeouterror
+                - text: . Passing zero timeout disables this.
+              - paragraph [ref=e5624]:
+                - strong [ref=e5625]: Usage
+              - generic [ref=e11036]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e5634]:
+                - listitem [ref=e5641]:
+                  - list [ref=e5646]:
+                    - listitem [ref=e5694]:
+                      - paragraph [ref=e5700]:
+                        - link [ref=e5701] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e5702]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e5703] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e5704] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e5705]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e5706]:
+                      - paragraph [ref=e5707]:
+                        - code [ref=e5708]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e5634]:
+                - listitem [ref=e5641]:
+                  - list [ref=e5646]:
+                    - listitem [ref=e5706]:
+                      ...
+                      - paragraph [ref=e5712]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e5713]:
+                      - paragraph [ref=e5714]:
+                        - code [ref=e5715]: timeout
+                        - link "number" [ref=e5716] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e5717]: (optional)
+                        - link "#" [ref=e5718] [cursor=pointer]:
+                          - /url: "#page-check-option-timeout"
+                      - paragraph [ref=e5719]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e5720]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e5721]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e5722] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e5723] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e5724]:
+                      - paragraph [ref=e5725]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e5754]:
+                ...
+                - listitem [ref=e5764]:
+                  ...
+                  - text: option is set.
+              - paragraph [ref=e5766]:
+                - text: When all steps combined have not finished during the specified
+                - link "timeout" [ref=e5767] [cursor=pointer]:
+                  - /url: "#page-click-option-timeout"
+                - text: ", this method throws a"
+                - link "TimeoutError" [ref=e5768] [cursor=pointer]:
+                  - /url: /docs/api/class-timeouterror
+                - text: . Passing zero timeout disables this.
+              - paragraph [ref=e5769]:
+                - strong [ref=e5770]: Usage
+              - generic [ref=e11049]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e5779]:
+                - listitem [ref=e5786]:
+                  - list [ref=e5791]:
+                    - listitem [ref=e5872]:
+                      - paragraph [ref=e5878]:
+                        - link [ref=e5879] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e5880]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e5881] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e5882] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e5883]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e5884]:
+                      - paragraph [ref=e5885]:
+                        - code [ref=e5886]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e5779]:
+                - listitem [ref=e5786]:
+                  - list [ref=e5791]:
+                    - listitem [ref=e5884]:
+                      ...
+                      - paragraph [ref=e5890]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e5891]:
+                      - paragraph [ref=e5892]:
+                        - code [ref=e5893]: timeout
+                        - link "number" [ref=e5894] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e5895]: (optional)
+                        - link "#" [ref=e5896] [cursor=pointer]:
+                          - /url: "#page-click-option-timeout"
+                      - paragraph [ref=e5897]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e5898]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e5899]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e5900] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e5901] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e5902]:
+                      - paragraph [ref=e5903]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e5934]:
+                ...
+                - listitem [ref=e5941]:
+                  ...
+                  - text: .
+              - paragraph [ref=e5944]:
+                - text: When all steps combined have not finished during the specified
+                - link "timeout" [ref=e5945] [cursor=pointer]:
+                  - /url: "#page-dblclick-option-timeout"
+                - text: ", this method throws a"
+                - link "TimeoutError" [ref=e5946] [cursor=pointer]:
+                  - /url: /docs/api/class-timeouterror
+                - text: . Passing zero timeout disables this.
+              - generic [ref=e5947]:
+                - generic [ref=e5948]: note
+                - paragraph [ref=e5953]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e5967]:
+                - listitem [ref=e5974]:
+                  - list [ref=e5979]:
+                    - listitem [ref=e6050]:
+                      - paragraph [ref=e6056]:
+                        - link [ref=e6057] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6058]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6059] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6060] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6061]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6062]:
+                      - paragraph [ref=e6063]:
+                        - code [ref=e6064]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e5967]:
+                - listitem [ref=e5974]:
+                  - list [ref=e5979]:
+                    - listitem [ref=e6062]:
+                      ...
+                      - paragraph [ref=e6068]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e6069]:
+                      - paragraph [ref=e6070]:
+                        - code [ref=e6071]: timeout
+                        - link "number" [ref=e6072] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e6073]: (optional)
+                        - link "#" [ref=e6074] [cursor=pointer]:
+                          - /url: "#page-dblclick-option-timeout"
+                      - paragraph [ref=e6075]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e6076]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e6077]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e6078] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6079] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e6080]:
+                      - paragraph [ref=e6081]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6160]:
+                - listitem [ref=e6182]:
+                  - list [ref=e6187]:
+                    - listitem [ref=e6188]:
+                      - paragraph [ref=e6194]:
+                        - link [ref=e6195] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6196]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6197] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6198] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6199]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6200]:
+                      - paragraph [ref=e6201]:
+                        - code [ref=e6202]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6160]:
+                - listitem [ref=e6182]:
+                  - list [ref=e6187]:
+                    - listitem [ref=e6200]:
+                      ...
+                      - paragraph [ref=e6206]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e6207]:
+                      - paragraph [ref=e6208]:
+                        - code [ref=e6209]: timeout
+                        - link "number" [ref=e6210] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e6211]: (optional)
+                        - link "#" [ref=e6212] [cursor=pointer]:
+                          - /url: "#page-dispatch-event-option-timeout"
+                      - paragraph [ref=e6213]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e6214]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e6215]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e6216] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6217] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e6218]:
+                - strong [ref=e6219]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6259]:
+                - listitem [ref=e6275]:
+                  - list [ref=e6280]:
+                    - listitem [ref=e6304]:
+                      - paragraph [ref=e6310]:
+                        - link [ref=e6311] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6312]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6313] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6314] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6315]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6316]:
+                      - paragraph [ref=e6317]:
+                        - code [ref=e6318]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6259]:
+                - listitem [ref=e6275]:
+                  - list [ref=e6280]:
+                    - listitem [ref=e6316]:
+                      ...
+                      - paragraph [ref=e6322]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e6323]:
+                      - paragraph [ref=e6324]:
+                        - code [ref=e6325]: timeout
+                        - link "number" [ref=e6326] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e6327]: (optional)
+                        - link "#" [ref=e6328] [cursor=pointer]:
+                          - /url: "#page-fill-option-timeout"
+                      - paragraph [ref=e6329]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e6330]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e6331]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e6332] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6333] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e6334]:
+                - strong [ref=e6335]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6366]:
+                - listitem [ref=e6373]:
+                  - list [ref=e6378]:
+                    - listitem [ref=e6379]:
+                      - paragraph [ref=e6385]:
+                        - link [ref=e6386] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6387]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6388] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6389] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6390]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6391]:
+                      - paragraph [ref=e6392]:
+                        - code [ref=e6393]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6366]:
+                - listitem [ref=e6373]:
+                  - list [ref=e6378]:
+                    - listitem [ref=e6391]:
+                      ...
+                      - paragraph [ref=e6397]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e6398]:
+                      - paragraph [ref=e6399]:
+                        - code [ref=e6400]: timeout
+                        - link "number" [ref=e6401] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e6402]: (optional)
+                        - link "#" [ref=e6403] [cursor=pointer]:
+                          - /url: "#page-focus-option-timeout"
+                      - paragraph [ref=e6404]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e6405]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e6406]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e6407] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6408] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e6409]:
+                - strong [ref=e6410]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6439]:
+                - listitem [ref=e6452]:
+                  - list [ref=e6457]:
+                    - listitem [ref=e6458]:
+                      - paragraph [ref=e6464]:
+                        - link [ref=e6465] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6466]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6467] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6468] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6469]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6470]:
+                      - paragraph [ref=e6471]:
+                        - code [ref=e6472]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6439]:
+                - listitem [ref=e6452]:
+                  - list [ref=e6457]:
+                    - listitem [ref=e6470]:
+                      ...
+                      - paragraph [ref=e6476]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e6477]:
+                      - paragraph [ref=e6478]:
+                        - code [ref=e6479]: timeout
+                        - link "number" [ref=e6480] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e6481]: (optional)
+                        - link "#" [ref=e6482] [cursor=pointer]:
+                          - /url: "#page-get-attribute-option-timeout"
+                      - paragraph [ref=e6483]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e6484]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e6485]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e6486] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6487] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e6488]:
+                - strong [ref=e6489]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6510]:
+                ...
+                - listitem [ref=e6517]:
+                  ...
+                  - text: .
+              - paragraph [ref=e6520]:
+                - text: When all steps combined have not finished during the specified
+                - link "timeout" [ref=e6521] [cursor=pointer]:
+                  - /url: "#page-hover-option-timeout"
+                - text: ", this method throws a"
+                - link "TimeoutError" [ref=e6522] [cursor=pointer]:
+                  - /url: /docs/api/class-timeouterror
+                - text: . Passing zero timeout disables this.
+              - paragraph [ref=e6523]:
+                - strong [ref=e6524]: Usage
+              - generic [ref=e11140]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6533]:
+                - listitem [ref=e6540]:
+                  - list [ref=e6545]:
+                    - listitem [ref=e6600]:
+                      - paragraph [ref=e6606]:
+                        - link [ref=e6607] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6608]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6609] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6610] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6611]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6612]:
+                      - paragraph [ref=e6613]:
+                        - code [ref=e6614]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6533]:
+                - listitem [ref=e6540]:
+                  - list [ref=e6545]:
+                    - listitem [ref=e6612]:
+                      ...
+                      - paragraph [ref=e6618]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e6619]:
+                      - paragraph [ref=e6620]:
+                        - code [ref=e6621]: timeout
+                        - link "number" [ref=e6622] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e6623]: (optional)
+                        - link "#" [ref=e6624] [cursor=pointer]:
+                          - /url: "#page-hover-option-timeout"
+                      - paragraph [ref=e6625]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e6626]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e6627]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e6628] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6629] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e6630]:
+                      - paragraph [ref=e6631]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6672]:
+                - listitem [ref=e6679]:
+                  - list [ref=e6684]:
+                    - listitem [ref=e6685]:
+                      - paragraph [ref=e6691]:
+                        - link [ref=e6692] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6693]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6694] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6695] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6696]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6697]:
+                      - paragraph [ref=e6698]:
+                        - code [ref=e6699]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6672]:
+                - listitem [ref=e6679]:
+                  - list [ref=e6684]:
+                    - listitem [ref=e6697]:
+                      ...
+                      - paragraph [ref=e6703]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e6704]:
+                      - paragraph [ref=e6705]:
+                        - code [ref=e6706]: timeout
+                        - link "number" [ref=e6707] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e6708]: (optional)
+                        - link "#" [ref=e6709] [cursor=pointer]:
+                          - /url: "#page-inner-html-option-timeout"
+                      - paragraph [ref=e6710]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e6711]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e6712]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e6713] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6714] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e6715]:
+                - strong [ref=e6716]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6746]:
+                - listitem [ref=e6753]:
+                  - list [ref=e6758]:
+                    - listitem [ref=e6759]:
+                      - paragraph [ref=e6765]:
+                        - link [ref=e6766] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6767]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6768] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6769] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6770]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6771]:
+                      - paragraph [ref=e6772]:
+                        - code [ref=e6773]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6746]:
+                - listitem [ref=e6753]:
+                  - list [ref=e6758]:
+                    - listitem [ref=e6771]:
+                      ...
+                      - paragraph [ref=e6777]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e6778]:
+                      - paragraph [ref=e6779]:
+                        - code [ref=e6780]: timeout
+                        - link "number" [ref=e6781] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e6782]: (optional)
+                        - link "#" [ref=e6783] [cursor=pointer]:
+                          - /url: "#page-inner-text-option-timeout"
+                      - paragraph [ref=e6784]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e6785]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e6786]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e6787] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6788] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e6789]:
+                - strong [ref=e6790]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6826]:
+                - listitem [ref=e6833]:
+                  - list [ref=e6838]:
+                    - listitem [ref=e6839]:
+                      - paragraph [ref=e6845]:
+                        - link [ref=e6846] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6847]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6848] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6849] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6850]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6851]:
+                      - paragraph [ref=e6852]:
+                        - code [ref=e6853]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6826]:
+                - listitem [ref=e6833]:
+                  - list [ref=e6838]:
+                    - listitem [ref=e6851]:
+                      ...
+                      - paragraph [ref=e6857]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e6858]:
+                      - paragraph [ref=e6859]:
+                        - code [ref=e6860]: timeout
+                        - link "number" [ref=e6861] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e6862]: (optional)
+                        - link "#" [ref=e6863] [cursor=pointer]:
+                          - /url: "#page-input-value-option-timeout"
+                      - paragraph [ref=e6864]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e6865]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e6866]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e6867] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6868] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e6869]:
+                - strong [ref=e6870]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6899]:
+                - listitem [ref=e6906]:
+                  - list [ref=e6911]:
+                    - listitem [ref=e6912]:
+                      - paragraph [ref=e6918]:
+                        - link [ref=e6919] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6920]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6921] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6922] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6923]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6924]:
+                      - paragraph [ref=e6925]:
+                        - code [ref=e6926]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6899]:
+                - listitem [ref=e6906]:
+                  - list [ref=e6911]:
+                    - listitem [ref=e6924]:
+                      ...
+                      - paragraph [ref=e6930]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e6931]:
+                      - paragraph [ref=e6932]:
+                        - code [ref=e6933]: timeout
+                        - link "number" [ref=e6934] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e6935]: (optional)
+                        - link "#" [ref=e6936] [cursor=pointer]:
+                          - /url: "#page-is-checked-option-timeout"
+                      - paragraph [ref=e6937]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e6938]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e6939]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e6940] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6941] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e6942]:
+                - strong [ref=e6943]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6973]:
+                - listitem [ref=e6980]:
+                  - list [ref=e6985]:
+                    - listitem [ref=e6986]:
+                      - paragraph [ref=e6992]:
+                        - link [ref=e6993] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e6994]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e6995] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e6996] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e6997]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e6998]:
+                      - paragraph [ref=e6999]:
+                        - code [ref=e7000]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e6973]:
+                - listitem [ref=e6980]:
+                  - list [ref=e6985]:
+                    - listitem [ref=e6998]:
+                      ...
+                      - paragraph [ref=e7004]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e7005]:
+                      - paragraph [ref=e7006]:
+                        - code [ref=e7007]: timeout
+                        - link "number" [ref=e7008] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e7009]: (optional)
+                        - link "#" [ref=e7010] [cursor=pointer]:
+                          - /url: "#page-is-disabled-option-timeout"
+                      - paragraph [ref=e7011]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e7012]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e7013]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e7014] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7015] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e7016]:
+                - strong [ref=e7017]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7047]:
+                - listitem [ref=e7054]:
+                  - list [ref=e7059]:
+                    - listitem [ref=e7060]:
+                      - paragraph [ref=e7066]:
+                        - link [ref=e7067] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e7068]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e7069] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7070] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e7071]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e7072]:
+                      - paragraph [ref=e7073]:
+                        - code [ref=e7074]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7047]:
+                - listitem [ref=e7054]:
+                  - list [ref=e7059]:
+                    - listitem [ref=e7072]:
+                      ...
+                      - paragraph [ref=e7078]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e7079]:
+                      - paragraph [ref=e7080]:
+                        - code [ref=e7081]: timeout
+                        - link "number" [ref=e7082] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e7083]: (optional)
+                        - link "#" [ref=e7084] [cursor=pointer]:
+                          - /url: "#page-is-editable-option-timeout"
+                      - paragraph [ref=e7085]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e7086]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e7087]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e7088] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7089] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e7090]:
+                - strong [ref=e7091]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7121]:
+                - listitem [ref=e7128]:
+                  - list [ref=e7133]:
+                    - listitem [ref=e7134]:
+                      - paragraph [ref=e7140]:
+                        - link [ref=e7141] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e7142]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e7143] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7144] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e7145]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e7146]:
+                      - paragraph [ref=e7147]:
+                        - code [ref=e7148]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7121]:
+                - listitem [ref=e7128]:
+                  - list [ref=e7133]:
+                    - listitem [ref=e7146]:
+                      ...
+                      - paragraph [ref=e7152]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e7153]:
+                      - paragraph [ref=e7154]:
+                        - code [ref=e7155]: timeout
+                        - link "number" [ref=e7156] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e7157]: (optional)
+                        - link "#" [ref=e7158] [cursor=pointer]:
+                          - /url: "#page-is-enabled-option-timeout"
+                      - paragraph [ref=e7159]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e7160]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e7161]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e7162] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7163] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e7164]:
+                - strong [ref=e7165]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7196]:
+                - listitem [ref=e7203]:
+                  - list [ref=e7208]:
+                    - listitem [ref=e7209]:
+                      ...
+                      - paragraph [ref=e7215]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e7216]:
+                      - paragraph [ref=e7217]:
+                        - code [ref=e7218]: timeout
+                        - link "number" [ref=e7219] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e7220]: (optional)
+                        - link "#" [ref=e7221] [cursor=pointer]:
+                          - /url: "#page-is-hidden-option-timeout"
+                      - generic [ref=e7222]:
+                        - generic [ref=e7223]: Deprecated
+                        - paragraph [ref=e7228]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7262]:
+                - listitem [ref=e7269]:
+                  - list [ref=e7274]:
+                    - listitem [ref=e7275]:
+                      ...
+                      - paragraph [ref=e7281]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e7282]:
+                      - paragraph [ref=e7283]:
+                        - code [ref=e7284]: timeout
+                        - link "number" [ref=e7285] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e7286]: (optional)
+                        - link "#" [ref=e7287] [cursor=pointer]:
+                          - /url: "#page-is-visible-option-timeout"
+                      - generic [ref=e7288]:
+                        - generic [ref=e7289]: Deprecated
+                        - paragraph [ref=e7294]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7385]:
+                - listitem [ref=e7400]:
+                  - list [ref=e7405]:
+                    - listitem [ref=e7431]:
+                      - paragraph [ref=e7437]:
+                        - link [ref=e7438] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e7439]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e7440] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7441] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e7442]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e7443]:
+                      - paragraph [ref=e7444]:
+                        - code [ref=e7445]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7385]:
+                - listitem [ref=e7400]:
+                  - list [ref=e7405]:
+                    - listitem [ref=e7443]:
+                      ...
+                      - paragraph [ref=e7449]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e7450]:
+                      - paragraph [ref=e7451]:
+                        - code [ref=e7452]: timeout
+                        - link "number" [ref=e7453] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e7454]: (optional)
+                        - link "#" [ref=e7455] [cursor=pointer]:
+                          - /url: "#page-press-option-timeout"
+                      - paragraph [ref=e7456]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e7457]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e7458]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e7459] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7460] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e7461]:
+                - strong [ref=e7462]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7509]:
+                - listitem [ref=e7554]:
+                  - list [ref=e7559]:
+                    - listitem [ref=e7583]:
+                      - paragraph [ref=e7589]:
+                        - link [ref=e7590] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e7591]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e7592] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7593] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e7594]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e7595]:
+                      - paragraph [ref=e7596]:
+                        - code [ref=e7597]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7509]:
+                - listitem [ref=e7554]:
+                  - list [ref=e7559]:
+                    - listitem [ref=e7595]:
+                      ...
+                      - paragraph [ref=e7601]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e7602]:
+                      - paragraph [ref=e7603]:
+                        - code [ref=e7604]: timeout
+                        - link "number" [ref=e7605] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e7606]: (optional)
+                        - link "#" [ref=e7607] [cursor=pointer]:
+                          - /url: "#page-select-option-option-timeout"
+                      - paragraph [ref=e7608]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e7609]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e7610]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e7611] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7612] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e7613]:
+                - strong [ref=e7614]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7635]:
+                ...
+                - listitem [ref=e7646]: Ensure that the element is now checked or unchecked. If not, this method throws.
+              - paragraph [ref=e7647]:
+                - text: When all steps combined have not finished during the specified
+                - link "timeout" [ref=e7648] [cursor=pointer]:
+                  - /url: "#page-set-checked-option-timeout"
+                - text: ", this method throws a"
+                - link "TimeoutError" [ref=e7649] [cursor=pointer]:
+                  - /url: /docs/api/class-timeouterror
+                - text: . Passing zero timeout disables this.
+              - paragraph [ref=e7650]:
+                - strong [ref=e7651]: Usage
+              - generic [ref=e11310]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7660]:
+                - listitem [ref=e7673]:
+                  - list [ref=e7678]:
+                    - listitem [ref=e7726]:
+                      - paragraph [ref=e7732]:
+                        - link [ref=e7733] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e7734]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e7735] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7736] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e7737]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e7738]:
+                      - paragraph [ref=e7739]:
+                        - code [ref=e7740]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7660]:
+                - listitem [ref=e7673]:
+                  - list [ref=e7678]:
+                    - listitem [ref=e7738]:
+                      ...
+                      - paragraph [ref=e7744]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e7745]:
+                      - paragraph [ref=e7746]:
+                        - code [ref=e7747]: timeout
+                        - link "number" [ref=e7748] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e7749]: (optional)
+                        - link "#" [ref=e7750] [cursor=pointer]:
+                          - /url: "#page-set-checked-option-timeout"
+                      - paragraph [ref=e7751]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e7752]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e7753]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e7754] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7755] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e7756]:
+                      - paragraph [ref=e7757]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7802]:
+                - listitem [ref=e7835]:
+                  - list [ref=e7840]:
+                    - listitem [ref=e7855]:
+                      - paragraph [ref=e7861]:
+                        - link [ref=e7862] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e7863]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e7864] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7865] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e7866]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e7867]:
+                      - paragraph [ref=e7868]:
+                        - code [ref=e7869]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7802]:
+                - listitem [ref=e7835]:
+                  - list [ref=e7840]:
+                    - listitem [ref=e7867]:
+                      ...
+                      - paragraph [ref=e7873]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e7874]:
+                      - paragraph [ref=e7875]:
+                        - code [ref=e7876]: timeout
+                        - link "number" [ref=e7877] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e7878]: (optional)
+                        - link "#" [ref=e7879] [cursor=pointer]:
+                          - /url: "#page-set-input-files-option-timeout"
+                      - paragraph [ref=e7880]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e7881]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e7882]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e7883] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e7884] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e7885]:
+                - strong [ref=e7886]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7906]:
+                ...
+                - listitem [ref=e7913]:
+                  ...
+                  - text: .
+              - paragraph [ref=e7916]:
+                - text: When all steps combined have not finished during the specified
+                - link "timeout" [ref=e7917] [cursor=pointer]:
+                  - /url: "#page-tap-option-timeout"
+                - text: ", this method throws a"
+                - link "TimeoutError" [ref=e7918] [cursor=pointer]:
+                  - /url: /docs/api/class-timeouterror
+                - text: . Passing zero timeout disables this.
+              - generic [ref=e7919]:
+                - generic [ref=e7920]: note
+                - paragraph [ref=e7925]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7938]:
+                - listitem [ref=e7945]:
+                  - list [ref=e7950]:
+                    - listitem [ref=e8005]:
+                      - paragraph [ref=e8011]:
+                        - link [ref=e8012] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e8013]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e8014] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8015] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e8016]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e8017]:
+                      - paragraph [ref=e8018]:
+                        - code [ref=e8019]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e7938]:
+                - listitem [ref=e7945]:
+                  - list [ref=e7950]:
+                    - listitem [ref=e8017]:
+                      ...
+                      - paragraph [ref=e8023]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e8024]:
+                      - paragraph [ref=e8025]:
+                        - code [ref=e8026]: timeout
+                        - link "number" [ref=e8027] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e8028]: (optional)
+                        - link "#" [ref=e8029] [cursor=pointer]:
+                          - /url: "#page-tap-option-timeout"
+                      - paragraph [ref=e8030]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e8031]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e8032]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e8033] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8034] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e8035]:
+                      - paragraph [ref=e8036]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8077]:
+                - listitem [ref=e8084]:
+                  - list [ref=e8089]:
+                    - listitem [ref=e8090]:
+                      - paragraph [ref=e8096]:
+                        - link [ref=e8097] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e8098]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e8099] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8100] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e8101]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e8102]:
+                      - paragraph [ref=e8103]:
+                        - code [ref=e8104]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8077]:
+                - listitem [ref=e8084]:
+                  - list [ref=e8089]:
+                    - listitem [ref=e8102]:
+                      ...
+                      - paragraph [ref=e8108]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e8109]:
+                      - paragraph [ref=e8110]:
+                        - code [ref=e8111]: timeout
+                        - link "number" [ref=e8112] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e8113]: (optional)
+                        - link "#" [ref=e8114] [cursor=pointer]:
+                          - /url: "#page-text-content-option-timeout"
+                      - paragraph [ref=e8115]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e8116]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e8117]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e8118] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8119] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e8120]:
+                - strong [ref=e8121]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8155]:
+                - listitem [ref=e8168]:
+                  - list [ref=e8173]:
+                    - listitem [ref=e8195]:
+                      - paragraph [ref=e8201]:
+                        - link [ref=e8202] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e8203]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e8204] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8205] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e8206]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e8207]:
+                      - paragraph [ref=e8208]:
+                        - code [ref=e8209]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8155]:
+                - listitem [ref=e8168]:
+                  - list [ref=e8173]:
+                    - listitem [ref=e8207]:
+                      ...
+                      - paragraph [ref=e8213]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e8214]:
+                      - paragraph [ref=e8215]:
+                        - code [ref=e8216]: timeout
+                        - link "number" [ref=e8217] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e8218]: (optional)
+                        - link "#" [ref=e8219] [cursor=pointer]:
+                          - /url: "#page-type-option-timeout"
+                      - paragraph [ref=e8220]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e8221]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e8222]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e8223] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8224] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e8225]:
+                - strong [ref=e8226]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8246]:
+                ...
+                - listitem [ref=e8256]: Ensure that the element is now unchecked. If not, this method throws.
+              - paragraph [ref=e8257]:
+                - text: When all steps combined have not finished during the specified
+                - link "timeout" [ref=e8258] [cursor=pointer]:
+                  - /url: "#page-uncheck-option-timeout"
+                - text: ", this method throws a"
+                - link "TimeoutError" [ref=e8259] [cursor=pointer]:
+                  - /url: /docs/api/class-timeouterror
+                - text: . Passing zero timeout disables this.
+              - paragraph [ref=e8260]:
+                - strong [ref=e8261]: Usage
+              - generic [ref=e11362]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8270]:
+                - listitem [ref=e8277]:
+                  - list [ref=e8282]:
+                    - listitem [ref=e8330]:
+                      - paragraph [ref=e8336]:
+                        - link [ref=e8337] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e8338]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e8339] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8340] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e8341]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e8342]:
+                      - paragraph [ref=e8343]:
+                        - code [ref=e8344]: strict
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8270]:
+                - listitem [ref=e8277]:
+                  - list [ref=e8282]:
+                    - listitem [ref=e8342]:
+                      ...
+                      - paragraph [ref=e8348]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e8349]:
+                      - paragraph [ref=e8350]:
+                        - code [ref=e8351]: timeout
+                        - link "number" [ref=e8352] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e8353]: (optional)
+                        - link "#" [ref=e8354] [cursor=pointer]:
+                          - /url: "#page-uncheck-option-timeout"
+                      - paragraph [ref=e8355]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e8356]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e8357]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e8358] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8359] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e8360]:
+                      - paragraph [ref=e8361]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - paragraph [ref=e8391]:
+                - text: This resolves when the page navigates to a new URL or reloads. It is useful for when you run code which will indirectly cause the page to navigate. e.g. The click target has an
+                - code [ref=e8392]: onclick
+                - text: handler that triggers navigation from a
+                - code [ref=e8393]: setTimeout
+                - text: ". Consider this example:"
+              - generic [ref=e11375]:
+                - code [ref=e11377]:
+                  - generic [ref=e11378]: // Start waiting for navigation before clicking. Note no await.
+                  - generic [ref=e11379]: const navigationPromise = page.waitForNavigation();
+                  - generic [ref=e11380]: await page.getByText('Navigate after timeout').click();
+                  - generic [ref=e11381]: await navigationPromise;
+                - button "Copy code to clipboard" [ref=e11383] [cursor=pointer]
+              - generic [ref=e8402]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8412]:
+                - listitem [ref=e8413]:
+                  - list [ref=e8417]:
+                    - listitem [ref=e8418]:
+                      - paragraph [ref=e8424]:
+                        - link [ref=e8425] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e8426]: AbortSignal
+                        - text: . If the signal is aborted, the waiting will be aborted and the operation will throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e8427] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ; pass
+                        - code [ref=e8428]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e8429]:
+                      - paragraph [ref=e8430]:
+                        - code [ref=e8431]: timeout
+                        - link "number" [ref=e8432] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e8433]: (optional)
+                        - link "#" [ref=e8434] [cursor=pointer]:
+                          - /url: "#page-wait-for-navigation-option-timeout"
+                      - paragraph [ref=e8435]:
+                        - text: Maximum operation time in milliseconds. Defaults to
+                        - code [ref=e8436]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e8437]: navigationTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultNavigationTimeout()" [ref=e8438] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-navigation-timeout
+                        - text: ","
+                        - link "browserContext.setDefaultTimeout()" [ref=e8439] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: ","
+                        - link "page.setDefaultNavigationTimeout()" [ref=e8440] [cursor=pointer]:
+                          - /url: "#page-set-default-navigation-timeout"
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8441] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+                    - listitem [ref=e8442]:
+                      - paragraph [ref=e8443]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - paragraph [ref=e8508]:
+                - link "selector" [ref=e8511] [cursor=pointer]:
+                  - /url: "#page-wait-for-selector-option-selector"
+                - text: already satisfies the condition, the method will return immediately. If the selector doesn't satisfy the condition for the
+                - link "timeout" [ref=e8512] [cursor=pointer]:
+                  - /url: "#page-wait-for-selector-option-timeout"
+                - text: milliseconds, the function will throw.
+              - paragraph [ref=e8513]:
+                - strong [ref=e8514]: Usage
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8534]:
+                - listitem [ref=e8541]:
+                  - list [ref=e8546]:
+                    - listitem [ref=e8547]:
+                      - paragraph [ref=e8553]:
+                        - link [ref=e8554] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal
+                          - code [ref=e8555]: AbortSignal
+                        - text: . If the signal is aborted, the operation will be aborted and throw an error. Note that providing a signal does not disable the default timeout, which can be changed using
+                        - link "browserContext.setDefaultTimeout()" [ref=e8556] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8557] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: ; pass
+                        - code [ref=e8558]: "timeout: 0"
+                        - text: to disable the timeout entirely.
+                    - listitem [ref=e8559]:
+                      - paragraph [ref=e8560]:
+                        - code [ref=e8561]: state
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8534]:
+                - listitem [ref=e8541]:
+                  - list [ref=e8546]:
+                    - listitem [ref=e8579]:
+                      ...
+                      - paragraph [ref=e8585]: When true, the call requires selector to resolve to a single element. If given selector resolves to more than one element, the call throws an exception.
+                    - listitem [ref=e8586]:
+                      - paragraph [ref=e8587]:
+                        - code [ref=e8588]: timeout
+                        - link "number" [ref=e8589] [cursor=pointer]:
+                          - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                        - emphasis [ref=e8590]: (optional)
+                        - link "#" [ref=e8591] [cursor=pointer]:
+                          - /url: "#page-wait-for-selector-option-timeout"
+                      - paragraph [ref=e8592]:
+                        - text: Maximum time in milliseconds. Defaults to
+                        - code [ref=e8593]: "0"
+                        - text: "- no timeout. The default value can be changed via"
+                        - code [ref=e8594]: actionTimeout
+                        - text: option in the config, or by using the
+                        - link "browserContext.setDefaultTimeout()" [ref=e8595] [cursor=pointer]:
+                          - /url: /docs/api/class-browsercontext#browser-context-set-default-timeout
+                        - text: or
+                        - link "page.setDefaultTimeout()" [ref=e8596] [cursor=pointer]:
+                          - /url: "#page-set-default-timeout"
+                        - text: methods.
+              - paragraph [ref=e8597]:
+                - strong [ref=e8598]: Returns
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8599]:
+                - listitem [ref=e8600]:
+                  ...
+                  - link "#" [ref=e8604] [cursor=pointer]:
+                    - /url: "#page-wait-for-selector-return"
+              - separator [ref=e8605]
+              - heading [level=3] [ref=e8606]:
+                - text: waitForTimeout
+                - link "Direct link to waitForTimeout" [ref=e8607] [cursor=pointer]:
+                  - /url: "#page-wait-for-timeout"
+                  - text: "#"
+              - text: Added before v1.9
+              - generic [ref=e8608]:
+                - generic [ref=e8609]: Discouraged
+                - paragraph [ref=e8614]:
+                  - text: Never wait for timeout in production. Tests that wait for time are inherently flaky. Use
+                  - link "Locator" [ref=e8615] [cursor=pointer]:
+                    - /url: /docs/api/class-locator
+                  - text: actions and web assertions that wait automatically.
+              - paragraph [ref=e8616]:
+                - text: Waits for the given
+                - link "timeout" [ref=e8617] [cursor=pointer]:
+                  - /url: "#page-wait-for-timeout-option-timeout"
+                - text: in milliseconds.
+              - paragraph [ref=e8618]:
+                - text: Note that
+                - code [ref=e8619]: page.waitForTimeout()
+                - text: should only be used for debugging. Tests using the timer in production are going to be flaky. Use signals such as network events, selectors becoming visible and others instead.
+              - paragraph [ref=e8620]:
+                - strong [ref=e8621]: Usage
+              - generic [ref=e11413]:
+                - code [ref=e11415]:
+                  - generic [ref=e11416]: // wait for 1 second
+                  - generic [ref=e11417]: await page.waitForTimeout(1000);
+                - button "Copy code to clipboard" [ref=e11419] [cursor=pointer]
+              - paragraph [ref=e8628]:
+                - strong [ref=e8629]: Arguments
+              - list [ref=e8630]:
+                - listitem [ref=e8631]:
+                  - paragraph [ref=e8632]:
+                    - code [ref=e8633]: timeout
+                    - link "number" [ref=e8634] [cursor=pointer]:
+                      - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type
+                    - link "#" [ref=e8635] [cursor=pointer]:
+                      - /url: "#page-wait-for-timeout-option-timeout"
+                  - paragraph [ref=e8636]: A timeout to wait for
+              - paragraph [ref=e8637]:
+                - strong [ref=e8638]: Returns
+              - list [ref=e8639]:
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e8639]:
+                - listitem [ref=e8640]:
+                  - link "void" [ref=e8642] [cursor=pointer]:
+                    - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined
+                  - text: ">"
+                  - link "#" [ref=e8643] [cursor=pointer]:
+                    - /url: "#page-wait-for-timeout-return"
+          - navigation "Docs pages" [ref=e8644]:
+            - link "Previous « Mouse" [ref=e8645] [cursor=pointer]:
+              - /url: /docs/api/class-mouse
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - list [ref=e8653]:
+          - listitem [ref=e8654]:
+            - list [ref=e8656]:
+              - listitem [ref=e8761]:
+                - link "setContent" [ref=e8762] [cursor=pointer]:
+                  - /url: "#page-set-content"
+              - listitem [ref=e8763]:
+                - link "setDefaultNavigationTimeout" [ref=e8764] [cursor=pointer]:
+                  - /url: "#page-set-default-navigation-timeout"
+              - listitem [ref=e8765]:
+                - link "setDefaultTimeout" [ref=e8766] [cursor=pointer]:
+                  - /url: "#page-set-default-timeout"
+              - listitem [ref=e8767]:
+                - link "setExtraHTTPHeaders" [ref=e8768] [cursor=pointer]:
+                  - /url: "#page-set-extra-http-headers"
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - list [ref=e8653]:
+          - listitem [ref=e8863]:
+            - list [ref=e8865]:
+              - listitem [ref=e8926]:
+                - link "waitForSelector" [ref=e8927] [cursor=pointer]:
+                  - /url: "#page-wait-for-selector"
+              - listitem [ref=e8928]:
+                - link "waitForTimeout" [ref=e8929] [cursor=pointer]:
+                  - /url: "#page-wait-for-timeout"
+  - contentinfo [ref=e8930]:
+    - generic [ref=e8931]:
+      - generic [ref=e8932]:

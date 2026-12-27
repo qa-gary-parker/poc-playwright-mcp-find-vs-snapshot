@@ -1,0 +1,737 @@
+### Page
+- Page URL: https://playwright.dev/docs/writing-tests
+- Page Title: Writing tests | Playwright
+### Snapshot r3
+```yaml
+- generic [ref=e2]:
+  - region "Skip to main content":
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#__docusaurus_skipToContent_fallback"
+  - navigation "Main" [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "Playwright logo Playwright" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Playwright logo" [ref=e9]
+          - generic [ref=e10]: Playwright
+        - link "Docs" [ref=e11] [cursor=pointer]:
+          - /url: /docs/intro
+        - link "MCP" [ref=e12] [cursor=pointer]:
+          - /url: /mcp/introduction
+        - link "CLI" [ref=e13] [cursor=pointer]:
+          - /url: /agent-cli/introduction
+        - link "API" [ref=e14] [cursor=pointer]:
+          - /url: /docs/api/class-playwright
+        - button "Node.js" [ref=e16] [cursor=pointer]
+      - generic [ref=e17]:
+        - link "GitHub repository" [ref=e18] [cursor=pointer]:
+          - /url: https://github.com/microsoft/playwright
+        - link "Discord server" [ref=e19] [cursor=pointer]:
+          - /url: https://aka.ms/playwright/discord
+        - button "Switch between dark and light mode (currently system mode)" [ref=e21] [cursor=pointer]
+        - button "Search (Meta+k)" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: Search
+          - generic [ref=e545]:
+            - generic [ref=e546]: ⌘
+            - generic [ref=e547]: K
+  - generic [ref=e33]:
+    - complementary [ref=e34]:
+      - navigation "Docs sidebar" [ref=e37]:
+        - list [ref=e38]:
+          - listitem [ref=e39]:
+            - button "Getting Started" [expanded] [ref=e548] [cursor=pointer]
+            - list [ref=e43]:
+              - listitem [ref=e44]:
+                - link "Installation" [ref=e45] [cursor=pointer]:
+                  - /url: /docs/intro
+              - listitem [ref=e47]:
+                - link "Writing tests" [ref=e48] [cursor=pointer]:
+                  - /url: ""
+              - listitem [ref=e50]:
+                - link "Generating tests" [ref=e51] [cursor=pointer]:
+                  - /url: /docs/codegen-intro
+              - listitem [ref=e53]:
+                - link "Running and debugging tests" [ref=e54] [cursor=pointer]:
+                  - /url: /docs/running-tests
+              - listitem [ref=e56]:
+                - link "Trace viewer" [ref=e57] [cursor=pointer]:
+                  - /url: /docs/trace-viewer-intro
+              - listitem [ref=e59]:
+                - link "Setting up CI" [ref=e60] [cursor=pointer]:
+                  - /url: /docs/ci-intro
+              - listitem [ref=e62]:
+                - link "VS Code" [ref=e63] [cursor=pointer]:
+                  - /url: /docs/getting-started-vscode
+          - listitem [ref=e65]:
+            - link "Release notes" [ref=e66] [cursor=pointer]:
+              - /url: /docs/release-notes
+          - listitem [ref=e68]:
+            - link "Canary releases" [ref=e69] [cursor=pointer]:
+              - /url: /docs/canary-releases
+          - listitem [ref=e71]:
+            - button "Playwright Test" [expanded] [ref=e550] [cursor=pointer]
+            - list [ref=e75]:
+              - listitem [ref=e76]:
+                - link "Agents" [ref=e77] [cursor=pointer]:
+                  - /url: /docs/test-agents
+              - listitem [ref=e79]:
+                - link "Annotations" [ref=e80] [cursor=pointer]:
+                  - /url: /docs/test-annotations
+              - listitem [ref=e82]:
+                - link "Command line" [ref=e83] [cursor=pointer]:
+                  - /url: /docs/test-cli
+              - listitem [ref=e85]:
+                - link "Configuration" [ref=e86] [cursor=pointer]:
+                  - /url: /docs/test-configuration
+              - listitem [ref=e88]:
+                - link "Configuration (use)" [ref=e89] [cursor=pointer]:
+                  - /url: /docs/test-use-options
+              - listitem [ref=e91]:
+                - link "Emulation" [ref=e92] [cursor=pointer]:
+                  - /url: /docs/emulation
+              - listitem [ref=e94]:
+                - link "Fixtures" [ref=e95] [cursor=pointer]:
+                  - /url: /docs/test-fixtures
+              - listitem [ref=e97]:
+                - link "Global setup and teardown" [ref=e98] [cursor=pointer]:
+                  - /url: /docs/test-global-setup-teardown
+              - listitem [ref=e100]:
+                - link "Parallelism" [ref=e101] [cursor=pointer]:
+                  - /url: /docs/test-parallel
+              - listitem [ref=e103]:
+                - link "Parameterize tests" [ref=e104] [cursor=pointer]:
+                  - /url: /docs/test-parameterize
+              - listitem [ref=e106]:
+                - link "Projects" [ref=e107] [cursor=pointer]:
+                  - /url: /docs/test-projects
+              - listitem [ref=e109]:
+                - link "Reporters" [ref=e110] [cursor=pointer]:
+                  - /url: /docs/test-reporters
+              - listitem [ref=e112]:
+                - link "Retries" [ref=e113] [cursor=pointer]:
+                  - /url: /docs/test-retries
+              - listitem [ref=e115]:
+                - link "Sharding" [ref=e116] [cursor=pointer]:
+                  - /url: /docs/test-sharding
+              - listitem [ref=e118]:
+                - link "Timeouts" [ref=e119] [cursor=pointer]:
+                  - /url: /docs/test-timeouts
+              - listitem [ref=e121]:
+                - link "TypeScript" [ref=e122] [cursor=pointer]:
+                  - /url: /docs/test-typescript
+              - listitem [ref=e124]:
+                - link "UI Mode" [ref=e125] [cursor=pointer]:
+                  - /url: /docs/test-ui-mode
+              - listitem [ref=e127]:
+                - link "Web server" [ref=e128] [cursor=pointer]:
+                  - /url: /docs/test-webserver
+          - listitem [ref=e130]:
+            - button "Guides" [expanded] [ref=e552] [cursor=pointer]
+            - list [ref=e134]:
+              - listitem [ref=e135]:
+                - link "Library" [ref=e136] [cursor=pointer]:
+                  - /url: /docs/library
+              - listitem [ref=e138]:
+                - link "Accessibility testing" [ref=e139] [cursor=pointer]:
+                  - /url: /docs/accessibility-testing
+              - listitem [ref=e141]:
+                - link "Actions" [ref=e142] [cursor=pointer]:
+                  - /url: /docs/input
+              - listitem [ref=e144]:
+                - link "Assertions" [ref=e145] [cursor=pointer]:
+                  - /url: /docs/test-assertions
+              - listitem [ref=e147]:
+                - link "API testing" [ref=e148] [cursor=pointer]:
+                  - /url: /docs/api-testing
+              - listitem [ref=e150]:
+                - link "Authentication" [ref=e151] [cursor=pointer]:
+                  - /url: /docs/auth
+              - listitem [ref=e153]:
+                - link "Auto-waiting" [ref=e154] [cursor=pointer]:
+                  - /url: /docs/actionability
+              - listitem [ref=e156]:
+                - link "Best Practices" [ref=e157] [cursor=pointer]:
+                  - /url: /docs/best-practices
+              - listitem [ref=e159]:
+                - link "Browsers" [ref=e160] [cursor=pointer]:
+                  - /url: /docs/browsers
+              - listitem [ref=e162]:
+                - link "Chrome extensions" [ref=e163] [cursor=pointer]:
+                  - /url: /docs/chrome-extensions
+              - listitem [ref=e165]:
+                - link "Clock" [ref=e166] [cursor=pointer]:
+                  - /url: /docs/clock
+              - listitem [ref=e168]:
+                - link "Component testing" [ref=e169] [cursor=pointer]:
+                  - /url: /docs/test-components
+              - listitem [ref=e171]:
+                - link "Debugging Tests" [ref=e172] [cursor=pointer]:
+                  - /url: /docs/debug
+              - listitem [ref=e174]:
+                - link "Dialogs" [ref=e175] [cursor=pointer]:
+                  - /url: /docs/dialogs
+              - listitem [ref=e177]:
+                - link "Downloads" [ref=e178] [cursor=pointer]:
+                  - /url: /docs/downloads
+              - listitem [ref=e180]:
+                - link "Evaluating JavaScript" [ref=e181] [cursor=pointer]:
+                  - /url: /docs/evaluating
+              - listitem [ref=e183]:
+                - link "Events" [ref=e184] [cursor=pointer]:
+                  - /url: /docs/events
+              - listitem [ref=e186]:
+                - link "Extensibility" [ref=e187] [cursor=pointer]:
+                  - /url: /docs/extensibility
+              - listitem [ref=e189]:
+                - link "Frames" [ref=e190] [cursor=pointer]:
+                  - /url: /docs/frames
+              - listitem [ref=e192]:
+                - link "Handles" [ref=e193] [cursor=pointer]:
+                  - /url: /docs/handles
+              - listitem [ref=e195]:
+                - link "Isolation" [ref=e196] [cursor=pointer]:
+                  - /url: /docs/browser-contexts
+              - listitem [ref=e198]:
+                - link "Locators" [ref=e199] [cursor=pointer]:
+                  - /url: /docs/locators
+              - listitem [ref=e201]:
+                - link "Mock APIs" [ref=e202] [cursor=pointer]:
+                  - /url: /docs/mock
+              - listitem [ref=e204]:
+                - link "Mock browser APIs" [ref=e205] [cursor=pointer]:
+                  - /url: /docs/mock-browser-apis
+              - listitem [ref=e207]:
+                - link "Navigations" [ref=e208] [cursor=pointer]:
+                  - /url: /docs/navigations
+              - listitem [ref=e210]:
+                - link "Network" [ref=e211] [cursor=pointer]:
+                  - /url: /docs/network
+              - listitem [ref=e213]:
+                - link "Other locators" [ref=e214] [cursor=pointer]:
+                  - /url: /docs/other-locators
+              - listitem [ref=e216]:
+                - link "Pages" [ref=e217] [cursor=pointer]:
+                  - /url: /docs/pages
+              - listitem [ref=e219]:
+                - link "Page object models" [ref=e220] [cursor=pointer]:
+                  - /url: /docs/pom
+              - listitem [ref=e222]:
+                - link "Screenshots" [ref=e223] [cursor=pointer]:
+                  - /url: /docs/screenshots
+              - listitem [ref=e225]:
+                - link "Service Workers" [ref=e226] [cursor=pointer]:
+                  - /url: /docs/service-workers
+              - listitem [ref=e228]:
+                - link "Snapshot testing" [ref=e229] [cursor=pointer]:
+                  - /url: /docs/aria-snapshots
+              - listitem [ref=e231]:
+                - link "Test generator" [ref=e232] [cursor=pointer]:
+                  - /url: /docs/codegen
+              - listitem [ref=e234]:
+                - link "Touch events (legacy)" [ref=e235] [cursor=pointer]:
+                  - /url: /docs/touch-events
+              - listitem [ref=e237]:
+                - link "Trace viewer" [ref=e238] [cursor=pointer]:
+                  - /url: /docs/trace-viewer
+              - listitem [ref=e240]:
+                - link "Videos" [ref=e241] [cursor=pointer]:
+                  - /url: /docs/videos
+              - listitem [ref=e243]:
+                - link "Visual comparisons" [ref=e244] [cursor=pointer]:
+                  - /url: /docs/test-snapshots
+              - listitem [ref=e246]:
+                - link "WebView2" [ref=e247] [cursor=pointer]:
+                  - /url: /docs/webview2
+          - listitem [ref=e249]:
+            - button "Migration" [ref=e554] [cursor=pointer]
+          - listitem [ref=e253]:
+            - button "Integrations" [ref=e556] [cursor=pointer]
+          - listitem [ref=e257]:
+            - link "Supported languages" [ref=e258] [cursor=pointer]:
+              - /url: /docs/languages
+    - main [ref=e260]:
+      - generic [ref=e689]:
+        - generic [ref=e691]:
+          - article [ref=e692]:
+            - navigation "Breadcrumbs" [ref=e693]:
+              - list [ref=e694]:
+                - listitem [ref=e695]:
+                  - link "Home page" [ref=e696] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=e699]:
+                  - generic [ref=e700]: Getting Started
+                - listitem [ref=e701]:
+                  - generic [ref=e702]: Writing tests
+            - generic [ref=e703]:
+              - heading "Writing tests" [level=1] [ref=e705]
+              - heading [level=2] [ref=e706]:
+                - text: Introduction
+                - link "Direct link to Introduction" [ref=e707] [cursor=pointer]:
+                  - /url: "#introduction"
+                  - text: "#"
+              - paragraph [ref=e708]:
+                - text: "Playwright tests are simple: they"
+                - strong [ref=e709]: perform actions
+                - text: and
+                - strong [ref=e710]: assert the state
+                - text: against expectations.
+              - paragraph [ref=e711]:
+                - text: Playwright automatically waits for
+                - link "actionability" [ref=e712] [cursor=pointer]:
+                  - /url: /docs/actionability
+                - text: checks to pass before performing each action. You don't need to add manual waits or deal with race conditions. Playwright assertions are designed to describe expectations that will eventually be met, eliminating flaky timeouts and racy checks.
+              - paragraph [ref=e713]:
+                - strong [ref=e714]: You will learn
+              - list [ref=e715]:
+                - listitem [ref=e716]:
+                  - link "How to write the first test" [ref=e717] [cursor=pointer]:
+                    - /url: "#first-test"
+                - listitem [ref=e718]:
+                  - link "How to perform actions" [ref=e719] [cursor=pointer]:
+                    - /url: "#actions"
+                - listitem [ref=e720]:
+                  - link "How to use assertions" [ref=e721] [cursor=pointer]:
+                    - /url: "#assertions"
+                - listitem [ref=e722]:
+                  - link "How tests run in isolation" [ref=e723] [cursor=pointer]:
+                    - /url: "#test-isolation"
+                - listitem [ref=e724]:
+                  - link "How to use test hooks" [ref=e725] [cursor=pointer]:
+                    - /url: "#using-test-hooks"
+              - heading [level=2] [ref=e726]:
+                - text: First test
+                - link "Direct link to First test" [ref=e727] [cursor=pointer]:
+                  - /url: "#first-test"
+                  - text: "#"
+              - paragraph [ref=e728]: Take a look at the following example to see how to write a test.
+              - generic [ref=e729]:
+                - generic [ref=e730]: tests/example.spec.ts
+                - generic [ref=e731]:
+                  - code [ref=e733]:
+                    - generic [ref=e734]: "import { test, expect } from '@playwright/test';"
+                    - generic [ref=e736]: "test('has title', async ({ page }) => {"
+                    - generic [ref=e737]: await page.goto('https://playwright.dev/');
+                    - generic [ref=e739]: // Expect a title "to contain" a substring.
+                    - generic [ref=e740]: await expect(page).toHaveTitle(/Playwright/);
+                    - generic [ref=e741]: "});"
+                    - generic [ref=e743]: "test('get started link', async ({ page }) => {"
+                    - generic [ref=e744]: await page.goto('https://playwright.dev/');
+                    - generic [ref=e746]: // Click the get started link.
+                    - generic [ref=e747]: "await page.getByRole('link', { name: 'Get started' }).click();"
+                    - generic [ref=e749]: // Expects page to have a heading with the name of Installation.
+                    - generic [ref=e750]: "await expect(page.getByRole('heading', { name: 'Installation' })).toBeVisible();"
+                    - generic [ref=e751]: "});"
+                  - generic [ref=e752]:
+                    - button "Toggle word wrap" [ref=e753] [cursor=pointer]
+                    - button "Copy code to clipboard" [ref=e756] [cursor=pointer]
+              - generic [ref=e762]:
+                - generic [ref=e763]: note
+                - paragraph [ref=e768]:
+                  - text: Add
+                  - code [ref=e769]: // @ts-check
+                  - text: at the start of each test file when using JavaScript in VS Code to get automatic type checking.
+              - heading [level=2] [ref=e770]:
+                - text: Actions
+                - link "Direct link to Actions" [ref=e771] [cursor=pointer]:
+                  - /url: "#actions"
+                  - text: "#"
+              - heading [level=3] [ref=e772]:
+                - text: Navigation
+                - link "Direct link to Navigation" [ref=e773] [cursor=pointer]:
+                  - /url: "#navigation"
+                  - text: "#"
+              - paragraph [ref=e774]: Most tests start by navigating to a URL. After that, the test interacts with page elements.
+              - generic [ref=e776]:
+                - code [ref=e778]:
+                  - generic [ref=e779]: await page.goto('https://playwright.dev/');
+                - button "Copy code to clipboard" [ref=e781] [cursor=pointer]
+              - paragraph [ref=e787]:
+                - text: Playwright waits for the page to reach the load state before continuing. Learn more about
+                - link "page.goto()" [ref=e788] [cursor=pointer]:
+                  - /url: /docs/api/class-page#page-goto
+                - text: options.
+              - heading [level=3] [ref=e789]:
+                - text: Interactions
+                - link "Direct link to Interactions" [ref=e790] [cursor=pointer]:
+                  - /url: "#interactions"
+                  - text: "#"
+              - paragraph [ref=e791]:
+                - text: Performing actions starts with locating elements. Playwright uses
+                - link "Locators API" [ref=e792] [cursor=pointer]:
+                  - /url: /docs/locators
+                - text: for that. Locators represent a way to find element(s) on the page at any moment. Learn more about the
+                - link "different types" [ref=e793] [cursor=pointer]:
+                  - /url: /docs/locators
+                - text: of locators available.
+              - paragraph [ref=e794]:
+                - text: Playwright waits for the element to be
+                - link "actionable" [ref=e795] [cursor=pointer]:
+                  - /url: /docs/actionability
+                - text: before performing the action, so you don't need to wait for it to become available.
+              - generic [ref=e797]:
+                - code [ref=e799]:
+                  - generic [ref=e800]: // Create a locator.
+                  - generic [ref=e801]: "const getStarted = page.getByRole('link', { name: 'Get started' });"
+                  - generic [ref=e803]: // Click it.
+                  - generic [ref=e804]: await getStarted.click();
+                - button "Copy code to clipboard" [ref=e806] [cursor=pointer]
+              - paragraph [ref=e812]: "In most cases, it'll be written in one line:"
+              - generic [ref=e814]:
+                - code [ref=e816]:
+                  - generic [ref=e817]: "await page.getByRole('link', { name: 'Get started' }).click();"
+                - button "Copy code to clipboard" [ref=e819] [cursor=pointer]
+              - heading [level=3] [ref=e825]:
+                - text: Basic actions
+                - link "Direct link to Basic actions" [ref=e826] [cursor=pointer]:
+                  - /url: "#basic-actions"
+                  - text: "#"
+              - paragraph [ref=e827]:
+                - text: Here are the most popular Playwright actions. For the complete list, check the
+                - link "Locator API" [ref=e828] [cursor=pointer]:
+                  - /url: /docs/api/class-locator
+                - text: section.
+              - table [ref=e829]:
+                - rowgroup [ref=e830]:
+                  - row [ref=e831]:
+                    - columnheader "Action" [ref=e832]
+                    - columnheader "Description" [ref=e833]
+                - rowgroup [ref=e834]:
+                  - row [ref=e835]:
+                    - cell [ref=e836]:
+                      - link "locator.check()" [ref=e837] [cursor=pointer]:
+                        - /url: /docs/api/class-locator#locator-check
+                    - cell "Check the input checkbox" [ref=e838]
+                  - row [ref=e839]:
+                    - cell [ref=e840]:
+                      - link "locator.click()" [ref=e841] [cursor=pointer]:
+                        - /url: /docs/api/class-locator#locator-click
+                    - cell "Click the element" [ref=e842]
+                  - row [ref=e843]:
+                    - cell [ref=e844]:
+                      - link "locator.uncheck()" [ref=e845] [cursor=pointer]:
+                        - /url: /docs/api/class-locator#locator-uncheck
+                    - cell "Uncheck the input checkbox" [ref=e846]
+                  - row [ref=e847]:
+                    - cell [ref=e848]:
+                      - link "locator.hover()" [ref=e849] [cursor=pointer]:
+                        - /url: /docs/api/class-locator#locator-hover
+                    - cell "Hover mouse over the element" [ref=e850]
+                  - row [ref=e851]:
+                    - cell [ref=e852]:
+                      - link "locator.fill()" [ref=e853] [cursor=pointer]:
+                        - /url: /docs/api/class-locator#locator-fill
+                    - cell "Fill the form field, input text" [ref=e854]
+                  - row [ref=e855]:
+                    - cell [ref=e856]:
+                      - link "locator.focus()" [ref=e857] [cursor=pointer]:
+                        - /url: /docs/api/class-locator#locator-focus
+                    - cell "Focus the element" [ref=e858]
+                  - row [ref=e859]:
+                    - cell [ref=e860]:
+                      - link "locator.press()" [ref=e861] [cursor=pointer]:
+                        - /url: /docs/api/class-locator#locator-press
+                    - cell "Press single key" [ref=e862]
+                  - row [ref=e863]:
+                    - cell [ref=e864]:
+                      - link "locator.setInputFiles()" [ref=e865] [cursor=pointer]:
+                        - /url: /docs/api/class-locator#locator-set-input-files
+                    - cell "Pick files to upload" [ref=e866]
+                  - row [ref=e867]:
+                    - cell [ref=e868]:
+                      - link "locator.selectOption()" [ref=e869] [cursor=pointer]:
+                        - /url: /docs/api/class-locator#locator-select-option
+                    - cell "Select option in the drop down" [ref=e870]
+              - heading [level=2] [ref=e871]:
+                - text: Assertions
+                - link "Direct link to Assertions" [ref=e872] [cursor=pointer]:
+                  - /url: "#assertions"
+                  - text: "#"
+              - paragraph [ref=e873]:
+                - text: Playwright includes
+                - link "test assertions" [ref=e874] [cursor=pointer]:
+                  - /url: /docs/test-assertions
+                - text: in the form of
+                - code [ref=e875]: expect
+                - text: function. To make an assertion, call
+                - code [ref=e876]: expect(value)
+                - text: and choose a matcher that reflects the expectation.
+              - paragraph [ref=e877]: "Playwright includes async matchers that wait until the expected condition is met. Using these matchers makes tests non-flaky and resilient. For example, this code waits until the page gets the title containing \"Playwright\":"
+              - generic [ref=e879]:
+                - code [ref=e881]:
+                  - generic [ref=e882]: await expect(page).toHaveTitle(/Playwright/);
+                - button "Copy code to clipboard" [ref=e884] [cursor=pointer]
+              - paragraph [ref=e890]:
+                - text: Here are the most popular async assertions. For the complete list, see
+                - link "assertions guide" [ref=e891] [cursor=pointer]:
+                  - /url: /docs/test-assertions
+                - text: ":"
+              - table [ref=e892]:
+                - rowgroup [ref=e893]:
+                  - row [ref=e894]:
+                    - columnheader "Assertion" [ref=e895]
+                    - columnheader "Description" [ref=e896]
+                - rowgroup [ref=e897]:
+                  - row [ref=e898]:
+                    - cell [ref=e899]:
+                      - link "expect(locator).toBeChecked()" [ref=e900] [cursor=pointer]:
+                        - /url: /docs/api/class-locatorassertions#locator-assertions-to-be-checked
+                    - cell "Checkbox is checked" [ref=e901]
+                  - row [ref=e902]:
+                    - cell [ref=e903]:
+                      - link "expect(locator).toBeEnabled()" [ref=e904] [cursor=pointer]:
+                        - /url: /docs/api/class-locatorassertions#locator-assertions-to-be-enabled
+                    - cell "Control is enabled" [ref=e905]
+                  - row [ref=e906]:
+                    - cell [ref=e907]:
+                      - link "expect(locator).toBeVisible()" [ref=e908] [cursor=pointer]:
+                        - /url: /docs/api/class-locatorassertions#locator-assertions-to-be-visible
+                    - cell "Element is visible" [ref=e909]
+                  - row [ref=e910]:
+                    - cell [ref=e911]:
+                      - link "expect(locator).toContainText()" [ref=e912] [cursor=pointer]:
+                        - /url: /docs/api/class-locatorassertions#locator-assertions-to-contain-text
+                    - cell "Element contains text" [ref=e913]
+                  - row [ref=e914]:
+                    - cell [ref=e915]:
+                      - link "expect(locator).toHaveAttribute()" [ref=e916] [cursor=pointer]:
+                        - /url: /docs/api/class-locatorassertions#locator-assertions-to-have-attribute
+                    - cell "Element has attribute" [ref=e917]
+                  - row [ref=e918]:
+                    - cell [ref=e919]:
+                      - link "expect(locator).toHaveCount()" [ref=e920] [cursor=pointer]:
+                        - /url: /docs/api/class-locatorassertions#locator-assertions-to-have-count
+                    - cell "List of elements has given length" [ref=e921]
+                  - row [ref=e922]:
+                    - cell [ref=e923]:
+                      - link "expect(locator).toHaveText()" [ref=e924] [cursor=pointer]:
+                        - /url: /docs/api/class-locatorassertions#locator-assertions-to-have-text
+                    - cell "Element matches text" [ref=e925]
+                  - row [ref=e926]:
+                    - cell [ref=e927]:
+                      - link "expect(locator).toHaveValue()" [ref=e928] [cursor=pointer]:
+                        - /url: /docs/api/class-locatorassertions#locator-assertions-to-have-value
+                    - cell "Input element has value" [ref=e929]
+                  - row [ref=e930]:
+                    - cell [ref=e931]:
+                      - link "expect(page).toHaveTitle()" [ref=e932] [cursor=pointer]:
+                        - /url: /docs/api/class-pageassertions#page-assertions-to-have-title
+                    - cell "Page has title" [ref=e933]
+                  - row [ref=e934]:
+                    - cell [ref=e935]:
+                      - link "expect(page).toHaveURL()" [ref=e936] [cursor=pointer]:
+                        - /url: /docs/api/class-pageassertions#page-assertions-to-have-url
+                    - cell "Page has URL" [ref=e937]
+              - paragraph [ref=e938]:
+                - text: Playwright also includes generic matchers like
+                - code [ref=e939]: toEqual
+                - text: ","
+                - code [ref=e940]: toContain
+                - text: ","
+                - code [ref=e941]: toBeTruthy
+                - text: that can be used to assert any conditions. These assertions do not use the
+                - code [ref=e942]: await
+                - text: keyword as they perform immediate synchronous checks on already available values.
+              - generic [ref=e944]:
+                - code [ref=e946]:
+                  - generic [ref=e947]: expect(success).toBeTruthy();
+                - button "Copy code to clipboard" [ref=e949] [cursor=pointer]
+              - heading [level=3] [ref=e955]:
+                - text: Test Isolation
+                - link "Direct link to Test Isolation" [ref=e956] [cursor=pointer]:
+                  - /url: "#test-isolation"
+                  - text: "#"
+              - paragraph [ref=e957]:
+                - text: Playwright Test is based on the concept of
+                - link "test fixtures" [ref=e958] [cursor=pointer]:
+                  - /url: /docs/test-fixtures
+                - text: such as the
+                - link "built in page fixture" [ref=e959] [cursor=pointer]:
+                  - /url: /docs/test-fixtures#built-in-fixtures
+                - text: ", which is passed into your test. Pages are"
+                - link "isolated between tests due to the Browser Context" [ref=e960] [cursor=pointer]:
+                  - /url: /docs/browser-contexts
+                - text: ", which is equivalent to a brand new browser profile. Every test gets a fresh environment, even when multiple tests run in a single browser."
+              - generic [ref=e961]:
+                - generic [ref=e962]: tests/example.spec.ts
+                - generic [ref=e963]:
+                  - code [ref=e965]:
+                    - generic [ref=e966]: "import { test } from '@playwright/test';"
+                    - generic [ref=e968]: "test('example test', async ({ page }) => {"
+                    - generic [ref=e969]: // "page" belongs to an isolated BrowserContext, created for this specific test.
+                    - generic [ref=e970]: "});"
+                    - generic [ref=e972]: "test('another test', async ({ page }) => {"
+                    - generic [ref=e973]: // "page" in this second test is completely isolated from the first test.
+                    - generic [ref=e974]: "});"
+                  - generic [ref=e975]:
+                    - button "Toggle word wrap" [ref=e976] [cursor=pointer]
+                    - button "Copy code to clipboard" [ref=e979] [cursor=pointer]
+              - heading [level=3] [ref=e985]:
+                - text: Using Test Hooks
+                - link "Direct link to Using Test Hooks" [ref=e986] [cursor=pointer]:
+                  - /url: "#using-test-hooks"
+                  - text: "#"
+              - paragraph [ref=e987]:
+                - text: You can use various
+                - link "test hooks" [ref=e988] [cursor=pointer]:
+                  - /url: /docs/api/class-test
+                - text: such as
+                - code [ref=e989]: test.describe
+                - text: to declare a group of tests and
+                - code [ref=e990]: test.beforeEach
+                - text: and
+                - code [ref=e991]: test.afterEach
+                - text: which are executed before/after each test. Other hooks include the
+                - code [ref=e992]: test.beforeAll
+                - text: and
+                - code [ref=e993]: test.afterAll
+                - text: which are executed once per worker before/after all tests.
+              - generic [ref=e994]:
+                - generic [ref=e995]: tests/example.spec.ts
+                - generic [ref=e996]:
+                  - code [ref=e998]:
+                    - generic [ref=e999]: "import { test, expect } from '@playwright/test';"
+                    - generic [ref=e1001]: "test.describe('navigation', () => {"
+                    - generic [ref=e1002]: "test.beforeEach(async ({ page }) => {"
+                    - generic [ref=e1003]: // Go to the starting url before each test.
+                    - generic [ref=e1004]: await page.goto('https://playwright.dev/');
+                    - generic [ref=e1005]: "});"
+                    - generic [ref=e1007]: "test('main navigation', async ({ page }) => {"
+                    - generic [ref=e1008]: // Assertions use the expect API.
+                    - generic [ref=e1009]: await expect(page).toHaveURL('https://playwright.dev/');
+                    - generic [ref=e1010]: "});"
+                    - generic [ref=e1011]: "});"
+                  - button "Copy code to clipboard" [ref=e1013] [cursor=pointer]
+              - heading [level=2] [ref=e1019]:
+                - text: What's Next
+                - link "Direct link to What's Next" [ref=e1020] [cursor=pointer]:
+                  - /url: "#whats-next"
+                  - text: "#"
+              - list [ref=e1021]:
+                - listitem [ref=e1022]:
+                  - link "Run single test, multiple tests, headed mode" [ref=e1023] [cursor=pointer]:
+                    - /url: /docs/running-tests
+                - listitem [ref=e1024]:
+                  - link "Generate tests with Codegen" [ref=e1025] [cursor=pointer]:
+                    - /url: /docs/codegen-intro
+                - listitem [ref=e1026]:
+                  - link "See a trace of your tests" [ref=e1027] [cursor=pointer]:
+                    - /url: /docs/trace-viewer-intro
+                - listitem [ref=e1028]:
+                  - link "Explore UI Mode" [ref=e1029] [cursor=pointer]:
+                    - /url: /docs/test-ui-mode
+                - listitem [ref=e1030]:
+                  - link "Run tests on CI with GitHub Actions" [ref=e1031] [cursor=pointer]:
+                    - /url: /docs/ci-intro
+          - navigation "Docs pages" [ref=e1032]:
+            - link "Previous « Installation" [ref=e1033] [cursor=pointer]:
+              - /url: /docs/intro
+              - generic [ref=e1034]: Previous
+              - generic [ref=e1035]: « Installation
+            - link "Next Generating tests »" [ref=e1036] [cursor=pointer]:
+              - /url: /docs/codegen-intro
+              - generic [ref=e1037]: Next
+              - generic [ref=e1038]: Generating tests »
+        - list [ref=e1041]:
+          - listitem [ref=e1042]:
+            - link "Introduction" [ref=e1043] [cursor=pointer]:
+              - /url: "#introduction"
+          - listitem [ref=e1044]:
+            - link "First test" [ref=e1045] [cursor=pointer]:
+              - /url: "#first-test"
+          - listitem [ref=e1046]:
+            - link "Actions" [ref=e1047] [cursor=pointer]:
+              - /url: "#actions"
+            - list [ref=e1048]:
+              - listitem [ref=e1049]:
+                - link "Navigation" [ref=e1050] [cursor=pointer]:
+                  - /url: "#navigation"
+              - listitem [ref=e1051]:
+                - link "Interactions" [ref=e1052] [cursor=pointer]:
+                  - /url: "#interactions"
+              - listitem [ref=e1053]:
+                - link "Basic actions" [ref=e1054] [cursor=pointer]:
+                  - /url: "#basic-actions"
+          - listitem [ref=e1055]:
+            - link "Assertions" [ref=e1056] [cursor=pointer]:
+              - /url: "#assertions"
+            - list [ref=e1057]:
+              - listitem [ref=e1058]:
+                - link "Test Isolation" [ref=e1059] [cursor=pointer]:
+                  - /url: "#test-isolation"
+              - listitem [ref=e1060]:
+                - link "Using Test Hooks" [ref=e1061] [cursor=pointer]:
+                  - /url: "#using-test-hooks"
+          - listitem [ref=e1062]:
+            - link "What's Next" [ref=e1063] [cursor=pointer]:
+              - /url: "#whats-next"
+  - contentinfo [ref=e487]:
+    - generic [ref=e488]:
+      - generic [ref=e489]:
+        - generic [ref=e490]:
+          - generic [ref=e491]: Learn
+          - list [ref=e492]:
+            - listitem [ref=e493]:
+              - link "Getting started" [ref=e494] [cursor=pointer]:
+                - /url: /docs/intro
+            - listitem [ref=e495]:
+              - link [ref=e496] [cursor=pointer]:
+                - /url: https://learn.microsoft.com/en-us/training/modules/build-with-playwright/
+                - text: Playwright Training
+                - img "(opens in new tab)" [ref=e497]
+            - listitem [ref=e499]:
+              - link "Learn Videos" [ref=e500] [cursor=pointer]:
+                - /url: /community/learn-videos
+            - listitem [ref=e501]:
+              - link "Feature Videos" [ref=e502] [cursor=pointer]:
+                - /url: /community/feature-videos
+        - generic [ref=e503]:
+          - generic [ref=e504]: Community
+          - list [ref=e505]:
+            - listitem [ref=e506]:
+              - link [ref=e507] [cursor=pointer]:
+                - /url: https://stackoverflow.com/questions/tagged/playwright
+                - text: Stack Overflow
+                - img "(opens in new tab)" [ref=e508]
+            - listitem [ref=e510]:
+              - link [ref=e511] [cursor=pointer]:
+                - /url: https://aka.ms/playwright/discord
+                - text: Discord
+                - img "(opens in new tab)" [ref=e512]
+            - listitem [ref=e514]:
+              - link [ref=e515] [cursor=pointer]:
+                - /url: https://x.com/playwrightweb
+                - text: X
+                - img "(opens in new tab)" [ref=e516]
+            - listitem [ref=e518]:
+              - link [ref=e519] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/playwrightweb
+                - text: LinkedIn
+                - img "(opens in new tab)" [ref=e520]
+        - generic [ref=e522]:
+          - generic [ref=e523]: More
+          - list [ref=e524]:
+            - listitem [ref=e525]:
+              - link [ref=e526] [cursor=pointer]:
+                - /url: https://github.com/microsoft/playwright
+                - text: GitHub
+                - img "(opens in new tab)" [ref=e527]
+            - listitem [ref=e529]:
+              - link [ref=e530] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC46Zj8pDH5tDosqm1gd7WTg
+                - text: YouTube
+                - img "(opens in new tab)" [ref=e531]
+            - listitem [ref=e533]:
+              - link [ref=e534] [cursor=pointer]:
+                - /url: https://dev.to/playwright
+                - text: Blog
+                - img "(opens in new tab)" [ref=e535]
+            - listitem [ref=e537]:
+              - link "Ambassadors" [ref=e538] [cursor=pointer]:
+                - /url: /community/ambassadors
+            - listitem [ref=e539]:
+              - link [ref=e540] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+                - text: Microsoft Privacy Statement
+                - img "(opens in new tab)" [ref=e541]
+      - generic [ref=e543]: Copyright © 2026 Microsoft
+```

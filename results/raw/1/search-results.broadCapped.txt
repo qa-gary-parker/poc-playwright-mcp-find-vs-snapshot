@@ -1,0 +1,53 @@
+### Result
+Found 66 matches for "playwright" (showing first 5):
+
+- generic [active] [ref=e1]:
+  - banner [ref=e4]:
+    - generic [ref=e16]:
+      - navigation "Personal tools" [ref=e26]:
+        - list [ref=e30]:
+          - listitem [ref=e31]:
+            - link "Donate" [ref=e32] [cursor=pointer]:
+              - /url: https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en
+          - listitem [ref=e33]:
+            - link "Create account" [ref=e34] [cursor=pointer]:
+              - /url: /w/index.php?title=Special:CreateAccount&returnto=Special%3ASearch&returntoquery=fulltext%3D1%26limit%3D50%26ns0%3D1%26search%3Dplaywright%2Btesting
+          - listitem [ref=e35]:
+            - link "Log in" [ref=e36] [cursor=pointer]:
+              - /url: /w/index.php?title=Special:UserLogin&returnto=Special%3ASearch&returntoquery=fulltext%3D1%26limit%3D50%26ns0%3D1%26search%3Dplaywright%2Btesting
+  - generic [ref=e38]:
+    - main [ref=e42]:
+      - generic [ref=e43]:
+
+----
+
+- generic [active] [ref=e1]:
+  - generic [ref=e38]:
+    - main [ref=e42]:
+      - generic "Search results" [ref=e67]:
+        - generic [ref=e73]:
+          - generic [ref=e77]:
+            - generic:
+              - generic [ref=e80]:
+                - generic [ref=e817]:
+                  - combobox [ref=e818]: playwright testing
+                  - generic [ref=e820] [cursor=pointer]
+                - button "Search" [ref=e86] [cursor=pointer]
+              - generic [ref=e87]:
+
+----
+
+- generic [active] [ref=e1]:
+  - generic [ref=e38]:
+    - main [ref=e42]:
+      - generic "Search results" [ref=e67]:
+        - generic [ref=e73]:
+          - generic [ref=e90]:
+            - paragraph [ref=e92]:
+              - generic [ref=e93]:
+                - text: The page "
+                - link "Playwright testing" [ref=e94] [cursor=pointer]:
+                  - /url: /w/index.php?title=Playwright_testing&action=edit&redlink=1
+                - text: "\" does not exist. You can"
+                - link "create a draft and submit it for review" [ref=e95] [cursor=pointer]:
+                  - /url: /wiki/Wikipedia:Article_wizard

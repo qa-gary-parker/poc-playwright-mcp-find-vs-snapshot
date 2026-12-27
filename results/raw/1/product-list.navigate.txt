@@ -1,0 +1,9 @@
+### Ran Playwright code
+```js
+await page.goto('https://webscraper.io/test-sites/e-commerce/allinone/computers/laptops');
+```
+### Page
+- Page URL: https://webscraper.io/test-sites/e-commerce/allinone/computers/laptops
+- Page Title: Allinone | Web Scraper Test Sites
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-39-159Z.yml)

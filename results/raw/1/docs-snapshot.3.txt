@@ -1,0 +1,9 @@
+### Ran Playwright code
+```js
+await page.getByRole('link', { name: 'Next Writing tests »' }).click();
+```
+### Page
+- Page URL: https://playwright.dev/docs/writing-tests
+- Page Title: Writing tests | Playwright
+### Snapshot r3
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-43-861Z.yml)

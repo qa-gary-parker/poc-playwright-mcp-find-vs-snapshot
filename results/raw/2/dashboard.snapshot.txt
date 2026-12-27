@@ -1,0 +1,958 @@
+### Page
+- Page URL: https://preview.tabler.io/
+- Page Title: Dashboard - Tabler - Premium and Open Source dashboard template with responsive and high quality UI.
+- Console: 0 errors, 1 warnings
+### Snapshot r2
+```yaml
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=e3]:
+    - region "Announcement" [ref=e1748]:
+      - link [ref=e1749] [cursor=pointer]:
+        - /url: https://tabler.io/pricing?ref=tabler-preview-top-banner
+        - generic [ref=e1750]:
+          - text: ✨
+          - strong [ref=e1751]: SPECIAL OFFER
+          - text: ✨ Get all Tabler’s products for just $
+          - strong [ref=e1752]: "69"
+          - text: . Save
+          - strong [ref=e1753]: $47
+          - text: "!"
+      - button "Close" [ref=e1754] [cursor=pointer]
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link "Tabler" [ref=e7] [cursor=pointer]:
+          - /url: ""
+        - generic [ref=e11]:
+          - link "All Package" [ref=e14] [cursor=pointer]:
+            - /url: https://tabler.io/pricing?ref=tabler-preview-navbar#bundle
+          - generic [ref=e20]:
+            - link "Enable dark mode" [ref=e22] [cursor=pointer]:
+              - /url: "?theme=dark"
+            - link "Show notifications" [ref=e26] [cursor=pointer]:
+              - /url: "#"
+            - link "Show app menu" [ref=e32] [cursor=pointer]:
+              - /url: "#"
+            - link "Select language" [ref=e38] [cursor=pointer]:
+              - /url: "#"
+              - text: EN
+          - link "Open user menu" [ref=e40] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e42]:
+              - generic [ref=e43]: Paweł Kuna
+              - generic [ref=e44]: UI Designer
+    - generic [ref=e49]:
+      - navigation "Primary" [ref=e51]:
+        - list [ref=e52]:
+          - listitem [ref=e53]:
+            - button "Dashboards" [ref=e54] [cursor=pointer]
+          - listitem [ref=e61]:
+            - button "Interface" [ref=e62] [cursor=pointer]
+          - listitem [ref=e70]:
+            - button "Forms" [ref=e71] [cursor=pointer]
+          - listitem [ref=e77]:
+            - button "Extra" [ref=e78] [cursor=pointer]
+          - listitem [ref=e83]:
+            - button "Layout" [ref=e84] [cursor=pointer]
+          - listitem [ref=e92]:
+            - button "Plugins" [ref=e93] [cursor=pointer]
+          - listitem [ref=e98]:
+            - button "Addons" [ref=e99] [cursor=pointer]
+          - listitem [ref=e106]:
+            - button "Help" [ref=e107] [cursor=pointer]
+      - list [ref=e119]:
+        - listitem [ref=e120]:
+          - button "Customize" [ref=e121] [cursor=pointer]
+    - generic [ref=e129]:
+      - main [ref=e130]:
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - generic [ref=e135]: Overview
+            - heading "Dashboard" [level=1] [ref=e136]
+          - generic [ref=e138]:
+            - button "New view" [ref=e140] [cursor=pointer]
+            - link "Create new report" [ref=e141] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e145]:
+          - generic [ref=e149]:
+            - generic [ref=e150]:
+              - heading "Welcome back, Paweł" [level=2] [ref=e151]
+              - paragraph [ref=e152]: You have 5 new messages and 2 new notifications.
+              - generic [ref=e153]:
+                - generic [ref=e154]:
+                  - generic [ref=e155]: Today's Sales
+                  - generic [ref=e156]:
+                    - generic [ref=e157]: 6,782
+                    - generic [ref=e159]:
+                      - generic [ref=e160]: Increased by
+                      - text: 7%
+                  - progressbar "75% Complete" [ref=e165]
+                - generic [ref=e167]:
+                  - generic [ref=e168]: Growth Rate
+                  - generic [ref=e169]:
+                    - generic [ref=e170]: 78,4%
+                    - generic [ref=e172]:
+                      - generic [ref=e173]: Decreased by
+                      - text: "-1%"
+                  - progressbar "78% Complete" [ref=e178]
+            - link "Illustrations" [ref=e181] [cursor=pointer]:
+              - /url: illustrations.html
+          - generic [ref=e248]:
+            - generic [ref=e249]:
+              - generic [ref=e250]: Total Users
+              - generic [ref=e251]:
+                - generic [ref=e252]: 75,782
+                - generic [ref=e254]:
+                  - generic [ref=e255]: Increased by
+                  - text: 2%
+              - generic [ref=e259]: 24,635 users increased from last month
+            - img "Total users" [ref=e260]:
+              - generic [ref=e261]:
+                - 'application "line chart with 2 data series: Visitors, Visitors last month" [ref=e262]'
+                - status [ref=e269]
+                - tooltip [aria-hidden]
+          - generic [ref=e272]:
+            - generic [ref=e273]: Active Users
+            - generic [ref=e274]:
+              - generic [ref=e275]: 25,782
+              - generic [ref=e277]:
+                - generic [ref=e278]: Decreased by
+                - text: "-1%"
+            - img "Active users" [ref=e282]:
+              - generic [ref=e283]:
+                - application "radialBar chart with 1 data series" [ref=e284]:
+                  - generic [ref=e296]:
+                    - generic: ACTIVE USERS
+                    - generic: 58%
+                - status [ref=e297]
+          - generic [ref=e300]:
+            - generic [ref=e301]:
+              - generic [ref=e302]: Sales
+              - button "Last 7 days" [ref=e305] [cursor=pointer]
+            - generic [ref=e306]: 75%
+            - generic [ref=e307]:
+              - generic [ref=e308]: Conversion rate
+              - generic [ref=e310]:
+                - generic [ref=e311]: Increased by
+                - text: 7%
+            - progressbar "75% Complete" [ref=e316]
+          - generic [ref=e319]:
+            - generic [ref=e320]:
+              - generic [ref=e321]:
+                - generic [ref=e322]: Revenue
+                - button "Last 7 days" [ref=e325] [cursor=pointer]
+              - generic [ref=e326]:
+                - generic [ref=e327]: $4,300
+                - generic [ref=e329]:
+                  - generic [ref=e330]: Increased by
+                  - text: 8%
+            - img "Revenue" [ref=e334]:
+              - generic [ref=e335]:
+                - 'application "area chart with 1 data series: Profits" [ref=e336]'
+                - status [ref=e342]
+                - tooltip [aria-hidden]
+          - generic [ref=e345]:
+            - generic [ref=e346]:
+              - generic [ref=e347]: New clients
+              - button "Last 7 days" [ref=e350] [cursor=pointer]
+            - generic [ref=e351]:
+              - generic [ref=e352]: 6,782
+              - generic [ref=e354]:
+                - generic [ref=e355]: No change,
+                - text: 0%
+            - img "New clients" [ref=e357]:
+              - generic [ref=e358]:
+                - 'application "line chart with 2 data series: May, April" [ref=e359]'
+                - status [ref=e366]
+                - tooltip [aria-hidden]
+          - generic [ref=e369]:
+            - generic [ref=e370]:
+              - generic [ref=e371]: Active subscriptions
+              - button "Last 7 days" [ref=e374] [cursor=pointer]
+            - generic [ref=e375]:
+              - generic [ref=e376]: 2,986
+              - generic [ref=e378]:
+                - generic [ref=e379]: Increased by
+                - text: 4%
+            - img "Active subscriptions" [ref=e383]:
+              - generic [ref=e384]:
+                - 'application "bar chart with 1 data series: Profits" [ref=e385]'
+                - status [ref=e421]
+                - tooltip [aria-hidden]
+          - generic [ref=e423]:
+            - generic [ref=e432]:
+              - generic [ref=e433]: 132 Sales
+              - generic [ref=e434]: 12 waiting payments
+            - generic [ref=e446]:
+              - generic [ref=e447]: 78 Orders
+              - generic [ref=e448]: 32 shipped
+            - generic [ref=e458]:
+              - generic [ref=e459]: 623 Shares
+              - generic [ref=e460]: 16 today
+            - generic [ref=e469]:
+              - generic [ref=e470]: 132 Likes
+              - generic [ref=e471]: 21 today
+          - generic [ref=e474]:
+            - generic [ref=e475]:
+              - heading "Traffic summary" [level=2] [ref=e476]
+              - generic [ref=e477]:
+                - button "Web" [ref=e478] [cursor=pointer]
+                - button "Social" [ref=e480] [cursor=pointer]
+                - button "Other" [ref=e482] [cursor=pointer]
+            - img "Traffic summary" [ref=e484]:
+              - generic [ref=e485]:
+                - 'application "bar chart with 3 data series: Web, Social, Other" [ref=e486]':
+                  - generic [ref=e489]:
+                    - generic "100" [ref=e490]
+                    - generic "80" [ref=e491]
+                    - generic "60" [ref=e492]
+                    - generic "40" [ref=e493]
+                    - generic "20" [ref=e494]
+                    - generic "0" [ref=e495]
+                  - generic [ref=e609]:
+                    - generic "20 Jun" [ref=e610]
+                    - generic "24 Jun" [ref=e611]
+                    - generic "28 Jun" [ref=e612]
+                    - generic "02 Jul" [ref=e613]
+                    - generic "06 Jul" [ref=e614]
+                    - generic "10 Jul" [ref=e615]
+                    - generic "14 Jul" [ref=e616]
+                    - generic "18 Jul" [ref=e617]
+                    - generic "22 Jul" [ref=e618]
+                - status [ref=e619]
+                - tooltip [aria-hidden]
+          - generic [ref=e622]:
+            - heading "Locations" [level=2] [ref=e623]
+            - img "World map" [ref=e625]
+          - generic [ref=e803]:
+            - generic [ref=e806]:
+              - paragraph [ref=e807]:
+                - text: Using Storage
+                - strong [ref=e808]: 5760 MB
+                - text: of 8 GB
+              - generic [ref=e809]:
+                - progressbar "Regular" [ref=e810]
+                - progressbar "System" [ref=e811]
+                - progressbar "Shared" [ref=e812]
+              - generic [ref=e813]:
+                - generic [ref=e814]:
+                  - text: Regular
+                  - generic [ref=e816]: 3520MB
+                - generic [ref=e817]:
+                  - text: System
+                  - generic [ref=e819]: 1520MB
+                - generic [ref=e820]:
+                  - text: Shared
+                  - generic [ref=e822]: 720MB
+                - generic [ref=e823]:
+                  - text: Free
+                  - generic [ref=e825]: 2240MB
+            - generic [ref=e829]:
+              - generic [ref=e834]:
+                - generic [ref=e835]:
+                  - strong [ref=e836]: Jeffie Lewzey
+                  - text: "commented on your post:"
+                  - strong [ref=e837]: Not everything is what it seems
+                - generic [ref=e838]: 1 day ago
+              - generic [ref=e845]:
+                - generic [ref=e846]:
+                  - text: It's
+                  - strong [ref=e847]: Mallory Hulme
+                  - text: "'s birthday today"
+                - generic [ref=e848]: now
+              - generic [ref=e855]:
+                - generic [ref=e856]:
+                  - strong [ref=e857]: Dunn Slane
+                  - text: "posted a status:"
+                  - strong [ref=e858]: Trying to figure things out one step at a time.
+                - generic [ref=e859]: now
+              - generic [ref=e866]:
+                - generic [ref=e867]:
+                  - strong [ref=e868]: Emmy Levet
+                  - text: "created a new project:"
+                  - strong [ref=e869]: Smart Morning Alarm
+                - generic [ref=e870]: 4 days ago
+              - generic [ref=e877]:
+                - generic [ref=e878]:
+                  - strong [ref=e879]: Maryjo Lebarree
+                  - text: liked your photo
+                - generic [ref=e880]: now
+              - generic [ref=e885]:
+                - generic [ref=e886]:
+                  - strong [ref=e887]: Egan Poetz
+                  - text: "registered a new client:"
+                  - strong [ref=e888]: Trilia Solutions
+                - generic [ref=e889]: 1 day ago
+              - generic [ref=e894]:
+                - generic [ref=e895]:
+                  - strong [ref=e896]: Kellie Skingley
+                  - text: "closed a new deal on project:"
+                  - strong [ref=e897]: PPAP Campaign Strategy
+                - generic [ref=e898]: 2 days ago
+              - generic [ref=e903]:
+                - generic [ref=e904]:
+                  - strong [ref=e905]: Christabel Charlwood
+                  - text: "created a new project:"
+                  - strong [ref=e906]: Wikibox Knowledge Platform
+                - generic [ref=e907]: 4 days ago
+              - generic [ref=e912]:
+                - generic [ref=e913]:
+                  - strong [ref=e914]: Haskel Shelper
+                  - text: changed project status of
+                  - strong [ref=e915]: Tabler Icons
+                  - text: from
+                  - strong [ref=e916]: open
+                  - text: to
+                  - strong [ref=e917]: closed
+                - generic [ref=e918]: now
+              - generic [ref=e923]:
+                - generic [ref=e924]:
+                  - strong [ref=e925]: Lorry Mion
+                  - text: liked the
+                  - strong [ref=e926]: Tabler UI Kit
+                - generic [ref=e927]: now
+              - generic [ref=e932]:
+                - generic [ref=e933]:
+                  - strong [ref=e934]: Leesa Beaty
+                  - text: "shared a new video:"
+                  - strong [ref=e935]: Design Tips for Busy Creators
+                - generic [ref=e936]: 2 days ago
+              - generic [ref=e941]:
+                - generic [ref=e942]:
+                  - strong [ref=e943]: Perren Keemar
+                  - text: and
+                  - strong [ref=e944]: 3 others
+                  - text: followed you
+                - generic [ref=e945]: now
+              - generic [ref=e947]:
+                - generic [ref=e948]: SA
+                - generic [ref=e950]:
+                  - generic [ref=e951]:
+                    - strong [ref=e952]: Sunny Airey
+                    - text: uploaded
+                    - strong [ref=e953]: 3 new photos
+                    - text: "to category:"
+                    - strong [ref=e954]: Creative Inspirations
+                  - generic [ref=e955]: 2 days ago
+              - generic [ref=e960]:
+                - generic [ref=e961]:
+                  - strong [ref=e962]: Geoffry Flaunders
+                  - text: made a
+                  - strong [ref=e963]: $10 donation
+                - generic [ref=e964]: 2 days ago
+              - generic [ref=e969]:
+                - generic [ref=e970]:
+                  - strong [ref=e971]: Thatcher Keel
+                  - text: created a profile
+                - generic [ref=e972]: 3 days ago
+              - generic [ref=e977]:
+                - generic [ref=e978]:
+                  - strong [ref=e979]: Dyann Escala
+                  - text: "hosted the event:"
+                  - strong [ref=e980]: Tabler UI Anniversary
+                - generic [ref=e981]: 4 days ago
+              - generic [ref=e986]:
+                - generic [ref=e987]:
+                  - strong [ref=e988]: Avivah Mugleston
+                  - text: mentioned you in
+                  - strong [ref=e989]: Best of 2020 Highlights
+                - generic [ref=e990]: now
+              - generic [ref=e992]:
+                - generic [ref=e993]: AA
+                - generic [ref=e995]:
+                  - generic [ref=e996]:
+                    - strong [ref=e997]: Arlie Armstead
+                    - text: sent a review request to
+                    - strong [ref=e998]: Amanda Blake
+                  - generic [ref=e999]: 2 days ago
+              - generic [ref=e1004]:
+                - generic [ref=e1005]:
+                  - strong [ref=e1006]: Tessie Curzon
+                  - text: posted a photo from her vacation in
+                  - strong [ref=e1007]: Tuscany
+                - generic [ref=e1008]: now
+              - generic [ref=e1013]:
+                - generic [ref=e1014]:
+                  - strong [ref=e1015]: Flossi Uttley
+                  - text: "shared an article:"
+                  - strong [ref=e1016]: Top 10 productivity hacks
+                - generic [ref=e1017]: now
+              - generic [ref=e1022]:
+                - generic [ref=e1023]:
+                  - strong [ref=e1024]: Cesya Spritt
+                  - text: commented on your photo
+                - generic [ref=e1025]: 2 days ago
+              - generic [ref=e1030]:
+                - generic [ref=e1031]:
+                  - strong [ref=e1032]: Johnnie Gilby
+                  - text: "joined the group:"
+                  - strong [ref=e1033]: UX Designers Hub
+                - generic [ref=e1034]: now
+              - generic [ref=e1039]:
+                - generic [ref=e1040]:
+                  - strong [ref=e1041]: Ban Rzehor
+                  - text: uploaded new design mockups
+                - generic [ref=e1042]: now
+              - generic [ref=e1047]:
+                - generic [ref=e1048]:
+                  - strong [ref=e1049]: Carroll Erat
+                  - text: reacted with ❤️ to your story
+                - generic [ref=e1050]: 3 days ago
+              - generic [ref=e1055]:
+                - generic [ref=e1056]:
+                  - strong [ref=e1057]: Marsha Labat
+                  - text: "posted a video:"
+                  - strong [ref=e1058]: Building Better Dashboards
+                - generic [ref=e1059]: 3 days ago
+              - generic [ref=e1064]:
+                - generic [ref=e1065]:
+                  - strong [ref=e1066]: Elston Muffett
+                  - text: "joined your webinar:"
+                  - strong [ref=e1067]: Intro to TypeScript
+                - generic [ref=e1068]: now
+              - generic [ref=e1073]:
+                - generic [ref=e1074]:
+                  - strong [ref=e1075]: Leigha Gorce
+                  - text: "commented:"
+                  - strong [ref=e1076]: This is so helpful!
+                - generic [ref=e1077]: 4 days ago
+              - generic [ref=e1079]:
+                - generic [ref=e1080]: TB
+                - generic [ref=e1082]:
+                  - generic [ref=e1083]:
+                    - strong [ref=e1084]: Tallie Bettis
+                    - text: updated her profile photo
+                  - generic [ref=e1085]: 3 days ago
+              - generic [ref=e1090]:
+                - generic [ref=e1091]:
+                  - strong [ref=e1092]: Merrily Garforth
+                  - text: "posted a job listing:"
+                  - strong [ref=e1093]: Frontend Developer
+                - generic [ref=e1094]: now
+              - generic [ref=e1096]:
+                - generic [ref=e1097]: EB
+                - generic [ref=e1099]:
+                  - generic [ref=e1100]:
+                    - strong [ref=e1101]: Errol Blackley
+                    - text: "started following your project:"
+                    - strong [ref=e1102]: Clean Code Patterns
+                  - generic [ref=e1103]: now
+              - generic [ref=e1108]:
+                - generic [ref=e1109]:
+                  - strong [ref=e1110]: Ninon Don
+                  - text: gave feedback on your latest design
+                - generic [ref=e1111]: now
+              - generic [ref=e1116]:
+                - generic [ref=e1117]:
+                  - strong [ref=e1118]: Delaney Cairney
+                  - text: "shared a playlist:"
+                  - strong [ref=e1119]: Coding Flow
+                - generic [ref=e1120]: 4 days ago
+              - generic [ref=e1125]:
+                - generic [ref=e1126]:
+                  - strong [ref=e1127]: Gratia Gooley
+                  - text: "joined the event:"
+                  - strong [ref=e1128]: Night UI Meetup
+                - generic [ref=e1129]: now
+              - generic [ref=e1134]:
+                - generic [ref=e1135]:
+                  - strong [ref=e1136]: Odelinda McCosh
+                  - text: "shared a memory:"
+                  - strong [ref=e1137]: 2 years at Tabler!
+                - generic [ref=e1138]: 3 days ago
+              - generic [ref=e1143]:
+                - generic [ref=e1144]:
+                  - strong [ref=e1145]: Wilburt Siegertsz
+                  - text: retweeted your latest post
+                - generic [ref=e1146]: now
+              - generic [ref=e1151]:
+                - generic [ref=e1152]:
+                  - strong [ref=e1153]: Julietta Coke
+                  - text: shared your story to their network
+                - generic [ref=e1154]: 3 days ago
+              - generic [ref=e1159]:
+                - generic [ref=e1160]:
+                  - strong [ref=e1161]: Portie Christou
+                  - text: invited you to collaborate on her workspace
+                - generic [ref=e1162]: now
+              - generic [ref=e1167]:
+                - generic [ref=e1168]:
+                  - strong [ref=e1169]: Emmott Dowsett
+                  - text: "published a new blog post:"
+                  - strong [ref=e1170]: Dark Mode for All
+                - generic [ref=e1171]: 2 days ago
+              - generic [ref=e1176]:
+                - generic [ref=e1177]:
+                  - strong [ref=e1178]: Rooney Cassy
+                  - text: mentioned you in a comment
+                - generic [ref=e1179]: now
+              - generic [ref=e1184]:
+                - generic [ref=e1185]:
+                  - strong [ref=e1186]: Haze Hubbert
+                  - text: "shared a new design:"
+                  - strong [ref=e1187]: Modern Dashboard UI
+                - generic [ref=e1188]: now
+          - generic [ref=e1190]:
+            - heading "Development activity" [level=2] [ref=e1192]
+            - generic [ref=e1193]:
+              - generic [ref=e1195]:
+                - img "35% of today's goal" [ref=e1197]:
+                  - generic [ref=e1201]: 35%
+                - generic [ref=e1202]:
+                  - generic [ref=e1203]: "Today's Earning: $4,262.40"
+                  - generic [ref=e1204]: +5% more than yesterday
+              - img "Development activity" [ref=e1208]:
+                - generic [ref=e1209]:
+                  - 'application "area chart with 1 data series: Purchases" [ref=e1210]'
+                  - status [ref=e1216]
+                  - tooltip [aria-hidden]
+            - table [ref=e1218]:
+              - rowgroup [ref=e1219]:
+                - row [ref=e1220]:
+                  - columnheader "User" [ref=e1221]
+                  - columnheader "Commit" [ref=e1222]
+                  - columnheader "Date" [ref=e1223]
+              - rowgroup [ref=e1224]:
+                - row [ref=e1225]:
+                  - cell [ref=e1226]
+                  - cell "Fix dart Sass compatibility (#29755)" [ref=e1228]
+                  - cell "28 Nov 2025" [ref=e1230]
+                - row [ref=e1231]:
+                  - cell [ref=e1232]
+                  - cell "Change deprecated html tags to text decoration classes (#29604)" [ref=e1234]
+                  - cell "27 Nov 2025" [ref=e1236]
+                - row [ref=e1237]:
+                  - cell [ref=e1238]
+                  - cell "justify-content:between ⇒ justify-content:space-between (#29734)" [ref=e1240]
+                  - cell "26 Nov 2025" [ref=e1242]
+                - row [ref=e1243]:
+                  - cell [ref=e1244]
+                  - cell "Update change-version.js (#29736)" [ref=e1246]
+                  - cell "26 Nov 2025" [ref=e1248]
+                - row [ref=e1249]:
+                  - cell [ref=e1250]
+                  - cell "Regenerate package-lock.json (#29730)" [ref=e1252]
+                  - cell "25 Nov 2025" [ref=e1254]
+          - generic [ref=e1259]:
+            - heading "Tabler Icons" [level=2] [ref=e1260]
+            - generic [ref=e1261]:
+              - text: All icons come from the Tabler Icons set and are MIT-licensed. Visit
+              - link "Tabler Icons Website" [ref=e1262] [cursor=pointer]:
+                - /url: https://tabler.io/icons?ref=tabler-preview-content
+              - text: ", download any of the 6952 icons in SVG, PNG or React and use them in your favourite design tools."
+            - link "Download icons" [ref=e1264] [cursor=pointer]:
+              - /url: https://tabler.io/icons?ref=tabler-preview-content
+          - generic [ref=e1269]:
+            - heading "Most Visited Pages" [level=2] [ref=e1271]
+            - table [ref=e1273]:
+              - rowgroup [ref=e1274]:
+                - row [ref=e1275]:
+                  - columnheader "Page name" [ref=e1276]
+                  - columnheader "Visitors" [ref=e1277]
+                  - columnheader "Unique" [ref=e1278]
+                  - columnheader "Bounce rate" [ref=e1279]
+              - rowgroup [ref=e1280]:
+                - row [ref=e1281]:
+                  - cell [ref=e1282]:
+                    - text: /
+                    - link "Open website" [ref=e1283] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "4,896" [ref=e1288]
+                  - cell "3,654" [ref=e1289]
+                  - cell "82.54%" [ref=e1290]
+                  - cell [ref=e1291]:
+                    - img "Bounce rate trend for /" [ref=e1292]
+                - row [ref=e1295]:
+                  - cell [ref=e1296]:
+                    - text: /form-elements.html
+                    - link "Open website" [ref=e1297] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "3,652" [ref=e1302]
+                  - cell "3,215" [ref=e1303]
+                  - cell "76.29%" [ref=e1304]
+                  - cell [ref=e1305]:
+                    - img "Bounce rate trend for /form-elements.html" [ref=e1306]
+                - row [ref=e1309]:
+                  - cell [ref=e1310]:
+                    - text: /index.html
+                    - link "Open website" [ref=e1311] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "3,256" [ref=e1316]
+                  - cell "2,865" [ref=e1317]
+                  - cell "72.65%" [ref=e1318]
+                  - cell [ref=e1319]:
+                    - img "Bounce rate trend for /index.html" [ref=e1320]
+                - row [ref=e1323]:
+                  - cell [ref=e1324]:
+                    - text: /icons.html
+                    - link "Open website" [ref=e1325] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "986" [ref=e1330]
+                  - cell "865" [ref=e1331]
+                  - cell "44.89%" [ref=e1332]
+                  - cell [ref=e1333]:
+                    - img "Bounce rate trend for /icons.html" [ref=e1334]
+                - row [ref=e1337]:
+                  - cell [ref=e1338]:
+                    - text: /docs/
+                    - link "Open website" [ref=e1339] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "912" [ref=e1344]
+                  - cell "822" [ref=e1345]
+                  - cell "41.12%" [ref=e1346]
+                  - cell [ref=e1347]:
+                    - img "Bounce rate trend for /docs/" [ref=e1348]
+                - row [ref=e1351]:
+                  - cell [ref=e1352]:
+                    - text: /accordion.html
+                    - link "Open website" [ref=e1353] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "855" [ref=e1358]
+                  - cell "798" [ref=e1359]
+                  - cell "32.65%" [ref=e1360]
+                  - cell [ref=e1361]:
+                    - img "Bounce rate trend for /accordion.html" [ref=e1362]
+          - link "Get Tabler All Package" [ref=e1366] [cursor=pointer]:
+            - /url: https://tabler.io/pricing?ref=tabler-preview-homepage#bundle
+            - generic [ref=e1367]:
+              - heading "Get Admin Template, Icons, Illustrations and Emails in one bundle" [level=2] [ref=e1368]
+              - paragraph [ref=e1369]: Tabler All Package — one purchase, every premium product.
+              - generic [ref=e1370]: Get All Package
+          - generic [ref=e1372]:
+            - heading "Social Media Traffic" [level=2] [ref=e1374]
+            - table [ref=e1375]:
+              - rowgroup [ref=e1376]:
+                - row [ref=e1377]:
+                  - columnheader "Network" [ref=e1378]
+                  - columnheader "Visitors" [ref=e1379]
+              - rowgroup [ref=e1380]:
+                - row [ref=e1381]:
+                  - cell "Instagram" [ref=e1382]
+                  - cell "3,550" [ref=e1383]
+                  - cell [ref=e1384]
+                - row [ref=e1387]:
+                  - cell "Twitter" [ref=e1388]
+                  - cell "1,798" [ref=e1389]
+                  - cell [ref=e1390]
+                - row [ref=e1393]:
+                  - cell "Facebook" [ref=e1394]
+                  - cell "1,245" [ref=e1395]
+                  - cell [ref=e1396]
+                - row [ref=e1399]:
+                  - cell "TikTok" [ref=e1400]
+                  - cell "986" [ref=e1401]
+                  - cell [ref=e1402]
+                - row [ref=e1405]:
+                  - cell "Pinterest" [ref=e1406]
+                  - cell "854" [ref=e1407]
+                  - cell [ref=e1408]
+                - row [ref=e1411]:
+                  - cell "VK" [ref=e1412]
+                  - cell "650" [ref=e1413]
+                  - cell [ref=e1414]
+                - row [ref=e1417]:
+                  - cell "LinkedIn" [ref=e1418]
+                  - cell "420" [ref=e1419]
+                  - cell [ref=e1420]
+          - generic [ref=e1424]:
+            - heading "Tasks" [level=2] [ref=e1426]
+            - table [ref=e1428]:
+              - rowgroup [ref=e1429]:
+                - row [ref=e1430]:
+                  - cell [ref=e1431]:
+                    - checkbox "Select task Extend the data model." [checked] [ref=e1432]
+                  - cell [ref=e1433]:
+                    - link "Extend the data model." [ref=e1434] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "December 08, 2024" [ref=e1435]
+                  - cell [ref=e1438]:
+                    - link "2/7" [ref=e1439] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1442]:
+                    - link "3" [ref=e1443] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1446]
+                - row [ref=e1448]:
+                  - cell [ref=e1449]:
+                    - checkbox "Select task Verify the event flow." [ref=e1450]
+                  - cell [ref=e1451]:
+                    - link "Verify the event flow." [ref=e1452] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "January 01, 2024" [ref=e1453]
+                  - cell [ref=e1456]:
+                    - link "0/5" [ref=e1457] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1460]:
+                    - link "0" [ref=e1461] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1464]
+                - row [ref=e1466]:
+                  - cell [ref=e1467]:
+                    - checkbox "Select task Database backup and maintenance" [ref=e1468]
+                  - cell [ref=e1469]:
+                    - link "Database backup and maintenance" [ref=e1470] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "January 01, 2024" [ref=e1471]
+                  - cell [ref=e1474]:
+                    - link "0/5" [ref=e1475] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1478]:
+                    - link "0" [ref=e1479] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1482]
+                - row [ref=e1484]:
+                  - cell [ref=e1485]:
+                    - checkbox "Select task Identify the implementation team." [checked] [ref=e1486]
+                  - cell [ref=e1487]:
+                    - link "Identify the implementation team." [ref=e1488] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "September 01, 2024" [ref=e1489]
+                  - cell [ref=e1492]:
+                    - link "6/10" [ref=e1493] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1496]:
+                    - link "12" [ref=e1497] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1500]
+                - row [ref=e1502]:
+                  - cell [ref=e1503]:
+                    - checkbox "Select task Define users and workflow" [ref=e1504]
+                  - cell [ref=e1505]:
+                    - link "Define users and workflow" [ref=e1506] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "January 01, 2024" [ref=e1507]
+                  - cell [ref=e1510]:
+                    - link "0/5" [ref=e1511] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1514]:
+                    - link "0" [ref=e1515] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1518]
+                - row [ref=e1520]:
+                  - cell [ref=e1521]:
+                    - checkbox "Select task Check Pull Requests" [checked] [ref=e1522]
+                  - cell [ref=e1523]:
+                    - link "Check Pull Requests" [ref=e1524] [cursor=pointer]:
+                      - /url: "#"
+                  - cell "July 17, 2024" [ref=e1525]
+                  - cell [ref=e1528]:
+                    - link "2/9" [ref=e1529] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1532]:
+                    - link "3" [ref=e1533] [cursor=pointer]:
+                      - /url: "#"
+                  - cell [ref=e1536]
+          - generic [ref=e1539]:
+            - heading "Invoices" [level=2] [ref=e1541]
+            - generic [ref=e1543]:
+              - generic [ref=e1544]:
+                - text: Show
+                - textbox "Invoices count" [ref=e1546]: "8"
+                - text: entries
+              - generic [ref=e1547]:
+                - text: "Search:"
+                - textbox "Search invoice" [ref=e1549]
+            - table [ref=e1551]:
+              - rowgroup [ref=e1552]:
+                - row [ref=e1553]:
+                  - columnheader "Select all invoices" [ref=e1554]:
+                    - checkbox "Select all invoices" [ref=e1555]
+                  - columnheader "No." [ref=e1556]
+                  - columnheader "Invoice Subject" [ref=e1559]
+                  - columnheader "Client" [ref=e1560]
+                  - columnheader "VAT No." [ref=e1561]
+                  - columnheader "Created" [ref=e1562]
+                  - columnheader "Status" [ref=e1563]
+                  - columnheader "Price" [ref=e1564]
+                  - columnheader "Actions" [ref=e1565]
+              - rowgroup [ref=e1567]:
+                - row [ref=e1568]:
+                  - cell [ref=e1569]:
+                    - checkbox "Select invoice 001401" [ref=e1570]
+                  - cell "001401" [ref=e1571]
+                  - cell [ref=e1572]:
+                    - link "Design Works" [ref=e1573] [cursor=pointer]:
+                      - /url: invoice.html
+                  - cell [ref=e1574]:
+                    - img "United States" [ref=e1575]
+                    - text: Carlson Limited
+                  - cell "87956621" [ref=e1576]
+                  - cell "15 Dec 2017" [ref=e1577]
+                  - cell "Paid" [ref=e1578]
+                  - cell "$887" [ref=e1580]
+                  - cell [ref=e1581]:
+                    - button "Actions" [ref=e1583] [cursor=pointer]
+                - row [ref=e1584]:
+                  - cell [ref=e1585]:
+                    - checkbox "Select invoice 001402" [ref=e1586]
+                  - cell "001402" [ref=e1587]
+                  - cell [ref=e1588]:
+                    - link "UX Wireframes" [ref=e1589] [cursor=pointer]:
+                      - /url: invoice.html
+                  - cell [ref=e1590]:
+                    - img "United Kingdom" [ref=e1591]
+                    - text: Adobe
+                  - cell "87956421" [ref=e1592]
+                  - cell "12 Apr 2017" [ref=e1593]
+                  - cell "Pending" [ref=e1594]
+                  - cell "$1200" [ref=e1596]
+                  - cell [ref=e1597]:
+                    - button "Actions" [ref=e1599] [cursor=pointer]
+                - row [ref=e1600]:
+                  - cell [ref=e1601]:
+                    - checkbox "Select invoice 001403" [ref=e1602]
+                  - cell "001403" [ref=e1603]
+                  - cell [ref=e1604]:
+                    - link "New Dashboard" [ref=e1605] [cursor=pointer]:
+                      - /url: invoice.html
+                  - cell [ref=e1606]:
+                    - img "Germany" [ref=e1607]
+                    - text: Bluewolf
+                  - cell "87952621" [ref=e1608]
+                  - cell "23 Oct 2017" [ref=e1609]
+                  - cell "Pending" [ref=e1610]
+                  - cell "$534" [ref=e1612]
+                  - cell [ref=e1613]:
+                    - button "Actions" [ref=e1615] [cursor=pointer]
+                - row [ref=e1616]:
+                  - cell [ref=e1617]:
+                    - checkbox "Select invoice 001404" [ref=e1618]
+                  - cell "001404" [ref=e1619]
+                  - cell [ref=e1620]:
+                    - link "Landing Page" [ref=e1621] [cursor=pointer]:
+                      - /url: invoice.html
+                  - cell [ref=e1622]:
+                    - img "BR" [ref=e1623]
+                    - text: Salesforce
+                  - cell "87953421" [ref=e1624]
+                  - cell "2 Sep 2017" [ref=e1625]
+                  - cell "Due in 2 Weeks" [ref=e1626]
+                  - cell "$1500" [ref=e1628]
+                  - cell [ref=e1629]:
+                    - button "Actions" [ref=e1631] [cursor=pointer]
+                - row [ref=e1632]:
+                  - cell [ref=e1633]:
+                    - checkbox "Select invoice 001405" [ref=e1634]
+                  - cell "001405" [ref=e1635]
+                  - cell [ref=e1636]:
+                    - link "Marketing Templates" [ref=e1637] [cursor=pointer]:
+                      - /url: invoice.html
+                  - cell [ref=e1638]:
+                    - img "Poland" [ref=e1639]
+                    - text: Printic
+                  - cell "87956621" [ref=e1640]
+                  - cell "29 Jan 2018" [ref=e1641]
+                  - cell "Paid Today" [ref=e1642]
+                  - cell "$648" [ref=e1644]
+                  - cell [ref=e1645]:
+                    - button "Actions" [ref=e1647] [cursor=pointer]
+                - row [ref=e1648]:
+                  - cell [ref=e1649]:
+                    - checkbox "Select invoice 001406" [ref=e1650]
+                  - cell "001406" [ref=e1651]
+                  - cell [ref=e1652]:
+                    - link "Sales Presentation" [ref=e1653] [cursor=pointer]:
+                      - /url: invoice.html
+                  - cell [ref=e1654]:
+                    - img "BR" [ref=e1655]
+                    - text: Tabdaq
+                  - cell "87956621" [ref=e1656]
+                  - cell "4 Feb 2018" [ref=e1657]
+                  - cell "Due in 3 Weeks" [ref=e1658]
+                  - cell "$300" [ref=e1660]
+                  - cell [ref=e1661]:
+                    - button "Actions" [ref=e1663] [cursor=pointer]
+                - row [ref=e1664]:
+                  - cell [ref=e1665]:
+                    - checkbox "Select invoice 001407" [ref=e1666]
+                  - cell "001407" [ref=e1667]
+                  - cell [ref=e1668]:
+                    - link "Logo & Print" [ref=e1669] [cursor=pointer]:
+                      - /url: invoice.html
+                  - cell [ref=e1670]:
+                    - img "United States" [ref=e1671]
+                    - text: Apple
+                  - cell "87956621" [ref=e1672]
+                  - cell "22 Mar 2018" [ref=e1673]
+                  - cell "Paid Today" [ref=e1674]
+                  - cell "$2500" [ref=e1676]
+                  - cell [ref=e1677]:
+                    - button "Actions" [ref=e1679] [cursor=pointer]
+                - row [ref=e1680]:
+                  - cell [ref=e1681]:
+                    - checkbox "Select invoice 001408" [ref=e1682]
+                  - cell "001408" [ref=e1683]
+                  - cell [ref=e1684]:
+                    - link "Icons" [ref=e1685] [cursor=pointer]:
+                      - /url: invoice.html
+                  - cell [ref=e1686]:
+                    - img "Poland" [ref=e1687]
+                    - text: Tookapic
+                  - cell "87956621" [ref=e1688]
+                  - cell "13 May 2018" [ref=e1689]
+                  - cell "Paid Today" [ref=e1690]
+                  - cell "$940" [ref=e1692]
+                  - cell [ref=e1693]:
+                    - button "Actions" [ref=e1695] [cursor=pointer]
+            - generic [ref=e1697]:
+              - paragraph [ref=e1699]:
+                - text: Showing
+                - strong [ref=e1700]: 1 to 8
+                - text: of
+                - strong [ref=e1701]: 16 entries
+              - navigation "Invoices pagination" [ref=e1703]:
+                - list [ref=e1704]:
+                  - listitem [ref=e1705]:
+                    - link "Previous page" [disabled]:
+                      - /url: "#"
+                  - listitem [ref=e1706]:
+                    - link "Page 1" [ref=e1707] [cursor=pointer]:
+                      - /url: "#"
+                      - text: "1"
+                  - listitem [ref=e1708]:
+                    - link "Page 2" [ref=e1709] [cursor=pointer]:
+                      - /url: "#"
+                      - text: "2"
+                  - listitem [ref=e1710]:
+                    - link "Page 3" [ref=e1711] [cursor=pointer]:
+                      - /url: "#"
+                      - text: "3"
+                  - listitem [ref=e1712]:
+                    - link "Page 4" [ref=e1713] [cursor=pointer]:
+                      - /url: "#"
+                      - text: "4"
+                  - listitem [ref=e1714]:
+                    - link "Page 5" [ref=e1715] [cursor=pointer]:
+                      - /url: "#"
+                      - text: "5"
+                  - listitem [ref=e1716]:
+                    - link "Next page" [ref=e1717] [cursor=pointer]:
+                      - /url: "#"
+      - contentinfo [ref=e1720]:
+        - generic [ref=e1722]:
+          - navigation "Footer" [ref=e1724]:
+            - list [ref=e1725]:
+              - listitem [ref=e1726]:
+                - link "Documentation" [ref=e1727] [cursor=pointer]:
+                  - /url: https://docs.tabler.io/
+              - listitem [ref=e1728]:
+                - link "License" [ref=e1729] [cursor=pointer]:
+                  - /url: license.html
+              - listitem [ref=e1730]:
+                - link "Source code" [ref=e1731] [cursor=pointer]:
+                  - /url: https://github.com/tabler/tabler
+              - listitem [ref=e1732]:
+                - link "Sponsor" [ref=e1733] [cursor=pointer]:
+                  - /url: https://github.com/sponsors/codecalm
+          - list [ref=e1737]:
+            - listitem [ref=e1738]:
+              - text: Copyright © 2026
+              - link "Tabler" [ref=e1739] [cursor=pointer]:
+                - /url: ""
+              - text: . All rights reserved.
+            - listitem [ref=e1740]:
+              - link "v1.8.6" [ref=e1741] [cursor=pointer]:
+                - /url: changelog.html
+  - button "Customize" [ref=e1742] [cursor=pointer]
+```

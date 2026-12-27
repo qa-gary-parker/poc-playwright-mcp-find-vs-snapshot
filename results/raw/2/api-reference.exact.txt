@@ -1,0 +1,60 @@
+### Result
+Found 5 matches for "dragAndDrop":
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - list [ref=e1088]:
+                - listitem [ref=e1089]:
+                  ...
+                  - link "#" [ref=e1091] [cursor=pointer]:
+                    - /url: "#page-context-return"
+              - separator [ref=e1092]
+              - heading [level=3] [ref=e1093]:
+                - text: dragAndDrop
+                - link "Direct link to dragAndDrop" [ref=e1094] [cursor=pointer]:
+                  - /url: "#page-drag-and-drop"
+                  - text: "#"
+              - text: "Added in: v1.13"
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - generic [ref=e298]:
+          - article [ref=e299]:
+            - generic [ref=e312]:
+              - paragraph [ref=e1098]:
+                - strong [ref=e1099]: Usage
+              - generic [ref=e9325]:
+                - code [ref=e9327]:
+                  - generic [ref=e9328]: await page.dragAndDrop('#source', '#target');
+                  - generic [ref=e9329]: "// or specify exact positions relative to the top-left corners of the elements:"
+                  - generic [ref=e9330]: "await page.dragAndDrop('#source', '#target', {"
+                  - generic [ref=e9331]: "sourcePosition: { x: 34, y: 7 },"
+                  - generic [ref=e9332]: "targetPosition: { x: 10, y: 20 },"
+                  - generic [ref=e9333]: "});"
+
+----
+
+- generic [ref=e2]:
+  - generic [ref=e33]:
+    - main [ref=e294]:
+      - generic [ref=e296]:
+        - list [ref=e8653]:
+          - listitem [ref=e8654]:
+            - list [ref=e8656]:
+              - listitem [ref=e8683]:
+                - link "context" [ref=e8684] [cursor=pointer]:
+                  - /url: "#page-context"
+              - listitem [ref=e8685]:
+                - link "dragAndDrop" [ref=e8686] [cursor=pointer]:
+                  - /url: "#page-drag-and-drop"
+              - listitem [ref=e8687]:
+                - link "emulateMedia" [ref=e8688] [cursor=pointer]:

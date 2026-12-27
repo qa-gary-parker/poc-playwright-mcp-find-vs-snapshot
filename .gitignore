@@ -1,0 +1,4 @@
+node_modules/
+.playwright-mcp/
+results/raw/files/
+video/out/

@@ -1,0 +1,624 @@
+### Page
+- Page URL: https://en.wikipedia.org/w/index.php?search=playwright+testing&ns0=1&fulltext=1&limit=50
+- Page Title: playwright testing - Search results - Wikipedia
+- Console: 0 errors, 1 warnings
+### Snapshot r1
+```yaml
+- generic [active] [ref=e1]:
+  - link "Jump to content" [ref=e2] [cursor=pointer]:
+    - /url: "#bodyContent"
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - navigation "Site" [ref=e6]:
+        - generic "Main menu" [ref=e7]:
+          - button "Main menu" [ref=e8] [cursor=pointer]
+          - generic [ref=e11]: Main menu
+      - link [ref=e12] [cursor=pointer]:
+        - /url: /wiki/Main_Page
+        - generic [ref=e13]:
+          - img "Wikipedia" [ref=e14]
+          - img "The Free Encyclopedia" [ref=e15]
+    - generic [ref=e16]:
+      - search [ref=e17]:
+        - generic [ref=e20]:
+          - searchbox "Search Wikipedia" [ref=e23]
+          - button "Search" [ref=e25]
+      - navigation "Personal tools" [ref=e26]:
+        - list [ref=e30]:
+          - listitem [ref=e31]:
+            - link "Donate" [ref=e32] [cursor=pointer]:
+              - /url: https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en
+          - listitem [ref=e33]:
+            - link "Create account" [ref=e34] [cursor=pointer]:
+              - /url: /w/index.php?title=Special:CreateAccount&returnto=Special%3ASearch&returntoquery=fulltext%3D1%26limit%3D50%26ns0%3D1%26search%3Dplaywright%2Btesting
+          - listitem [ref=e35]:
+            - link "Log in" [ref=e36] [cursor=pointer]:
+              - /url: /w/index.php?title=Special:UserLogin&returnto=Special%3ASearch&returntoquery=fulltext%3D1%26limit%3D50%26ns0%3D1%26search%3Dplaywright%2Btesting
+  - generic [ref=e38]:
+    - main [ref=e42]:
+      - generic [ref=e43]:
+        - heading "Search results" [level=1] [ref=e44]
+        - generic [ref=e45]:
+          - button "347 languages" [ref=e46] [cursor=pointer]
+          - generic [ref=e49]: 347 languages
+      - generic [ref=e51]:
+        - generic:
+          - navigation "Namespaces"
+        - generic [ref=e52]:
+          - navigation "Views"
+          - navigation "Page tools" [ref=e53]:
+            - generic [ref=e54]:
+              - button "Tools" [ref=e55] [cursor=pointer]
+              - generic [ref=e58]: Tools
+      - navigation "Appearance" [ref=e61]:
+        - generic [ref=e64]:
+          - generic [ref=e65]: Appearance
+          - button "Hide Appearance" [ref=e66] [cursor=pointer]: hide
+      - generic "Search results" [ref=e67]:
+        - link "Help" [ref=e71] [cursor=pointer]:
+          - /url: /wiki/Help:Searching
+        - generic [ref=e73]:
+          - generic [ref=e77]:
+            - generic:
+              - generic [ref=e80]:
+                - searchbox [ref=e83]: playwright testing
+                - button "Search" [ref=e86] [cursor=pointer]
+              - generic [ref=e87]:
+                - text: Results
+                - strong [ref=e88]: 1 – 50
+                - text: of
+                - strong [ref=e89]: 4,179
+          - generic [ref=e90]:
+            - paragraph [ref=e92]:
+              - generic [ref=e93]:
+                - text: The page "
+                - link "Playwright testing" [ref=e94] [cursor=pointer]:
+                  - /url: /w/index.php?title=Playwright_testing&action=edit&redlink=1
+                - text: "\" does not exist. You can"
+                - link "create a draft and submit it for review" [ref=e95] [cursor=pointer]:
+                  - /url: /wiki/Wikipedia:Article_wizard
+                - text: or
+                - link "request that a redirect be created" [ref=e96] [cursor=pointer]:
+                  - /url: /wiki/Wikipedia:Articles_for_creation/Redirects
+                - text: ", but consider checking the search results below to see whether the topic is already covered."
+            - generic [ref=e98]:
+              - combobox [ref=e101]:
+                - option "20 items"
+                - option "50 items" [selected]
+                - option "100 items"
+                - option "250 items"
+                - option "500 items"
+              - generic [ref=e102]:
+                - button "First page" [ref=e103] [cursor=pointer]
+                - button "Previous page" [ref=e105] [cursor=pointer]
+                - button "Next page" [ref=e107] [cursor=pointer]
+            - list [ref=e110]:
+              - listitem [ref=e111]:
+                - generic [ref=e117]:
+                  - link "Playwright (software)" [ref=e119] [cursor=pointer]:
+                    - /url: /wiki/Playwright_(software)
+                  - generic [ref=e120]: Playwright is an open-source automation library for browser testing and web scraping developed by Microsoft and launched on 31 January 2020, which has...
+                  - generic [ref=e121]: 12 KB (1,123 words) – 00:00, 29 November 2026
+              - listitem [ref=e122]:
+                - generic [ref=e128]:
+                  - link "Integration testing" [ref=e130] [cursor=pointer]:
+                    - /url: /wiki/Integration_testing
+                  - generic [ref=e131]: Integration testing is a form of software testing in which multiple software components, modules, or services are tested together to verify they work as...
+                  - generic [ref=e132]: 6 KB (716 words) – 14:20, 25 February 2026
+              - listitem [ref=e133]:
+                - generic [ref=e139]:
+                  - link "Comparison of GUI testing tools" [ref=e141] [cursor=pointer]:
+                    - /url: /wiki/Comparison_of_GUI_testing_tools
+                  - generic [ref=e142]: GUI testing tools serve the purpose of automating the testing process of software with graphical user interfaces. "AutoHotkey". AutoHotkey. May 24, 2020...
+                  - generic [ref=e143]: 9 KB (256 words) – 03:43, 11 May 2026
+              - listitem [ref=e144]:
+                - generic [ref=e145]:
+                  - link [ref=e147] [cursor=pointer]:
+                    - /url: /wiki/Acceptance_testing
+                    - img "Thumbnail for Acceptance testing" [ref=e148]
+                  - generic [ref=e149]:
+                    - link "Acceptance testing" [ref=e151] [cursor=pointer]:
+                      - /url: /wiki/Acceptance_testing
+                    - generic [ref=e152]: forms of acceptance testing are, user acceptance testing (UAT), end-user testing, operational acceptance testing (OAT), acceptance test-driven development...
+                    - generic [ref=e153]: 22 KB (2,426 words) – 21:56, 6 December 2026
+              - listitem [ref=e154]:
+                - generic [ref=e155]:
+                  - link [ref=e157] [cursor=pointer]:
+                    - /url: /wiki/Jason_Miller_(playwright)
+                    - img "Thumbnail for Jason Miller (playwright)" [ref=e158]
+                  - generic [ref=e159]:
+                    - link "Jason Miller (playwright)" [ref=e161] [cursor=pointer]:
+                      - /url: /wiki/Jason_Miller_(playwright)
+                    - generic [ref=e162]: 2001), better known by his stage name Jason Miller, was an American playwright and actor. He won the 1973 Pulitzer Prize for Drama and Tony Award for...
+                    - generic [ref=e163]: 15 KB (1,076 words) – 13:08, 4 December 2026
+              - listitem [ref=e164]:
+                - generic [ref=e170]:
+                  - generic [ref=e171]:
+                    - link "Headless browser" [ref=e172] [cursor=pointer]:
+                      - /url: /wiki/Headless_browser
+                    - generic [ref=e173]:
+                      - text: (section
+                      - link "Test automation" [ref=e174] [cursor=pointer]:
+                        - /url: /wiki/Headless_browser#Test_automation
+                      - text: )
+                  - generic [ref=e175]: part of their testing apparatus. Capybara uses headless browsing, either via WebKit or Headless Chrome to mimic user behavior in its testing protocols. Jasmine...
+                  - generic [ref=e176]: 11 KB (1,061 words) – 13:46, 6 September 2026
+              - listitem [ref=e177]:
+                - generic [ref=e183]:
+                  - link "List of group-0 ISBN publisher codes" [ref=e185] [cursor=pointer]:
+                    - /url: /wiki/List_of_group-0_ISBN_publisher_codes
+                  - generic [ref=e186]: Walker and Company 8028 W. B. Eerdmans 8031 ASTM (American Society for Testing and Materials) 8032 University of Nebraska Press 8034 Avalon Books an imprint...
+                  - generic [ref=e187]: 110 KB (487 words) – 17:42, 19 December 2026
+              - listitem [ref=e188]:
+                - generic [ref=e194]:
+                  - link "Functional testing" [ref=e196] [cursor=pointer]:
+                    - /url: /wiki/Functional_testing
+                  - generic [ref=e197]: white-box testing). Sometimes, functional testing is a quality assurance (QA) process. As a form of system testing, functional testing tests slices of...
+                  - generic [ref=e198]: 4 KB (1,083 words) – 10:34, 25 June 2026
+              - listitem [ref=e199]:
+                - generic [ref=e200]:
+                  - link [ref=e202] [cursor=pointer]:
+                    - /url: /wiki/Robot_Framework
+                    - img "Thumbnail for Robot Framework" [ref=e203]
+                  - generic [ref=e204]:
+                    - generic [ref=e205]:
+                      - link "Robot Framework" [ref=e206] [cursor=pointer]:
+                        - /url: /wiki/Robot_Framework
+                      - generic [ref=e207]: (category Software testing)
+                    - generic [ref=e208]: generic software test automation framework for acceptance testing and acceptance test-driven development (ATDD). It is a keyword-driven testing framework that...
+                    - generic [ref=e209]: 6 KB (497 words) – 10:38, 23 December 2026
+              - listitem [ref=e210]:
+                - generic [ref=e211]:
+                  - link [ref=e213] [cursor=pointer]:
+                    - /url: /wiki/Cypress_(software)
+                    - img "Thumbnail for Cypress (software)" [ref=e214]
+                  - generic [ref=e215]:
+                    - generic [ref=e216]:
+                      - link "Cypress (software)" [ref=e217] [cursor=pointer]:
+                        - /url: /wiki/Cypress_(software)
+                      - generic [ref=e218]: (category Graphical user interface testing)
+                    - generic [ref=e219]: and paid plans. Cypress has been compared to Selenium. Playwright (software) List of web testing tools "Public Beta Launch". docs.cypress.io. Archived...
+                    - generic [ref=e220]: 3 KB (172 words) – 23:54, 28 November 2026
+              - listitem [ref=e221]:
+                - generic [ref=e227]:
+                  - link "List of Sapphire & Steel serials" [ref=e229] [cursor=pointer]:
+                    - /url: /wiki/List_of_Sapphire_%26_Steel_serials
+                  - generic [ref=e230]: In an abandoned theatre on Christmas Eve, plans to celebrate a dead playwright's work threaten to lure Sapphire and Steel into a maze from which there...
+                  - generic [ref=e231]: 18 KB (92 words) – 20:05, 6 November 2026
+              - listitem [ref=e232]:
+                - generic [ref=e238]:
+                  - generic [ref=e239]:
+                    - link "List of TypeScript software and tools" [ref=e240] [cursor=pointer]:
+                      - /url: /wiki/List_of_TypeScript_software_and_tools
+                    - generic [ref=e241]:
+                      - text: (section
+                      - link "Testing frameworks" [ref=e242] [cursor=pointer]:
+                        - /url: /wiki/List_of_TypeScript_software_and_tools#Testing_frameworks
+                      - text: )
+                  - generic [ref=e243]: TypeScript Playwright — browser automation and testing framework supporting TypeScript Testing Library — family of testing utilities, including React Testing Library...
+                  - generic [ref=e244]: 18 KB (1,542 words) – 15:10, 8 December 2026
+              - listitem [ref=e245]:
+                - generic [ref=e251]:
+                  - generic [ref=e252]:
+                    - link "BrowserStack" [ref=e253] [cursor=pointer]:
+                      - /url: /wiki/BrowserStack
+                    - generic [ref=e254]: (category Load testing tools)
+                  - generic [ref=e255]: BrowserStack is a cloud-based software testing platform founded in 2011. It provides tools for testing websites and mobile applications across multiple...
+                  - generic [ref=e256]: 20 KB (1,631 words) – 16:13, 20 December 2026
+              - listitem [ref=e257]:
+                - generic [ref=e263]:
+                  - 'link "Meanings of minor-planet names: 10001–11000" [ref=e265] [cursor=pointer]':
+                    - /url: /wiki/Meanings_of_minor-planet_names:_10001%E2%80%9311000
+                  - generic [ref=e266]: 10586 10587 Strindberg 1996 NF3 August Strindberg (1849–1912), a Swedish playwright and novelist. His works include Röda Rummet ("The Red Room", 1879), Fröken...
+                  - generic [ref=e267]: 182 KB (433 words) – 09:49, 22 December 2026
+              - listitem [ref=e268]:
+                - generic [ref=e274]:
+                  - link "Norm Foster (playwright)" [ref=e276] [cursor=pointer]:
+                    - /url: /wiki/Norm_Foster_(playwright)
+                  - generic [ref=e277]: OC (born February 14, 1949) is a Canadian playwright, considered to be Canada's most produced playwright. Foster has frequently been referred to as Canada's...
+                  - generic [ref=e278]: 53 KB (2,214 words) – 01:40, 22 November 2026
+              - listitem [ref=e279]:
+                - generic [ref=e285]:
+                  - 'link "Meanings of minor-planet names: 6001–7000" [ref=e287] [cursor=pointer]':
+                    - /url: /wiki/Meanings_of_minor-planet_names:_6001%E2%80%937000
+                  - generic [ref=e288]: MPC · 6261 6262 Javid 1978 RZ Huseyn Javid (1882–1941), Azerbaijani poet, playwright and historian MPC · 6262 6263 Druckmüller 1980 PX Miloslav Druckmüller...
+                  - generic [ref=e289]: 184 KB (457 words) – 09:17, 13 December 2026
+              - listitem [ref=e290]:
+                - generic [ref=e296]:
+                  - link "List of A Country Practice episodes (seasons 1–8)" [ref=e298] [cursor=pointer]:
+                    - /url: /wiki/List_of_A_Country_Practice_episodes_(seasons_1%E2%80%938)
+                  - generic [ref=e299]: hospital is coming to visit. Vicky takes an instant dislike to a once famous playwright who arrives in the Valley. When Brendan gets an attractive job offer he...
+                  - generic [ref=e300]: 193 KB (335 words) – 22:00, 9 November 2026
+              - listitem [ref=e301]:
+                - generic [ref=e307]:
+                  - link "List of The Dick Van Dyke Show episodes" [ref=e309] [cursor=pointer]:
+                    - /url: /wiki/List_of_The_Dick_Van_Dyke_Show_episodes
+                  - generic [ref=e310]: humor. Rob doesn't feel good about tampering with the work of a noted playwright. Alan doesn't want Yates or anyone else to know. Rob reluctantly agrees...
+                  - generic [ref=e311]: 251 KB (642 words) – 23:01, 7 December 2026
+              - listitem [ref=e312]:
+                - generic [ref=e313]:
+                  - link [ref=e315] [cursor=pointer]:
+                    - /url: /wiki/Will_Brill
+                    - img "Thumbnail for Will Brill" [ref=e316]
+                  - generic [ref=e317]:
+                    - link "Will Brill" [ref=e319] [cursor=pointer]:
+                      - /url: /wiki/Will_Brill
+                    - generic [ref=e320]: Uncle Vanya Astrov OHenry Productions Off-Broadway Stereophonic Reg Playwrights Horizons World premiere; Off-Broadway 2024 John Golden Theatre Broadway...
+                    - generic [ref=e321]: 11 KB (501 words) – 03:49, 15 December 2026
+              - listitem [ref=e322]:
+                - generic [ref=e328]:
+                  - 'link "Sexton Blake bibliography part 2: 1912–1945" [ref=e330] [cursor=pointer]':
+                    - /url: /wiki/Sexton_Blake_bibliography_part_2:_1912%E2%80%931945
+                  - generic [ref=e331]: Own Anon. (William Murray Graydon) The Penny Popular 144 The Penniless Playwright Anon. (William Murray Graydon) The Penny Popular 145 The Unfinished Drama...
+                  - generic [ref=e332]: 419 KB (1,744 words) – 04:25, 18 September 2026
+              - listitem [ref=e333]:
+                - generic [ref=e339]:
+                  - generic [ref=e340]:
+                    - link "Endorsements in the 2017 United Kingdom general election" [ref=e341] [cursor=pointer]:
+                      - /url: /wiki/Endorsements_in_the_2017_United_Kingdom_general_election
+                    - generic [ref=e342]:
+                      - text: (section
+                      - link "Southampton Test" [ref=e343] [cursor=pointer]:
+                        - /url: /wiki/Endorsements_in_the_2017_United_Kingdom_general_election#Southampton_Test
+                      - text: )
+                  - generic [ref=e344]: Josie Long, comedian. Lowkey, rapper and activist. Sabrina Mahfouz, poet, playwright and performer. Jason Manford, comedian. Ian Martin, writer. Francesca...
+                  - generic [ref=e345]: 164 KB (11,862 words) – 06:39, 12 December 2026
+              - listitem [ref=e346]:
+                - generic [ref=e352]:
+                  - link "2023 in American television" [ref=e354] [cursor=pointer]:
+                    - /url: /wiki/2023_in_American_television
+                  - generic [ref=e355]: "27, 2023). \"Jerome Coopersmith Dies: 'Hawaii Five-O' Writer, Broadway Playwright Was 97\". Deadline Hollywood. Gans, Charles J. (July 21, 2023). \"Tony Bennett..."
+                  - generic [ref=e356]: 302 KB (13,122 words) – 01:50, 25 December 2026
+              - listitem [ref=e357]:
+                - generic [ref=e363]:
+                  - link "List of Puerto Rican films" [ref=e365] [cursor=pointer]:
+                    - /url: /wiki/List_of_Puerto_Rican_films
+                  - generic [ref=e366]: Emil Moró Drama Film adaptation of the play Vejigantes by Puerto Rican playwright Francisco Arriví La Comuna Linda D. Maymí Maritere Vélez, Yussef Soto...
+                  - generic [ref=e367]: 131 KB (74 words) – 01:30, 16 November 2026
+              - listitem [ref=e368]:
+                - generic [ref=e374]:
+                  - generic [ref=e375]:
+                    - link "Vararuchi" [ref=e376] [cursor=pointer]:
+                      - /url: /wiki/Vararuchi
+                    - generic [ref=e377]: (category Sanskrit dramatists and playwrights)
+                  - generic [ref=e378]: with Indradatta and Vyādi. Though Vararuchi was defeated by Pāṇini in a test of scholarship, Vararuchi by hard work excelled Pāṇini in grammar. Later...
+                  - generic [ref=e379]: 36 KB (4,870 words) – 17:05, 1 June 2026
+              - listitem [ref=e380]:
+                - generic [ref=e381]:
+                  - link [ref=e383] [cursor=pointer]:
+                    - /url: /wiki/Fraser_Kershaw
+                    - img "Thumbnail for Fraser Kershaw" [ref=e384]
+                  - generic [ref=e385]:
+                    - generic [ref=e386]:
+                      - link "Fraser Kershaw" [ref=e387] [cursor=pointer]:
+                        - /url: /wiki/Fraser_Kershaw
+                      - generic [ref=e388]: (category 21st-century American dramatists and playwrights)
+                    - generic [ref=e389]: assess solutions with its data. Luxury Travel Magazine featured Kershaw testing out prototype luggage designed by the Swedish brand Thule Group. Kershaw...
+                    - generic [ref=e390]: 50 KB (4,421 words) – 03:45, 29 October 2026
+              - listitem [ref=e391]:
+                - generic [ref=e392]:
+                  - link [ref=e394] [cursor=pointer]:
+                    - /url: /wiki/Zhang_Jingsheng
+                    - img "Thumbnail for Zhang Jingsheng" [ref=e395]
+                  - generic [ref=e396]:
+                    - link "Zhang Jingsheng" [ref=e398] [cursor=pointer]:
+                      - /url: /wiki/Zhang_Jingsheng
+                    - generic [ref=e399]: of the Candlestick Monk'). One particularly successful parody by comic playwright Xu Zhuodai, entitled The Art of Sex (性藝; Xìngyì), featured Zhang being...
+                    - generic [ref=e400]: 75 KB (9,531 words) – 09:40, 30 July 2026
+              - listitem [ref=e401]:
+                - generic [ref=e407]:
+                  - generic [ref=e408]:
+                    - link "Kate Clanchy" [ref=e409] [cursor=pointer]:
+                      - /url: /wiki/Kate_Clanchy
+                    - generic [ref=e410]: (category 20th-century Scottish dramatists and playwrights)
+                  - generic [ref=e411]: "Taught Me Clanchy, Kate (21 November 2023). \"Kate Clanchy: For my mother, the test of a good teacher was how much you gave the children\". The Times. Retrieved..."
+                  - generic [ref=e412]: 28 KB (2,370 words) – 13:09, 30 November 2026
+              - listitem [ref=e413]:
+                - generic [ref=e414]:
+                  - link [ref=e416] [cursor=pointer]:
+                    - /url: /wiki/I._C._Vissarion
+                    - img "Thumbnail for I. C. Vissarion" [ref=e417]
+                  - generic [ref=e418]:
+                    - generic [ref=e419]:
+                      - link "I. C. Vissarion" [ref=e420] [cursor=pointer]:
+                        - /url: /wiki/I._C._Vissarion
+                      - generic [ref=e421]: (category 20th-century Romanian dramatists and playwrights)
+                    - generic [ref=e422]: "\"all-new fairy tales\" by a chance remark from sociologist Dimitrie Gusti. He tested his storytelling techniques on a juvenile audience, at Costeștii de Vale..."
+                    - generic [ref=e423]: 70 KB (8,943 words) – 22:13, 17 December 2026
+              - listitem [ref=e424]:
+                - generic [ref=e425]:
+                  - link [ref=e427] [cursor=pointer]:
+                    - /url: /wiki/List_of_Christmas_films
+                    - img "Thumbnail for List of Christmas films" [ref=e428]
+                  - generic [ref=e429]:
+                    - link "List of Christmas films" [ref=e431] [cursor=pointer]:
+                      - /url: /wiki/List_of_Christmas_films
+                    - generic [ref=e432]: "the VeggieTales characters. VeggieTales: The Star of Christmas 2002 Playwrights Cavis Appythart (Bob the Tomato) and Millward Phelps (Larry the Cucumber)..."
+                    - generic [ref=e433]: 196 KB (2,199 words) – 09:05, 27 December 2026
+              - listitem [ref=e434]:
+                - generic [ref=e435]:
+                  - link [ref=e437] [cursor=pointer]:
+                    - /url: /wiki/A._L._Zissu
+                    - img "Thumbnail for A. L. Zissu" [ref=e438]
+                  - generic [ref=e439]:
+                    - generic [ref=e440]:
+                      - link "A. L. Zissu" [ref=e441] [cursor=pointer]:
+                        - /url: /wiki/A._L._Zissu
+                      - generic [ref=e442]: (category 20th-century Romanian dramatists and playwrights)
+                    - generic [ref=e443]: and launched an ideological attack against Zissu. The authorities were testing some forms of repression against Zissu and his movement, which centered...
+                    - generic [ref=e444]: 110 KB (14,542 words) – 20:48, 22 December 2026
+              - listitem [ref=e445]:
+                - generic [ref=e451]:
+                  - link "Petra Markham" [ref=e453] [cursor=pointer]:
+                    - /url: /wiki/Petra_Markham
+                  - generic [ref=e454]: "(1914–2007). She had three sisters: actress Kika Markham (born 1940), poet and playwright Jehane Markham (1949–2024), and make-up artist Sonia Markham (1938–2016)..."
+                  - generic [ref=e455]: 6 KB (107 words) – 13:33, 15 September 2026
+              - listitem [ref=e456]:
+                - generic [ref=e457]:
+                  - link [ref=e459] [cursor=pointer]:
+                    - /url: /wiki/Kelsey_Grammer
+                    - img "Thumbnail for Kelsey Grammer" [ref=e460]
+                  - generic [ref=e461]:
+                    - link "Kelsey Grammer" [ref=e463] [cursor=pointer]:
+                      - /url: /wiki/Kelsey_Grammer
+                    - generic [ref=e464]: Gliatto, Tom; Tomashoff, Craig; Matsumoto, Nancy (December 5, 1994). "Grammer Tested". People. Vol. 42, no. 23. p. 94. Retrieved December 4, 2021. Byrne, Bridget...
+                    - generic [ref=e465]: 92 KB (7,115 words) – 04:43, 26 December 2026
+              - listitem [ref=e466]:
+                - generic [ref=e467]:
+                  - link [ref=e469] [cursor=pointer]:
+                    - /url: /wiki/Mihail_(Marcel)_Avramescu
+                    - img "Thumbnail for Mihail (Marcel) Avramescu" [ref=e470]
+                  - generic [ref=e471]:
+                    - generic [ref=e472]:
+                      - link "Mihail (Marcel) Avramescu" [ref=e473] [cursor=pointer]:
+                        - /url: /wiki/Mihail_(Marcel)_Avramescu
+                      - generic [ref=e474]: (category 20th-century Romanian dramatists and playwrights)
+                    - generic [ref=e475]: Nina Cassian, who came over to see him as a parish priest (and also to test his paranormal abilities, in which she still trusted). Her diaries attest...
+                    - generic [ref=e476]: 58 KB (7,380 words) – 14:18, 14 December 2026
+              - listitem [ref=e477]:
+                - generic [ref=e483]:
+                  - link "List of Old Etonians born in the 20th century" [ref=e485] [cursor=pointer]:
+                    - /url: /wiki/List_of_Old_Etonians_born_in_the_20th_century
+                  - generic [ref=e486]: British royal family Heathcote Williams (1941–2017), poet, actor and playwright Sir George Young, 6th Baronet (born 1941), Secretary of State for Transport...
+                  - generic [ref=e487]: 205 KB (16,861 words) – 07:31, 24 December 2026
+              - listitem [ref=e488]:
+                - generic [ref=e489]:
+                  - link [ref=e491] [cursor=pointer]:
+                    - /url: /wiki/Mukhtar_Auezov
+                    - img "Thumbnail for Mukhtar Auezov" [ref=e492]
+                  - generic [ref=e493]:
+                    - generic [ref=e494]:
+                      - link "Mukhtar Auezov" [ref=e495] [cursor=pointer]:
+                        - /url: /wiki/Mukhtar_Auezov
+                      - generic [ref=e496]: (category Kazakhstani dramatists and playwrights)
+                    - generic [ref=e497]: England did not occur. On 3 June 1961, he traveled to Moscow for medical tests. On 27 June 1961 – his heart failed during a surgical operation. In his...
+                    - generic [ref=e498]: 20 KB (2,525 words) – 14:25, 23 October 2026
+              - listitem [ref=e499]:
+                - generic [ref=e505]:
+                  - link "Miscegenation in Asia" [ref=e507] [cursor=pointer]:
+                    - /url: /wiki/Miscegenation_in_Asia
+                  - generic [ref=e508]: 2.5% "unknown." Notable African-Japanese include American author and playwright Velina Hasu Houston who was born in territorial waters off the coast of...
+                  - generic [ref=e509]: 133 KB (16,168 words) – 17:00, 26 November 2026
+              - listitem [ref=e510]:
+                - generic [ref=e511]:
+                  - link [ref=e513] [cursor=pointer]:
+                    - /url: /wiki/Clark_Gregg
+                    - img "Thumbnail for Clark Gregg" [ref=e514]
+                  - generic [ref=e515]:
+                    - link "Clark Gregg" [ref=e517] [cursor=pointer]:
+                      - /url: /wiki/Clark_Gregg
+                    - generic [ref=e518]: Nature of Love Bernie Orpheum Theatre, Off-Broadway 1991 The Old Boy Bud Playwrights Horizons, Off-Broadway 1992 Nothing Sacred Bazarov Linda Gross Theater...
+                    - generic [ref=e519]: 35 KB (2,112 words) – 06:15, 21 October 2026
+              - listitem [ref=e520]:
+                - generic [ref=e521]:
+                  - link [ref=e523] [cursor=pointer]:
+                    - /url: /wiki/Apostolos_Doxiadis
+                    - img "Thumbnail for Apostolos Doxiadis" [ref=e524]
+                  - generic [ref=e525]:
+                    - generic [ref=e526]:
+                      - link "Apostolos Doxiadis" [ref=e527] [cursor=pointer]:
+                        - /url: /wiki/Apostolos_Doxiadis
+                      - generic [ref=e528]: (category Greek dramatists and playwrights)
+                    - generic [ref=e529]: Cohen, Nick (22 January 2017). "Fate of eight Turkish airmen is an acid test for democracy". The Guardian. Retrieved 19 February 2026. name="HRW2020">"Greece:...
+                    - generic [ref=e530]: 37 KB (3,089 words) – 13:04, 26 November 2026
+              - listitem [ref=e531]:
+                - generic [ref=e532]:
+                  - link [ref=e534] [cursor=pointer]:
+                    - /url: /wiki/Jeff_Daniels
+                    - img "Thumbnail for Jeff Daniels" [ref=e535]
+                  - generic [ref=e536]:
+                    - generic [ref=e537]:
+                      - link "Jeff Daniels" [ref=e538] [cursor=pointer]:
+                        - /url: /wiki/Jeff_Daniels
+                      - generic [ref=e539]: (category 20th-century American dramatists and playwrights)
+                    - generic [ref=e540]: "Year Artist Song Role Album 1995 Crash Test Dummies featuring Ellen Reid \"The Ballad of Peter Pumpkinhead\" Harry Dunne Dumb and Dumber: Original Motion..."
+                    - generic [ref=e541]: 55 KB (4,100 words) – 03:22, 19 November 2026
+              - listitem [ref=e542]:
+                - generic [ref=e543]:
+                  - link [ref=e545] [cursor=pointer]:
+                    - /url: /wiki/Vanessa_Kirby
+                    - img "Thumbnail for Vanessa Kirby" [ref=e546]
+                  - generic [ref=e547]:
+                    - link "Vanessa Kirby" [ref=e549] [cursor=pointer]:
+                      - /url: /wiki/Vanessa_Kirby
+                    - generic [ref=e550]: Harriet Walter and Harry Melling. She also appeared in the play The Acid Test by Anya Reiss at the Royal Court Theatre, directed by Simon Godwin. For her...
+                    - generic [ref=e551]: 53 KB (3,476 words) – 12:33, 23 December 2026
+              - listitem [ref=e552]:
+                - generic [ref=e553]:
+                  - link [ref=e555] [cursor=pointer]:
+                    - /url: /wiki/Friedrich_Schiller
+                    - img "Thumbnail for Friedrich Schiller" [ref=e556]
+                  - generic [ref=e557]:
+                    - generic [ref=e558]:
+                      - link "Friedrich Schiller" [ref=e559] [cursor=pointer]:
+                        - /url: /wiki/Friedrich_Schiller
+                      - generic [ref=e560]: (category 18th-century German dramatists and playwrights)
+                    - generic [ref=e561]: was a German playwright, poet, philosopher and historian. Schiller is considered to be one of Germany's most important classical playwrights. He was one...
+                    - generic [ref=e562]: 44 KB (4,687 words) – 16:00, 29 November 2026
+              - listitem [ref=e563]:
+                - generic [ref=e569]:
+                  - link "List of films based on actual events (before 1940)" [ref=e571] [cursor=pointer]:
+                    - /url: /wiki/List_of_films_based_on_actual_events_(before_1940)
+                  - generic [ref=e572]: (1914) – British biographical film following the life of the English playwright William Shakespeare The Oubliette (1914) – silent historical drama film...
+                  - generic [ref=e573]: 220 KB (19,648 words) – 21:25, 21 December 2026
+              - listitem [ref=e574]:
+                - generic [ref=e575]:
+                  - link [ref=e577] [cursor=pointer]:
+                    - /url: /wiki/Alan_Cumming
+                    - img "Thumbnail for Alan Cumming" [ref=e578]
+                  - generic [ref=e579]:
+                    - generic [ref=e580]:
+                      - link "Alan Cumming" [ref=e581] [cursor=pointer]:
+                        - /url: /wiki/Alan_Cumming
+                      - generic [ref=e582]: (category Bisexual dramatists and playwrights)
+                    - generic [ref=e583]: Cumming was not his biological son. Later, Cumming and his brother took DNA tests that proved they were indeed his biological children. Cumming said that...
+                    - generic [ref=e584]: 59 KB (5,423 words) – 12:23, 25 December 2026
+              - listitem [ref=e585]:
+                - generic [ref=e591]:
+                  - link "List of organisms named after famous people (born 1925–1949)" [ref=e593] [cursor=pointer]:
+                    - /url: /wiki/List_of_organisms_named_after_famous_people_(born_1925%E2%80%931949)
+                  - generic [ref=e594]: PMC 8778453. PMID 35055901. Platania, L.; Pavlek, M.; Arnedo, M. (2020). "Testing the monophyly of the ground-dweller spider genus Harpactea Bristowe, 1939...
+                  - generic [ref=e595]: 524 KB (22,755 words) – 19:19, 17 December 2026
+              - listitem [ref=e596]:
+                - generic [ref=e597]:
+                  - link [ref=e599] [cursor=pointer]:
+                    - /url: /wiki/Timoth%C3%A9e_Chalamet
+                    - img "Thumbnail for Timothée Chalamet" [ref=e600]
+                  - generic [ref=e601]:
+                    - link "Timothée Chalamet" [ref=e603] [cursor=pointer]:
+                      - /url: /wiki/Timoth%C3%A9e_Chalamet
+                    - generic [ref=e604]: autobiographical play Prodigal Son at Manhattan Theatre Club. Handpicked by its playwright and director John Patrick Shanley and producer Scott Rudin, Chalamet portrayed...
+                    - generic [ref=e605]: 163 KB (12,218 words) – 23:39, 24 December 2026
+              - listitem [ref=e606]:
+                - generic [ref=e607]:
+                  - link [ref=e609] [cursor=pointer]:
+                    - /url: /wiki/Cleopatra
+                    - img "Thumbnail for Cleopatra" [ref=e610]
+                  - generic [ref=e611]:
+                    - link "Cleopatra" [ref=e613] [cursor=pointer]:
+                      - /url: /wiki/Cleopatra
+                    - generic [ref=e614]: historical accuracy. The French dramatist Victorien Sardou and Irish playwright George Bernard Shaw produced plays about Cleopatra, while burlesque shows...
+                    - generic [ref=e615]: 210 KB (23,498 words) – 17:24, 20 December 2026
+              - listitem [ref=e616]:
+                - generic [ref=e617]:
+                  - link [ref=e619] [cursor=pointer]:
+                    - /url: /wiki/Elsbeth_(TV_series)
+                    - img "Thumbnail for Elsbeth (TV series)" [ref=e620]
+                  - generic [ref=e621]:
+                    - generic [ref=e622]:
+                      - link "Elsbeth (TV series)" [ref=e623] [cursor=pointer]:
+                        - /url: /wiki/Elsbeth_(TV_series)
+                      - generic [ref=e624]:
+                        - text: (redirect from
+                        - link "Death of a Playwright" [ref=e625] [cursor=pointer]:
+                          - /url: /wiki/Death_of_a_Playwright
+                        - text: )
+                    - generic [ref=e626]: Jeremy Perrick, a struggling playwright (season 4) John Doman as Richard Perrick, Jeremy's late father and a renowned playwright (season 4) Betsy Aidem as...
+                    - generic [ref=e627]: 174 KB (5,536 words) – 09:01, 27 December 2026
+              - listitem [ref=e628]:
+                - generic [ref=e629]:
+                  - link [ref=e631] [cursor=pointer]:
+                    - /url: /wiki/Robert_Downey_Jr.
+                    - img "Thumbnail for Robert Downey Jr." [ref=e632]
+                  - generic [ref=e633]:
+                    - link "Robert Downey Jr." [ref=e635] [cursor=pointer]:
+                      - /url: /wiki/Robert_Downey_Jr.
+                    - generic [ref=e636]: Anthology Series or Movie. Downey made his Broadway debut in McNeal, from playwright Ayad Akhtar, playing Jacob McNeal, a gifted novelist with a difficult...
+                    - generic [ref=e637]: 159 KB (12,270 words) – 01:09, 27 December 2026
+              - listitem [ref=e638]:
+                - generic [ref=e639]:
+                  - link [ref=e641] [cursor=pointer]:
+                    - /url: /wiki/Olivia_Williams
+                    - img "Thumbnail for Olivia Williams" [ref=e642]
+                  - generic [ref=e643]:
+                    - generic [ref=e644]:
+                      - link "Olivia Williams" [ref=e645] [cursor=pointer]:
+                        - /url: /wiki/Olivia_Williams
+                      - generic [ref=e646]: (category English dramatists and playwrights)
+                    - generic [ref=e647]: weeks before their planned wedding. In 2003, she married the actor and playwright Rhashan Stone, with whom she has two daughters. After filming The Postman...
+                    - generic [ref=e648]: 30 KB (1,773 words) – 13:18, 22 December 2026
+              - listitem [ref=e649]:
+                - generic [ref=e655]:
+                  - 'link "Meanings of minor-planet names: 7001–8000" [ref=e657] [cursor=pointer]':
+                    - /url: /wiki/Meanings_of_minor-planet_names:_7001%E2%80%938000
+                  - generic [ref=e658]: 7389 7390 Kundera 1983 QE Milan Kundera (1929–2023), Czech novelist, playwright and poet. He has written various works combining the comedy of living...
+                  - generic [ref=e659]: 202 KB (445 words) – 21:48, 30 September 2026
+            - generic [ref=e660]:
+              - list:
+                - listitem [ref=e661]:
+                  - link "Texts from Wikisource" [ref=e664] [cursor=pointer]:
+                    - /url: https://en.wikisource.org/wiki/Special:Search?search=playwright+testing&fulltext=1
+                  - link "The Show-Off (Kelly 1924)/Preface" [ref=e666] [cursor=pointer]:
+                    - /url: https://en.wikisource.org/wiki/The_Show-Off_(Kelly_1924)/Preface
+                  - generic [ref=e667]: life. But there is one more test which must be met by a play if it is to live among drama of the first order. The playwright has done a great deal if he
+                  - link "See all results" [ref=e669] [cursor=pointer]:
+                    - /url: https://en.wikisource.org/wiki/Special:Search?search=playwright+testing&fulltext=1
+                - listitem [ref=e670]:
+                  - link "Quotes from Wikiquote" [ref=e673] [cursor=pointer]:
+                    - /url: https://en.wikiquote.org/wiki/Special:Search?search=playwright+testing&fulltext=1
+                  - link "George Jean Nathan" [ref=e675] [cursor=pointer]:
+                    - /url: https://en.wikiquote.org/wiki/George_Jean_Nathan
+                  - generic [ref=e676]: "cultivated, imaginative and entertaining man who happens, in turn, to be a playwright. Lumley, Frederick (1972). New Trends in 20th Century Drama: A Survey"
+                  - link "See all results" [ref=e678] [cursor=pointer]:
+                    - /url: https://en.wikiquote.org/wiki/Special:Search?search=playwright+testing&fulltext=1
+                - listitem [ref=e679]:
+                  - link "Textbooks from Wikibooks" [ref=e682] [cursor=pointer]:
+                    - /url: https://en.wikibooks.org/wiki/Special:Search?search=playwright+testing&fulltext=1
+                  - link "Essays in Early Modern Literary Studies, 1995-2000/Hypertext and Editorial Myth" [ref=e684] [cursor=pointer]:
+                    - /url: https://en.wikibooks.org/wiki/Essays_in_Early_Modern_Literary_Studies,_1995-2000/Hypertext_and_Editorial_Myth
+                  - generic [ref=e685]: actual practice of scribes, but simply upon the assumption that while playwrights can afford to be messy, theatrical personnel, involved in the practical
+                  - link "See all results" [ref=e687] [cursor=pointer]:
+                    - /url: https://en.wikibooks.org/wiki/Special:Search?search=playwright+testing&fulltext=1
+            - generic [ref=e689]:
+              - combobox [ref=e692]:
+                - option "20 items"
+                - option "50 items" [selected]
+                - option "100 items"
+                - option "250 items"
+                - option "500 items"
+              - generic [ref=e693]:
+                - button "First page" [ref=e694] [cursor=pointer]
+                - button "Previous page" [ref=e696] [cursor=pointer]
+                - button "Next page" [ref=e698] [cursor=pointer]
+    - contentinfo [ref=e701]:
+      - list:
+        - listitem [ref=e702]:
+          - link "Privacy policy" [ref=e703] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy
+        - listitem [ref=e704]:
+          - link "About Wikipedia" [ref=e705] [cursor=pointer]:
+            - /url: /wiki/Wikipedia:About
+        - listitem [ref=e706]:
+          - link "Disclaimers" [ref=e707] [cursor=pointer]:
+            - /url: /wiki/Wikipedia:General_disclaimer
+        - listitem [ref=e708]:
+          - link "Contact Wikipedia" [ref=e709] [cursor=pointer]:
+            - /url: /wiki/Wikipedia:Contact_us
+        - listitem [ref=e710]:
+          - link "Legal & safety contacts" [ref=e711] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information
+        - listitem [ref=e712]:
+          - link "Code of Conduct" [ref=e713] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct
+        - listitem [ref=e714]:
+          - link "Developers" [ref=e715] [cursor=pointer]:
+            - /url: https://developer.wikimedia.org/
+        - listitem [ref=e716]:
+          - link "Statistics" [ref=e717] [cursor=pointer]:
+            - /url: https://stats.wikimedia.org/#/en.wikipedia.org
+        - listitem [ref=e718]:
+          - link "Cookie statement" [ref=e719] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement
+        - listitem [ref=e720]:
+          - link "Mobile view" [ref=e721] [cursor=pointer]:
+            - /url: /w/index.php?title=Special:Search&fulltext=1&limit=50&ns0=1&search=playwright+testing&mobileaction=toggle_view_mobile
+      - list [ref=e722]:
+        - listitem [ref=e723]:
+          - link [ref=e724] [cursor=pointer]:
+            - /url: https://www.wikimedia.org/
+            - img "Wikimedia Foundation" [ref=e726]
+        - listitem [ref=e727]:
+          - link [ref=e728] [cursor=pointer]:
+            - /url: https://www.mediawiki.org/
+            - img "Powered by MediaWiki" [ref=e730]
+```

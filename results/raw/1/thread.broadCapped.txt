@@ -1,0 +1,45 @@
+### Result
+Found 32 matches for "Dropbox" (showing first 5):
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e30]:
+          - rowgroup [ref=e31]:
+            - row [ref=e32]:
+              - cell [ref=e34]:
+                - link "upvote" [ref=e36] [cursor=pointer]:
+                  - /url: /vote?id=8863&how=up&goto=item%3Fid%3D8863
+              - cell [ref=e38]:
+                - generic [ref=e39]:
+                  - 'link "My YC app: Dropbox - Throw away your USB drive" [ref=e40] [cursor=pointer]':
+                    - /url: http://www.getdropbox.com/u/2/screencast.html
+                  - generic [ref=e41]:
+                    - text: (
+                    - link "getdropbox.com" [ref=e42] [cursor=pointer]:
+                      - /url: /from?site=getdropbox.com
+                    - text: )
+            - row [ref=e43]:
+              - cell [ref=e44]
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e30]:
+          - rowgroup [ref=e31]:
+            - row [ref=e43]:
+              - cell [ref=e45]:
+                - generic [ref=e46]:
+                  - generic "2007-04-04T19:16:40" [ref=e48]:
+                    - link "on April 4, 2007" [ref=e49] [cursor=pointer]:
+                      - /url: ""
+                  - text: "|"
+                  - link "past" [ref=e50] [cursor=pointer]:
+                    - /url: https://hn.algolia.com/?query=My%20YC%20app%3A%20Dropbox%20-%20Throw%20away%20your%20USB%20drive&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                  - text: "|"
+                  - link "favorite" [ref=e51] [cursor=pointer]:
+                    - /url: /fave?id=8863

@@ -1,0 +1,615 @@
+### Result
+Found 32 matches for "Dropbox":
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e30]:
+          - rowgroup [ref=e31]:
+            - row [ref=e32]:
+              - cell [ref=e34]:
+                - link "upvote" [ref=e36] [cursor=pointer]:
+                  - /url: /vote?id=8863&how=up&goto=item%3Fid%3D8863
+              - cell [ref=e38]:
+                - generic [ref=e39]:
+                  - 'link "My YC app: Dropbox - Throw away your USB drive" [ref=e40] [cursor=pointer]':
+                    - /url: http://www.getdropbox.com/u/2/screencast.html
+                  - generic [ref=e41]:
+                    - text: (
+                    - link "getdropbox.com" [ref=e42] [cursor=pointer]:
+                      - /url: /from?site=getdropbox.com
+                    - text: )
+            - row [ref=e43]:
+              - cell [ref=e44]
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e30]:
+          - rowgroup [ref=e31]:
+            - row [ref=e43]:
+              - cell [ref=e45]:
+                - generic [ref=e46]:
+                  - generic "2007-04-04T19:16:40" [ref=e48]:
+                    - link "on April 4, 2007" [ref=e49] [cursor=pointer]:
+                      - /url: ""
+                  - text: "|"
+                  - link "past" [ref=e50] [cursor=pointer]:
+                    - /url: https://hn.algolia.com/?query=My%20YC%20app%3A%20Dropbox%20-%20Throw%20away%20your%20USB%20drive&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                  - text: "|"
+                  - link "favorite" [ref=e51] [cursor=pointer]:
+                    - /url: /fave?id=8863
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e82]:
+              - cell [ref=e83]:
+                - table [ref=e84]:
+                  - rowgroup [ref=e85]:
+                    - row [ref=e86]:
+                      - cell [ref=e93]:
+                        - generic [ref=e103]:
+                          - generic [ref=e104]:
+                            - text: "1. re: the first part, many people want something plug and play. and even if they were plug and play, the problem is that the user experience (on windows at least) with online drives generally sucks, and you don't have disconnected access."
+                            - paragraph [ref=e105]: windows for sure doesn't hide latency well (CIFS is bad, webdav etc. are worse), and most apps are written as if the disk was local, and assume, for example, accessing a file only takes a few ms. if the server is 80ms away, and you do 100 accesses (e.g. the open file common dialog listing a directory and poking files for various attributes or icons) serially, suddenly your UI locks up for _seconds_ (joel spolsky summarizes this well in his article on leaky abstractions.) ditto saving any file; you change one character in your 20mb word file and hit save, and your upstream-capped 40k/sec comcast connection is hosed for 8 minutes. sure for docs of a few hundred k it's fine, but doing work on large docs on an online drive feels like walking around with cinder blocks tied to your feet. anyway, the point of that rant was that dropbox uses a _local_ folder with efficient sync in the background, which is an important difference :)
+                            - paragraph [ref=e106]: 2. true, if you're both not at your computer and on another computer without net access, this won't replace a usb drive :) but the case i'm worried about is being, for example, on a plane, and dropbox will let you get to the most recent version of your docs at the time you were last connected, and will sync everything up when you get back online (without you having to copy anything or really do anything.)
+                            - paragraph [ref=e107]: 3. there are some unannounced viral parts i didn't get to show in there :) it'll be a freemium model. up to x gb free, tiered plans above that.
+                          - generic:
+                            - paragraph
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e157]:
+              - cell [ref=e158]:
+                - table [ref=e159]:
+                  - rowgroup [ref=e160]:
+                    - row [ref=e161]:
+                      - cell [ref=e167]:
+                        - generic [ref=e177]:
+                          - generic [ref=e178]:
+                            - text: Drew,
+                            - paragraph [ref=e179]: I saw your short demo at BarCamp and I must say Dropbox looks great! Are you planning on having a Linux port as well, or is too early to talk about that?
+                            - paragraph [ref=e180]: Also, as another SFP applicant I have to tell you that I really hope you get the funding - you deserve it.
+                          - generic:
+                            - paragraph
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e181]:
+              - cell [ref=e182]:
+                - table [ref=e183]:
+                  - rowgroup [ref=e184]:
+                    - row [ref=e185]:
+                      - cell [ref=e192]:
+                        - generic [ref=e202]:
+                          - generic [ref=e203]:
+                            - text: thanks :)
+                            - paragraph [ref=e204]: a linux port is doable (mac will come first) -- everything's written in python and was designed from the outset to be portable. although this isn't the initial focus of dropbox, a linux port would be interesting for maintaining small web sites or web apps -- instead of using scp/sftp or equivalent you could just modify the files on your desktop and have them synced to your web host.
+                          - generic:
+                            - paragraph
+            - row [ref=e205]:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e205]:
+              - cell [ref=e206]:
+                - table [ref=e207]:
+                  - rowgroup [ref=e208]:
+                    - row [ref=e209]:
+                      - cell [ref=e216]:
+                        - generic [ref=e227]:
+                          - generic [ref=e228]:
+                            - text: Hey Drew,
+                            - paragraph [ref=e229]: Congrats on a great product. A linux port would be great for servers - I'm always rsyncing stuff between my linux boxes.
+                            - paragraph [ref=e230]: For those who don't have shell access though, it would be cool if you integrated the service with (S)FTP. I don't even think you'd need to sync to the server.
+                            - paragraph [ref=e231]: Just giving the user the ability push his/her dropbox public folder to a server using (S)FTP would give your software several new use cases.
+                          - generic:
+                            - paragraph
+            - row [ref=e232]:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e232]:
+              - cell [ref=e233]:
+                - table [ref=e234]:
+                  - rowgroup [ref=e235]:
+                    - row [ref=e236]:
+                      - cell [ref=e239]:
+                        - link "upvote" [ref=e241] [cursor=pointer]:
+                          - /url: /vote?id=9151&how=up&goto=item%3Fid%3D8863#9151
+                      - cell "vlad on April 5, 2007 | | | [–] +1 on being able to specify a folder inside the dropbox as a \"server\" folder, which means it has it's own ftp address, user, and password settings. Anything dragged there is automatically synched with that account. I thought of this as well as soon as I read that post about Linux support, as this would work with shared hosting without expecting hosts to install dropbox on their linux boxes. And the data would be backed up as well automatically in a third place (the drop box.) And, you'd have access to retrieve an older version of a file. This basically replaces the need for FTP clients if you also add a way to chmod the folders inside the \"server\" folder. Sam is 100% right." [ref=e243]:
+                        - generic [ref=e245]:
+                          - link "vlad" [ref=e246] [cursor=pointer]:
+                            - /url: /user?id=vlad
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e232]:
+              - cell [ref=e233]:
+                - table [ref=e234]:
+                  - rowgroup [ref=e235]:
+                    - row [ref=e236]:
+                      - cell "vlad on April 5, 2007 | | | [–] +1 on being able to specify a folder inside the dropbox as a \"server\" folder, which means it has it's own ftp address, user, and password settings. Anything dragged there is automatically synched with that account. I thought of this as well as soon as I read that post about Linux support, as this would work with shared hosting without expecting hosts to install dropbox on their linux boxes. And the data would be backed up as well automatically in a third place (the drop box.) And, you'd have access to retrieve an older version of a file. This basically replaces the need for FTP clients if you also add a way to chmod the folders inside the \"server\" folder. Sam is 100% right." [ref=e243]:
+                        - generic [ref=e245]:
+                          ...
+                          - generic [ref=e249]:
+                            ...
+                            - link "[–]" [ref=e253] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e254]:
+                          - generic [ref=e255]: +1 on being able to specify a folder inside the dropbox as a "server" folder, which means it has it's own ftp address, user, and password settings. Anything dragged there is automatically synched with that account. I thought of this as well as soon as I read that post about Linux support, as this would work with shared hosting without expecting hosts to install dropbox on their linux boxes. And the data would be backed up as well automatically in a third place (the drop box.) And, you'd have access to retrieve an older version of a file. This basically replaces the need for FTP clients if you also add a way to chmod the folders inside the "server" folder. Sam is 100% right.
+                          - generic:
+                            - paragraph
+            - row [ref=e256]:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e282]:
+              - cell [ref=e283]:
+                - table [ref=e284]:
+                  - rowgroup [ref=e285]:
+                    - row [ref=e286]:
+                      - cell [ref=e289]:
+                        - link "upvote" [ref=e291] [cursor=pointer]:
+                          - /url: /vote?id=9083&how=up&goto=item%3Fid%3D8863#9083
+                      - cell "dhouston on April 5, 2007 | | | [–] yup; i'd be happy to talk offline about it; shoot me an email at drew@getdropbox.com ." [ref=e293]:
+                        - generic [ref=e295]:
+                          - link "dhouston" [ref=e296] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e282]:
+              - cell [ref=e283]:
+                - table [ref=e284]:
+                  - rowgroup [ref=e285]:
+                    - row [ref=e286]:
+                      - cell "dhouston on April 5, 2007 | | | [–] yup; i'd be happy to talk offline about it; shoot me an email at drew@getdropbox.com ." [ref=e293]:
+                        - generic [ref=e295]:
+                          ...
+                          - generic [ref=e299]:
+                            ...
+                            - link "[–]" [ref=e303] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e304]:
+                          - generic [ref=e305]: yup; i'd be happy to talk offline about it; shoot me an email at drew@getdropbox.com .
+                          - generic:
+                            - paragraph
+            - row [ref=e306]:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e306]:
+              - cell [ref=e307]:
+                - table [ref=e308]:
+                  - rowgroup [ref=e309]:
+                    - row [ref=e310]:
+                      - cell [ref=e317]:
+                        - generic [ref=e319]:
+                          ...
+                          - generic [ref=e323]:
+                            ...
+                            - link "[–]" [ref=e327] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e328]:
+                          - generic [ref=e329]:
+                            - text: You might want to check out FUSE for Linux. There are various programs built on top of it which allow remote filesystems to look exactly like local ones. Two that I use are curlftpfs and sshfs. It's really nice to be able to perform any of my computer's programs on these remote files, and it looks very similar to what Dropbox accomplishes. Of course, you would need to have an FTP or SSH login somewhere, but you can get free FTP access from e.g. Lycos, so that shouldn't be an issue.
+                            - paragraph [ref=e330]: In short, I guess I'm curious what separates Dropbox from using a free FTP service which is connected either through Windows' built-in Network Places or Linux's curlftpfs. There are obvious differences, but are they enough to warrant fees?
+                          - generic:
+                            - paragraph
+            - row [ref=e331]:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e401]:
+              - cell [ref=e402]:
+                - table [ref=e403]:
+                  - rowgroup [ref=e404]:
+                    - row [ref=e405]:
+                      - cell [ref=e408]:
+                        - link "upvote" [ref=e410] [cursor=pointer]:
+                          - /url: /vote?id=9707&how=up&goto=item%3Fid%3D8863#9707
+                      - cell "Tichy on April 6, 2007 | | | [–] Maybe, but the encryption is entirely in the hands of the client application that dropbox provides (I suppose it is not open source), so it is still a matter of faith." [ref=e412]:
+                        - generic [ref=e414]:
+                          - link "Tichy" [ref=e415] [cursor=pointer]:
+                            - /url: /user?id=Tichy
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e401]:
+              - cell [ref=e402]:
+                - table [ref=e403]:
+                  - rowgroup [ref=e404]:
+                    - row [ref=e405]:
+                      - cell "Tichy on April 6, 2007 | | | [–] Maybe, but the encryption is entirely in the hands of the client application that dropbox provides (I suppose it is not open source), so it is still a matter of faith." [ref=e412]:
+                        - generic [ref=e414]:
+                          ...
+                          - generic [ref=e418]:
+                            ...
+                            - link "[–]" [ref=e422] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e423]:
+                          - generic [ref=e424]: Maybe, but the encryption is entirely in the hands of the client application that dropbox provides (I suppose it is not open source), so it is still a matter of faith.
+                          - generic:
+                            - paragraph
+            - row [ref=e425]:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e509]:
+              - cell [ref=e510]:
+                - table [ref=e511]:
+                  - rowgroup [ref=e512]:
+                    - row [ref=e513]:
+                      - cell [ref=e519]:
+                        - generic [ref=e529]:
+                          - generic [ref=e530]:
+                            - text: This has great potential!
+                            - paragraph [ref=e531]: Only suggestion I would have is go slower on the demo. I know you lost me very early into it switching between windows.
+                            - paragraph [ref=e532]: If you are looking for a wider audience than those who already know the context of dropbox, make a video where you lay out the case for use of dropbox using simple examples from user point of view(think a college student) and then in the demo show just the basic features. I got the feeling you tried to show too many features too quickly.
+                            - paragraph [ref=e533]: In general, I have realized it is much better to launch with something that does a few things REALLY well rather than a lot of things with little focus. When you launch with whole lot of features people assume you are competing with the big companies. When you launch small and do it well, it is easier to attract a user-base and THEN keep feeding it more advance features in form of updates.
+                            - paragraph [ref=e534]: Good luck! Looks slick from the UI.
+                          - generic:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e749]:
+              - cell [ref=e750]:
+                - table [ref=e751]:
+                  - rowgroup [ref=e752]:
+                    - row [ref=e753]:
+                      - cell [ref=e760]:
+                        - generic [ref=e771]:
+                          - generic [ref=e772]:
+                            - text: "Look at the prices for S3:"
+                            - paragraph [ref=e773]: $0.15 per GB-Month of storage used. $0.20 per GB of data transferred.
+                            - paragraph [ref=e774]: So, that means Dropbox is going to have to resell S3 at a premium for the added value of these nice Coda-like features. Would you pay a premium for these Dropbox features? Maybe, I don't know.
+                            - paragraph [ref=e775]: Also, what's the typical use case? How much bandwidth/storage are people going to consume? Because, if I store 100 megabytes... my bill will pennies every month (going on S3 prices). You cannot transact pennies per user per month. If you could, then you've cracked the micropayments problem wide open. Maybe there would be a base fee? Like $5/month or something. Would people pay that much for online storage?
+                            - paragraph [ref=e776]: I don't know how other revenue generation models can be applied. Advertising? Selling a user's data to other businesses? (What's the privacy policy?)
+                          - generic:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e802]:
+              - cell [ref=e803]:
+                - table [ref=e804]:
+                  - rowgroup [ref=e805]:
+                    - row [ref=e806]:
+                      - cell [ref=e813]:
+                        - generic [ref=e824]:
+                          - generic [ref=e825]:
+                            - text: I think user experience can and will be duplicated. I did post a link to an SVN front-end that has a very similar interface. Maybe the competitors are locked-in to some bad design decisions and can't quite recreate the same user experience... but that's a little optimistic.
+                            - paragraph [ref=e826]: Anyway you slice it, you need to have a profit margin. And with a commodity like storage (and the soon-to-be commodity of online storage), you have to be competitve with market prices. The reason that most YC startups can worry about user adoption is because they aren't tied down to this problem. They aren't really making commodities and the cost of makign the product isn't so suffocating.
+                            - paragraph [ref=e827]: That's why Dropbox needs to plan for moving off S3. There is so much innovation in storage backends... so much research to read. Think of Google Filesystem. It makes storage very very very cheap.
+                            - paragraph [ref=e828]: Here's a good plan for Dropbox. Use S3 as a secondary solution. The primary storage should be local to them (servers running a filesystem that takes advantage of unique properties of the workload... like Google does). When it fills up, traffic thereafter is handled by S3 instead. Then, they can relax in worrying about and scaling local storage. They can take their time buying more hardware, and rolling out software changes to the storage system. They can migrate the data from S3 to local storage at will. And now, their customers can be charged a flexible price, because they control their own expenses. In other words, think of S3 as "datacenter outsourcing".
+                            - paragraph [ref=e829]: But this might be too long-term... it might be something to worry about post-YC.
+                            - paragraph [ref=e830]: But I think it might be easy to build a storage implementation that runs local and exposes the same exact interface as S3. And, poof, we just abstract the whole backend away, and just flip a switch when we want to go one way or the other. And it reduces latency. Then you go after zero-downtime data migration from S3 to your local systems... which can be done I think... and I think you would be happy.
+                          - generic:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e906]:
+              - cell [ref=e907]:
+                - table [ref=e908]:
+                  - rowgroup [ref=e909]:
+                    - row [ref=e910]:
+                      - cell [ref=e916]:
+                        - generic [ref=e918]:
+                          ...
+                          - generic [ref=e922]:
+                            ...
+                            - link "[–]" [ref=e925] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e926]:
+                          - generic [ref=e927]:
+                            - text: Was Dropbox your first idea, or did you start from another point of inspiration? How long did it take to get to a workable demo?
+                            - paragraph [ref=e928]: Great job, Drew!
+                          - generic:
+                            - paragraph
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e1303]:
+              - cell [ref=e1304]:
+                - table [ref=e1305]:
+                  - rowgroup [ref=e1306]:
+                    - row [ref=e1307]:
+                      - cell [ref=e1310]:
+                        - link "upvote" [ref=e1312] [cursor=pointer]:
+                          - /url: /vote?id=8874&how=up&goto=item%3Fid%3D8863#8874
+                      - cell "dhouston on April 4, 2007 | | [–] yup -- i didn't get to mention it, but a big piece of dropbox is that it's a local/\"normal\" folder that's synced in the background -- you can work on your files offline (that, among other things, drove me nuts about typical online drives) and get local IO speeds (good for photoshop, film, etc.)" [ref=e1314]:
+                        - generic [ref=e1316]:
+                          - link "dhouston" [ref=e1317] [cursor=pointer]:
+                            - /url: /user?id=dhouston
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e1303]:
+              - cell [ref=e1304]:
+                - table [ref=e1305]:
+                  - rowgroup [ref=e1306]:
+                    - row [ref=e1307]:
+                      - cell "dhouston on April 4, 2007 | | [–] yup -- i didn't get to mention it, but a big piece of dropbox is that it's a local/\"normal\" folder that's synced in the background -- you can work on your files offline (that, among other things, drove me nuts about typical online drives) and get local IO speeds (good for photoshop, film, etc.)" [ref=e1314]:
+                        - generic [ref=e1316]:
+                          ...
+                          - generic [ref=e1320]:
+                            ...
+                            - link "[–]" [ref=e1323] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1324]:
+                          - generic [ref=e1325]: yup -- i didn't get to mention it, but a big piece of dropbox is that it's a local/"normal" folder that's synced in the background -- you can work on your files offline (that, among other things, drove me nuts about typical online drives) and get local IO speeds (good for photoshop, film, etc.)
+                          - generic:
+                            - paragraph
+            - row [ref=e1326]:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e1326]:
+              - cell [ref=e1327]:
+                - table [ref=e1328]:
+                  - rowgroup [ref=e1329]:
+                    - row [ref=e1330]:
+                      - cell [ref=e1332]:
+                        - link "upvote" [ref=e1334] [cursor=pointer]:
+                          - /url: /vote?id=8955&how=up&goto=item%3Fid%3D8863#8955
+                      - cell "danielha on April 4, 2007 | | [–] Very cool, Drew. I've been meaning to bug you about a beta invite. Good job on the screencast too; it gave me a much better idea of what Dropbox was aiming for than what I had originally thought." [ref=e1336]:
+                        - generic [ref=e1338]:
+                          - link "danielha" [ref=e1339] [cursor=pointer]:
+                            - /url: /user?id=danielha
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e1326]:
+              - cell [ref=e1327]:
+                - table [ref=e1328]:
+                  - rowgroup [ref=e1329]:
+                    - row [ref=e1330]:
+                      - cell "danielha on April 4, 2007 | | [–] Very cool, Drew. I've been meaning to bug you about a beta invite. Good job on the screencast too; it gave me a much better idea of what Dropbox was aiming for than what I had originally thought." [ref=e1336]:
+                        - generic [ref=e1338]:
+                          ...
+                          - generic [ref=e1342]:
+                            ...
+                            - link "[–]" [ref=e1345] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1346]:
+                          - generic [ref=e1347]: Very cool, Drew. I've been meaning to bug you about a beta invite. Good job on the screencast too; it gave me a much better idea of what Dropbox was aiming for than what I had originally thought.
+                          - generic:
+                            - paragraph
+            - row [ref=e1348]:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e1348]:
+              - cell [ref=e1349]:
+                - table [ref=e1350]:
+                  - rowgroup [ref=e1351]:
+                    - row [ref=e1352]:
+                      - cell [ref=e1354]:
+                        - link "upvote" [ref=e1356] [cursor=pointer]:
+                          - /url: /vote?id=10403&how=up&goto=item%3Fid%3D8863#10403
+                      - cell "danw on April 8, 2007 | | [–] Looks wonderful. You might want to check on the trademark 'dropbox'. I know dropsend used to be called dropbox but had to change due to trademark difficulties. Otherwise excellent work." [ref=e1358]:
+                        - generic [ref=e1360]:
+                          - link "danw" [ref=e1361] [cursor=pointer]:
+                            - /url: /user?id=danw
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e1348]:
+              - cell [ref=e1349]:
+                - table [ref=e1350]:
+                  - rowgroup [ref=e1351]:
+                    - row [ref=e1352]:
+                      - cell "danw on April 8, 2007 | | [–] Looks wonderful. You might want to check on the trademark 'dropbox'. I know dropsend used to be called dropbox but had to change due to trademark difficulties. Otherwise excellent work." [ref=e1358]:
+                        - generic [ref=e1360]:
+                          ...
+                          - generic [ref=e1364]:
+                            ...
+                            - link "[–]" [ref=e1367] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1368]:
+                          - generic [ref=e1369]: Looks wonderful. You might want to check on the trademark 'dropbox'. I know dropsend used to be called dropbox but had to change due to trademark difficulties. Otherwise excellent work.
+                          - generic:
+                            - paragraph
+            - row [ref=e1370]:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e1370]:
+              - cell [ref=e1371]:
+                - table [ref=e1372]:
+                  - rowgroup [ref=e1373]:
+                    - row [ref=e1374]:
+                      - cell [ref=e1376]:
+                        - link "upvote" [ref=e1378] [cursor=pointer]:
+                          - /url: /vote?id=8903&how=up&goto=item%3Fid%3D8863#8903
+                      - cell "eugenejen on April 4, 2007 | | [–] Nice job! I was thinking something like this for a while and wonder why no one did it. It looks like dropbox just scratches the right itches for me." [ref=e1380]:
+                        - generic [ref=e1382]:
+                          - link "eugenejen" [ref=e1383] [cursor=pointer]:
+                            - /url: /user?id=eugenejen
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e1370]:
+              - cell [ref=e1371]:
+                - table [ref=e1372]:
+                  - rowgroup [ref=e1373]:
+                    - row [ref=e1374]:
+                      - cell "eugenejen on April 4, 2007 | | [–] Nice job! I was thinking something like this for a while and wonder why no one did it. It looks like dropbox just scratches the right itches for me." [ref=e1380]:
+                        - generic [ref=e1382]:
+                          ...
+                          - generic [ref=e1386]:
+                            ...
+                            - link "[–]" [ref=e1389] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                        - generic [ref=e1390]:
+                          - generic [ref=e1391]: Nice job! I was thinking something like this for a while and wonder why no one did it. It looks like dropbox just scratches the right itches for me.
+                          - generic:
+                            - paragraph
+            - row [ref=e1392]:
+
+----
+
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row [ref=e1480]:
+              - cell [ref=e1481]:
+                - table [ref=e1482]:
+                  - rowgroup [ref=e1483]:
+                    - row [ref=e1484]:
+                      - cell [ref=e1491]:
+                        - generic [ref=e1501]:
+                          - generic [ref=e1502]:
+                            - paragraph [ref=e1503]:
+                              - text: Techcrunch had an article with 13 of them...
+                              - link "http://www.techcrunch.com/2006/01/31/the-online-storage-gang/" [ref=e1504] [cursor=pointer]:
+                                - /url: http://www.techcrunch.com/2006/01/31/the-online-storage-gang/
+                            - paragraph [ref=e1505]: "It's a pretty crowded space. And XDrive gets you 5 GB for free, 50 GB for $9.95 a month. I can't expect Dropbox to charge those prices, given S3 as a backend. The margin just isn't really there, especially given the number of uses that will want free storage. And I think competitors can duplicate Dropbox's nice front end. In fact, here's an open source front end to SVN which is similar to Dropbox's:"
+                            - paragraph [ref=e1506]:
+                              - link "http://tortoisesvn.tigris.org/" [ref=e1507] [cursor=pointer]:
+                                - /url: http://tortoisesvn.tigris.org/

@@ -1,0 +1,9 @@
+### Ran Playwright code
+```js
+await page.goto('https://www.selenium.dev/selenium/web/web-form.html');
+```
+### Page
+- Page URL: https://www.selenium.dev/selenium/web/web-form.html
+- Page Title: Web form
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-44-096Z.yml)

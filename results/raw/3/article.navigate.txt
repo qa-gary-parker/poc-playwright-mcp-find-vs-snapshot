@@ -1,0 +1,9 @@
+### Ran Playwright code
+```js
+await page.goto('https://en.wikipedia.org/w/index.php?title=Software_testing&oldid=1392460570');
+```
+### Page
+- Page URL: https://en.wikipedia.org/w/index.php?title=Software_testing&oldid=1392460570
+- Page Title: Software testing - Wikipedia
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-56-746Z.yml)

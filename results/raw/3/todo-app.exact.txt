@@ -1,0 +1,14 @@
+### Result
+Found 1 match for "Book dentist":
+
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e15]:
+      - list [ref=e18]:
+        - listitem [ref=e33]:
+          - generic [ref=e34]:
+            - checkbox "Toggle Todo" [ref=e35]
+            - generic [ref=e36]: Book dentist
+            - text: ×
+        - listitem [ref=e37]:
+          - generic [ref=e38]:

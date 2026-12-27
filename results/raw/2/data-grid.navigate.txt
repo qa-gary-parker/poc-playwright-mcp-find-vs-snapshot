@@ -1,0 +1,9 @@
+### Ran Playwright code
+```js
+await page.goto('https://demos.telerik.com/kendo-ui/grid/index');
+```
+### Page
+- Page URL: https://demos.telerik.com/kendo-ui/grid/index
+- Page Title: Demo of core features in jQuery Grid widget | Kendo UI for jQuery
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-47-613Z.yml)

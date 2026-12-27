@@ -1,0 +1,101 @@
+### Result
+Found 6 matches for "Seafood":
+
+- generic [ref=e1]:
+  - main [ref=e61]:
+    - generic [ref=e62]:
+      - generic [ref=e485]:
+        - generic [ref=e486]:
+          - generic [ref=e498]:
+            - generic [ref=e557]:
+              - grid [ref=e999]:
+                - rowgroup [ref=e1013]:
+                  - row [ref=e1014]:
+                    - 'gridcell "Category: Seafood, Total Sales: $21,100.00" [expanded] [ref=e1015]':
+                      - paragraph [ref=e1016]:
+                        - link [aria-hidden] [ref=e1017] [cursor=pointer]:
+                          - /url: "#"
+                        - generic [ref=e1020]: "Category: Seafood, Total Sales: $21,100.00"
+                  - row [ref=e1021]:
+                    - gridcell [ref=e1022]
+                    - gridcell [ref=e1023]:
+
+----
+
+- generic [ref=e1]:
+  - main [ref=e61]:
+    - generic [ref=e62]:
+      - generic [ref=e485]:
+        - generic [ref=e486]:
+          - generic [ref=e498]:
+            - generic [ref=e557]:
+              - grid [ref=e999]:
+                - rowgroup [ref=e1013]:
+                  - row [ref=e1021]:
+                    - gridcell "Ikura" [ref=e1027]
+                    - gridcell "$31.00" [ref=e1030]
+                    - gridcell "not available" [ref=e1031]
+                    - gridcell "Seafood" [ref=e1034]
+                    - gridcell [ref=e1035]:
+                      - slider "Rating" [ref=e1036]:
+                        - generic [ref=e1037]:
+
+----
+
+- generic [ref=e1]:
+  - main [ref=e61]:
+    - generic [ref=e62]:
+      - generic [ref=e485]:
+        - generic [ref=e486]:
+          - generic [ref=e498]:
+            - generic [ref=e557]:
+              - grid [ref=e999]:
+                - rowgroup [ref=e1013]:
+                  - row [ref=e1071]:
+                    - gridcell "Konbu" [ref=e1077]
+                    - gridcell "$6.00" [ref=e1080]
+                    - gridcell "not available" [ref=e1081]
+                    - gridcell "Seafood" [ref=e1084]
+                    - gridcell [ref=e1085]:
+                      - slider "Rating" [ref=e1086]:
+                        - generic [ref=e1087]:
+
+----
+
+- generic [ref=e1]:
+  - main [ref=e61]:
+    - generic [ref=e62]:
+      - generic [ref=e485]:
+        - generic [ref=e486]:
+          - generic [ref=e498]:
+            - generic [ref=e557]:
+              - grid [ref=e999]:
+                - rowgroup [ref=e1013]:
+                  - row [ref=e1121]:
+                    - gridcell "Carnarvon Tigers" [ref=e1127]
+                    - gridcell "$62.50" [ref=e1130]
+                    - gridcell "available" [ref=e1131]
+                    - gridcell "Seafood" [ref=e1134]
+                    - gridcell [ref=e1135]:
+                      - slider "Rating" [ref=e1136]:
+                        - generic [ref=e1137]:
+
+----
+
+- generic [ref=e1]:
+  - main [ref=e61]:
+    - generic [ref=e62]:
+      - generic [ref=e485]:
+        - generic [ref=e486]:
+          - generic [ref=e498]:
+            - generic [ref=e557]:
+              - grid [ref=e999]:
+                - rowgroup [ref=e1013]:
+                  - row [ref=e1171]:
+                    - gridcell "Nord-Ost Matjeshering" [ref=e1177]
+                    - gridcell "$25.89" [ref=e1180]
+                    - gridcell "not available" [ref=e1181]
+                    - gridcell "Seafood" [ref=e1184]
+                    - gridcell [ref=e1185]:
+                      - slider "Rating" [ref=e1186]:
+                        - generic [ref=e1187]:

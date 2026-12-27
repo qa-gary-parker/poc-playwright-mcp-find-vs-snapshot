@@ -1,0 +1,27 @@
+### Result
+Found 2 matches for "Smoke testing":
+
+- generic [active] [ref=e1]:
+  - generic [ref=e38]:
+    - main [ref=e98]:
+      - generic "Software testing" [ref=e152]:
+        - generic [ref=e177]:
+          - region "Categories" [ref=e458]:
+            - region "Smoke and sanity testing" [ref=e911]:
+              - generic [ref=e912]:
+                ...
+                - link "edit" [ref=e915] [cursor=pointer]:
+                  - /url: /w/index.php?title=Software_testing&action=edit&section=23
+              - note [ref=e916]:
+                - text: "Main article:"
+                - link "Smoke testing (software)" [ref=e917] [cursor=pointer]:
+                  - /url: /wiki/Smoke_testing_(software)
+              - paragraph [ref=e918]:
+                - link "Sanity testing" [ref=e919] [cursor=pointer]:
+                  - /url: /wiki/Sanity_testing
+                - text: determines whether it is reasonable to proceed with further testing.
+              - paragraph [ref=e920]:
+                - link "Smoke testing" [ref=e921] [cursor=pointer]:
+                  - /url: /wiki/Smoke_testing_(software)
+                - text: consists of minimal attempts to operate the software, designed to determine whether there are any basic problems that will prevent it from working at all. Such tests can be used as
+                - link "build verification test" [ref=e922] [cursor=pointer]:

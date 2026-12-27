@@ -1,0 +1,12 @@
+### Ran Playwright code
+```js
+await page.goto('https://en.wikipedia.org/w/index.php?search=playwright+testing&ns0=1&fulltext=1&limit=50');
+```
+### Page
+- Page URL: https://en.wikipedia.org/w/index.php?search=playwright+testing&ns0=1&fulltext=1&limit=50
+- Page Title: playwright testing - Search results - Wikipedia
+- Console: 0 errors, 1 warnings
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-54-762Z.yml)
+### Events
+- New console entries: results/raw/files/console-2026-12-27T11-49-53-634Z.log#L1-L2

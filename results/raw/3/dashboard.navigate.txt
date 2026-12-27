@@ -1,0 +1,12 @@
+### Ran Playwright code
+```js
+await page.goto('https://preview.tabler.io/');
+```
+### Page
+- Page URL: https://preview.tabler.io/
+- Page Title: Dashboard - Tabler - Premium and Open Source dashboard template with responsive and high quality UI.
+- Console: 0 errors, 1 warnings
+### Snapshot r1
+- [Snapshot](results/raw/files/page-2026-12-27T11-49-54-162Z.yml)
+### Events
+- New console entries: results/raw/files/console-2026-12-27T11-49-53-611Z.log#L1
