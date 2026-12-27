@@ -93,3 +93,12 @@ npm run report                  # tables only, from results/calls.json
 ```
 
 MIT. Independent experiment; no affiliation with the Playwright team.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Playwright MCP find vs Snapshot: 3.2x to 267x Fewer Tokens](https://garyparker.dev/blog/playwright-mcp-find-vs-full-snapshot)
+- Video: [youtu.be/BeDTUkKpXOA](https://youtu.be/BeDTUkKpXOA)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
