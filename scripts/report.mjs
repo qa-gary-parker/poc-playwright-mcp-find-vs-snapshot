@@ -10,6 +10,7 @@ const x = (n) => `${n < 10 ? n.toFixed(1) : Math.round(n)}x`;
 const spread = (a) => (Math.min(...a) === Math.max(...a) ? f(a[0]) : `${f(median(a))} (${f(Math.min(...a))}-${f(Math.max(...a))})`);
 
 const rows = pages.map((p) => {
+  if (!p.task.toLowerCase().includes(p.exact.toLowerCase())) throw new Error(`${p.id}: the task does not name "${p.exact}"`);
   const runs = data.pages.filter((r) => r.id === p.id);
   if (runs.length !== data.rounds) throw new Error(`${p.id}: ${runs.length} rounds`);
   const all = (k) => runs.map((r) => r.tokens[k]);
@@ -26,6 +27,7 @@ const rows = pages.map((p) => {
     lookRatio: m('snapshot') / look,
     taskRatio: (m('navigate') + m('snapshot')) / (m('navigate') + look),
     broadRatio: m('snapshot') / m('broad'),
+    broadTaskRatio: (m('navigate') + m('snapshot')) / (m('navigate') + m('broad')),
   };
 }).sort((a, b) => a.taskRatio - b.taskRatio);
 
@@ -52,9 +54,9 @@ ${rows.map((r) => `| ${r.p.type} | ${spread(r.all('snapshot'))} | ${spread(r.all
 
 ## Find with a common word
 
-| page type | word | matches | snapshot | find | saving | answer in find? | find, first ${data.cap} matches | answer in first ${data.cap}? |
-|---|---|---|---|---|---|---|---|---|
-${[...rows].sort((a, b) => a.broadRatio - b.broadRatio).map((r) => `| ${r.p.type} | ${r.p.broad} | ${r.matches} | ${f(r.m('snapshot'))} | ${f(r.m('broad'))} | ${x(r.broadRatio)} | ${r.same('broad') ? 'yes' : 'no'} | ${f(r.m('broadCapped'))} | ${r.same('broadCapped') ? 'yes' : 'no'} |`).join('\n')}
+| page type | word | matches | snapshot | find | saving, look only | saving, whole task | answer in find? | find, first ${data.cap} matches | answer in first ${data.cap}? |
+|---|---|---|---|---|---|---|---|---|---|
+${[...rows].sort((a, b) => a.broadTaskRatio - b.broadTaskRatio).map((r) => `| ${r.p.type} | ${r.p.broad} | ${r.matches} | ${f(r.m('snapshot'))} | ${f(r.m('broad'))} | ${x(r.broadRatio)} | ${x(r.broadTaskRatio)} | ${r.same('broad') ? 'yes' : 'no'} | ${f(r.m('broadCapped'))} | ${r.same('broadCapped') ? 'yes' : 'no'} |`).join('\n')}
 
 ## The source file
 

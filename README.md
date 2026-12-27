@@ -2,7 +2,7 @@
 
 **The question:** `browser_find` in place of a full snapshot cut the tokens of two tasks 19 and 128 times in [poc-playwright-mcp-vs-cli](https://github.com/qa-gary-parker/poc-playwright-mcp-vs-cli). Does that hold on 10 more page types, and where does the saving drop below 19x?
 
-**The answer:** with the exact text from the task, `find` used fewer tokens on all 10 page types: from 3.2x fewer (a web form) to 267x fewer (an API reference). Three page types were below 19x: the web form (3.2x), a small to-do app (3.7x) and a source file on GitHub (8.7x). The search text matters as much as the page. With a common word in place of the exact text, 8 of 10 page types were below 19x, and on the to-do app and a Wikipedia article `find` cost almost as much as the full snapshot.
+**The answer:** with the exact text from the task, `find` used fewer tokens on all 10 page types: from 3.2x fewer (a web form) to 267x fewer (an API reference). All ratios here are for the whole task: opening the page plus the look. Three page types were below 19x: the web form (3.2x), a small to-do app (3.7x) and a source file on GitHub (8.7x). The search text matters as much as the page. With a common word in place of the exact text, 9 of 10 page types were below 19x, and on the to-do app and a Wikipedia article `find` cost almost as much as the full snapshot.
 
 > Exploratory PoC, throwaway by default.
 
@@ -17,7 +17,7 @@
   - `browser_find` with a common word for that kind of page, and the same call with `maxResults: 5`.
 - Each task has a check for its answer (a value to read, or the ref of the element to use). The script stops if the full snapshot does not hold the answer. For each `find` it records if the answer is in the response.
 - Where the answer is not in the exact-text response, the script takes a snapshot of only the closest parent element that holds it (`browser_snapshot` with `target`), and adds those tokens to the `find` side.
-- "Whole task" adds the `browser_navigate` response to both sides. The 19x and 128x of the first experiment were counted that way.
+- "Whole task" adds the `browser_navigate` response to both sides. The 19x and 128x of the first experiment were counted that way, so every comparison with 19x uses this ratio.
 
 ## Results
 
@@ -45,19 +45,21 @@ Find path = the `find` response plus the parent snapshot, if one was needed. Ran
 
 ### Common word
 
-| page type | word | matches | snapshot | find | saving | answer in find? | find, first 5 matches | answer in first 5? |
-|---|---|---|---|---|---|---|---|---|
-| Small app (to-do list, 5 items) | todo | 15 | 710 | 681 | 1.0x | yes | 243 | no |
-| Encyclopedia article | testing | 705 | 87,516 | 79,562 | 1.1x | yes | 571 | no |
-| Search results | playwright | 66 | 11,316 | 9,109 | 1.2x | yes | 624 | no |
-| Web form | input | 8 | 623 | 375 | 1.7x | no | 280 | no |
-| Discussion thread | Dropbox | 32 | 35,721 | 8,020 | 4.5x | no | 508 | no |
-| API reference | timeout | 710 | 178,722 | 34,273 | 5.2x | no | 669 | no |
-| Source file on GitHub | timeout | 106 | 148,154 | 26,881 | 5.5x | yes | 16,534 | yes |
-| Product list (117 items) | Lenovo | 39 | 26,508 | 4,145 | 6.4x | yes | 616 | no |
-| Dashboard | users | 8 | 10,881 | 572 | 19x | yes | 360 | yes |
-| Data grid | Seafood | 6 | 22,910 | 884 | 26x | yes | 716 | yes |
+| page type | word | matches | snapshot | find | saving, look only | saving, whole task | answer in find? | find, first 5 matches | answer in first 5? |
+|---|---|---|---|---|---|---|---|---|---|
+| Small app (to-do list, 5 items) | todo | 15 | 710 | 681 | 1.0x | 1.0x | yes | 243 | no |
+| Encyclopedia article | testing | 705 | 87,516 | 79,562 | 1.1x | 1.1x | yes | 571 | no |
+| Search results | playwright | 66 | 11,316 | 9,109 | 1.2x | 1.2x | yes | 624 | no |
+| Web form | input | 8 | 623 | 375 | 1.7x | 1.5x | no | 280 | no |
+| Discussion thread | Dropbox | 32 | 35,721 | 8,020 | 4.5x | 4.4x | no | 508 | no |
+| API reference | timeout | 710 | 178,722 | 34,273 | 5.2x | 5.2x | no | 669 | no |
+| Source file on GitHub | timeout | 106 | 148,154 | 26,881 | 5.5x | 5.5x | yes | 16,534 | yes |
+| Product list (117 items) | Lenovo | 39 | 26,508 | 4,145 | 6.4x | 6.3x | yes | 616 | no |
+| Dashboard | users | 8 | 10,881 | 572 | 19x | 16x | yes | 360 | yes |
+| Data grid | Seafood | 6 | 22,910 | 884 | 26x | 23x | yes | 716 | yes |
 
+- **Below 19x, 9 of 10:** all page types except the data grid (23x). The dashboard is 19x for the look only and 16x for the whole task.
+- On 3 page types the response did not hold the answer. The task needs more calls there, so the real saving is lower than the table shows.
 - 705 lines of the Wikipedia article contain "testing". `find` returned 79,562 tokens; the full snapshot is 87,516.
 - `maxResults: 5` cut 9 of the 10 responses to 716 tokens or fewer. The source file stayed at 16,534, because its first match is the text box with the whole file.
 - The first 5 matches held the answer on 3 of 10 page types.
@@ -76,6 +78,7 @@ The two `find` tasks of the first experiment (0.0.85: 128x and 19x) give 116x an
 - The script knows the exact text. An agent must get it from the task or guess it.
 - One page per page type. Another page of the same type can give another number.
 - I chose the tasks and the common words.
+- I reworded the dashboard task after the run, so that it names the "Total Users" card that the script searched for. The calls and the token counts did not change.
 - The parent snapshot is the best case: one call, on the right parent.
 - The tokenizer is o200k_base, not the tokenizer of any Claude model. Compare the columns, not the absolute numbers.
 - The pages are public and most can change. Only the Wikipedia article and the GitHub file are pinned to a version.

@@ -1,4 +1,4 @@
-// `exact` is the text the task names. `broad` is a common word on that kind of page.
+// `exact` is text that `task` contains (report.mjs checks this). `broad` is a common word on that kind of page.
 // `answer` must be in a response for that response to be enough to do the task.
 export const pages = [
   {
@@ -14,7 +14,7 @@ export const pages = [
   },
   {
     id: 'dashboard', type: 'Dashboard', url: 'https://preview.tabler.io/', ready: 'Total Users',
-    task: 'read how many users were added since last month', exact: 'Total Users', broad: 'users',
+    task: 'read on the "Total Users" card how many users were added since last month', exact: 'Total Users', broad: 'users',
     answer: /24,635 users increased from last month/,
   },
   {
